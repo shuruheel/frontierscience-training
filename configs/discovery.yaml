@@ -1,0 +1,185 @@
+# Stage 1: Scientific Discovery Agent Configuration
+# ================================================
+
+# Model configuration
+base_model: "Qwen/Qwen3-32B"
+# Set to your SFT checkpoint path after SFT training
+checkpoint_path: "checkpoints/discovery_sft_best"
+lora_rank: 64
+lora_alpha: 128
+
+# Data paths
+data_dir: "data/discovery"
+output_dir: "checkpoints/discovery"
+
+# ==============================================================================
+# SFT Configuration
+# ==============================================================================
+sft_epochs: 1
+sft_batch_size: 16
+sft_learning_rate: 1.0e-4
+sft_warmup_steps: 100
+sft_gradient_accumulation: 2
+sft_lora_dropout: 0.1
+
+# Early stopping
+sft_early_stopping:
+  enabled: true
+  patience: 2
+  min_delta: 0.01
+
+# Target loss (0.8-1.0 is healthy for RL exploration)
+sft_target_loss: 0.8
+
+# Task weights for SFT (includes legacy tasks for stability)
+sft_task_weights:
+  # Discovery tasks (70%)
+  hypothesis_proposal: 0.25
+  mechanism_proposal: 0.20
+  experiment_design: 0.10
+  open_question_elaboration: 0.10
+  rival_hypothesis_generation: 0.05
+  # Legacy tasks (30%)
+  claim_evidence: 0.15
+  argument_evaluation: 0.10
+  warrant_assessment: 0.05
+
+# Task weights for RL (discovery tasks only)
+rl_task_weights:
+  hypothesis_proposal: 0.25
+  mechanism_proposal: 0.25
+  open_question_elaboration: 0.20
+  experiment_design: 0.15
+  rival_hypothesis_generation: 0.15
+
+# ==============================================================================
+# RL Configuration
+# ==============================================================================
+# GRPO-style grouping
+group_size: 16
+groups_per_batch: 16
+
+# Training settings
+num_batches: 25
+learning_rate: 3.0e-6
+loss_fn: "ppo"
+
+# Adam optimizer
+adam_beta1: 0.9
+adam_beta2: 0.95
+adam_eps: 1.0e-8
+
+# CRITICAL: Temperature must be 1.0 for logprobs to match training distribution
+temperature: 1.0
+
+# KL control
+kl_penalty_coef: 0.1
+
+# Generation settings
+max_tokens: 2048
+
+# Task-specific max_tokens (overrides default for longer outputs)
+task_max_tokens:
+  rival_hypothesis_generation: 3072
+  experiment_design: 2560
+
+# Checkpointing
+save_every: 10
+eval_every: 5
+
+# Reward weights
+# R_total = 0.15*struct + 0.20*coherence + 0.25*grounding + 0.18*novelty + 0.22*info
+reward_weights:
+  structure: 0.15
+  coherence: 0.20
+  grounding: 0.25
+  novelty: 0.18
+  informativeness: 0.22
+
+# Task-specific novelty weights
+task_novelty_weights:
+  rival_hypothesis_generation: 0.25
+  open_question_elaboration: 0.22
+  hypothesis_proposal: 0.18
+  mechanism_proposal: 0.18
+  experiment_design: 0.12
+
+# ==============================================================================
+# Embedding Generation (for novelty and diversity)
+# ==============================================================================
+embedding_generation:
+  enabled: true
+  model: "text-embedding-3-large"
+  max_tokens: 8000
+
+# ==============================================================================
+# Output Diversity Settings
+# ==============================================================================
+diversity:
+  similarity_threshold: 0.80
+  window_size: 100
+  penalty_weight: 0.15
+
+# ==============================================================================
+# Safety Settings
+# ==============================================================================
+shadow_mode: true
+max_proposals_per_step: 100
+novelty_threshold: 0.85
+
+# Failure guard thresholds
+failure_guards:
+  max_speculative_refs: 2
+  hedge_rate_threshold: 5.0
+  type_entropy_threshold: 0.3
+  implausibility_threshold: 0.5
+
+# ==============================================================================
+# Frozen Critic
+# ==============================================================================
+frozen_critic:
+  enabled: true
+  # Set to your discovery SFT checkpoint path
+  checkpoint_path: "checkpoints/discovery_sft_best"
+  weight: 0.3
+
+# ==============================================================================
+# Logging
+# ==============================================================================
+log_dir: "logs/discovery"
+log_level: "INFO"
+
+metrics:
+  - total_reward
+  - structure_score
+  - coherence_score
+  - grounding_score
+  - novelty_score
+  - informativeness_score
+  - valid_rate
+  - rejection_rate
+  - collapse_risk
+  - shadow_proposals
+
+# ==============================================================================
+# Evaluation
+# ==============================================================================
+evaluation:
+  proposals_per_question: 5
+  auto_approve_threshold: 0.8
+  human_review_queue: "data/discovery_review_queue"
+  test_reasoning_tasks:
+    - claim_evidence
+    - hypothesis_completion
+    - anomaly_evidence
+
+# ==============================================================================
+# Success Criteria
+# ==============================================================================
+success_criteria:
+  min_valid_rate: 0.60
+  novelty_range: [0.4, 0.6]
+  min_grounding: 0.50
+  max_self_reinforcement: 0.10
+  max_collapse_risk: 0.30
+  target_human_approval: 0.30

@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "val_ratio": 0.15,
+  "train_samples": {
+    "anomaly_assessment": 424,
+    "confidence_calibration": 421,
+    "consistency_check": 420,
+    "contradiction_audit": 450,
+    "evidence_sufficiency": 425,
+    "method_justification": 208,
+    "refutes_check": 599,
+    "rubric_completion": 421,
+    "testable_prediction": 425
+  },
+  "val_samples": {
+    "anomaly_assessment": 74,
+    "confidence_calibration": 74,
+    "consistency_check": 74,
+    "contradiction_audit": 79,
+    "evidence_sufficiency": 75,
+    "method_justification": 36,
+    "refutes_check": 105,
+    "rubric_completion": 74,
+    "testable_prediction": 75
+  },
+  "total_train": 3793,
+  "total_val": 666
+}

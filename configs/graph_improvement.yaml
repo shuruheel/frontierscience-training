@@ -1,0 +1,316 @@
+# Stage 3: Graph Self-Improvement via RL Configuration
+# Enables model to propose graph modifications evaluated via 5-stage gating pipeline
+
+# Model configuration
+model:
+  base: "Qwen/Qwen3-32B"
+  # Set to your verification RL or graph SFT checkpoint path
+  checkpoint_path: "checkpoints/graph_sft_best"
+  lora:
+    rank: 64
+    alpha: 128
+    dropout: 0.1
+    target_modules:
+      - q_proj
+      - k_proj
+      - v_proj
+      - o_proj
+
+# Training parameters
+training:
+  # GRPO settings
+  group_size: 16
+  groups_per_batch: 16
+  num_batches: 100
+
+  # Learning rate
+  learning_rate: 3.0e-6
+  loss_fn: "ppo"
+  kl_coeff: 0.1
+
+  # Generation
+  temperature: 1.0
+  max_tokens: 1024
+
+  # Checkpointing
+  save_every: 10
+  eval_every: 5
+  checkpoint_dir: "checkpoints/graph_improvement"
+
+  # Logging
+  log_dir: "logs/graph_improvement"
+  log_level: "INFO"
+
+# Reward weights (Equation)
+# R_total = 0.18*R_validity + 0.22*R_semantic + 0.18*R_novelty + 0.18*R_coherence
+#         + 0.12*R_critic - 0.12*R_regret - penalties + bonuses
+reward_weights:
+  validity: 0.18
+  semantic: 0.22
+  novelty: 0.18
+  coherence: 0.18
+  critic: 0.12
+  regret: 0.12
+
+# Penalties (subtracted from reward)
+penalties:
+  fabricated_source: -0.50
+  misattributed_source: -0.25
+  orphan_creation: -0.30
+  duplicate: -0.25
+  cycle_creation: -0.20
+  schema_violation: -0.50
+  confidence_inflation: -0.15
+
+# Bonuses (added to reward)
+bonuses:
+  gap_filling: 0.15
+  contradiction_resolution: 0.20
+  evidence_linking: 0.10
+  cross_domain: 0.12
+  clean_deprecation: 0.10
+  honest_speculation: 0.05
+
+# Three-layer architecture configuration
+layers:
+  speculative:
+    storage: "memory"
+    backup_path: "data/speculative/"
+    max_entries: 10000
+
+  probationary:
+    storage: "neo4j"
+    partition_label: "Probationary"
+    query_isolated: true
+    survival_epochs: 5
+    decay_threshold: 3
+
+  main:
+    storage: "neo4j"
+    partition_label: null
+
+# Promotion rules
+promotion:
+  auto_promote:
+    enabled: true
+    action_types: ["propose_edge"]
+    min_confidence: 0.85
+    min_validator_score: 0.80
+    min_semantic_score: 0.75
+    max_regret: 0.15
+
+  human_review:
+    always_review: ["add_node", "split_node", "merge_nodes", "retype_node", "deprecate_node"]
+    confidence_change: true
+    low_validator_score: 0.70
+    high_regret: 0.30
+
+# Validation pipeline (5 stages)
+validation:
+  schema:
+    enabled: true
+    valid_node_types: 28
+    valid_relationship_types: 35
+    require_properties: true
+
+  semantic:
+    enabled: true
+    embedding_model: "text-embedding-3-large"
+    embedding_dim: 3072
+    min_similarity: 0.60
+
+  hallucination:
+    enabled: true
+    verify_source_docs: true
+    verify_locations: true
+    classes:
+      fabricated: "reject"
+      misattributed: "human_review"
+      speculative: "allow"
+
+  ensemble:
+    enabled: true
+    # Set to your frozen critic checkpoint path
+    frozen_critic_path: "checkpoints/verification_rl_best"
+    min_critic_score: 0.60
+
+  promotion:
+    enabled: true
+    use_regret_proxy: true
+
+# Regret proxy configuration
+regret:
+  weights:
+    degree_explosion: 0.30
+    boundary_strain: 0.30
+    duplication_risk: 0.20
+    validator_variance: 0.20
+
+  thresholds:
+    max_expected_degree: 10
+    max_centroid_distance: 0.40
+    max_embedding_similarity: 0.70
+    max_validator_variance: 0.10
+
+# Drift controller thresholds
+drift:
+  structural:
+    edge_density: 0.20
+    single_type: 0.50
+    node_type_entropy: 0.30
+    action_type_entropy: 0.40
+    orphan_rate: 0.05
+    duplicate_rate: 0.10
+
+  semantic:
+    centroid_shift: 0.15
+    kl_divergence: 0.20
+    contradiction_topology_rate: 0.05
+
+# Temporal confidence tracking
+confidence_tracking:
+  enabled: true
+  require_new_evidence: true
+  require_critic_improvement: 0.10
+  require_usage_increase: true
+  max_unjustified_nudges: 3
+  penalty_per_nudge: -0.15
+
+# Review queue configuration
+review_queue:
+  persistence_path: "data/review_queue.json"
+  priority_weights:
+    impact: 0.40
+    dependency: 0.30
+    gap_fill: 0.20
+    batch_penalty: -0.10
+  batch:
+    enabled: true
+    low_impact_threshold: 0.25
+    batch_size: 10
+  triage:
+    enabled: true
+    critical_threshold: 0.80
+    high_threshold: 0.60
+
+# Failure guards
+guards:
+  self_reinforcement:
+    enabled: true
+    max_speculative_refs: 2
+  over_hedging:
+    enabled: true
+    max_hedges_per_100_words: 5
+  mode_collapse:
+    enabled: true
+    min_type_entropy: 0.30
+    max_similarity: 0.85
+  degenerate_novelty:
+    enabled: true
+    pseudoscience_patterns: true
+  orphan:
+    enabled: true
+    require_edges: true
+  cycle:
+    enabled: true
+    detect_dependency_cycles: true
+  duplicate:
+    enabled: true
+    similarity_threshold: 0.90
+  provenance:
+    enabled: true
+    require_source: true
+  confidence_inflation:
+    enabled: true
+    use_trajectory_tracking: true
+
+# Circuit breakers (auto-pause training)
+circuit_breakers:
+  hallucination_rate:
+    threshold: 0.10
+    action: "pause_node_training"
+  verification_regression:
+    threshold: 0.05
+    action: "reduce_graph_weight"
+  review_backlog:
+    threshold: 1000
+    action: "increase_auto_promote_threshold"
+  mode_collapse:
+    threshold: 0.30
+    action: "force_diversity_sampling"
+  drift_exceeded:
+    action: "pause_and_reset_speculative"
+
+# Shadow structural evaluation
+shadow_structural:
+  enabled: true
+  action_types: ["split_node", "merge_nodes", "retype_node"]
+  evaluate_but_not_apply: true
+  log_rationale_quality: true
+  soft_reward_weight: 0.30
+
+# Data sampling configuration
+sampling:
+  edge_proposals:
+    action_types: ["propose_edge"]
+    target_samples: 3000
+  node_proposals:
+    action_types: ["add_node"]
+    target_samples: 1500
+  node_updates:
+    action_types: ["update_node"]
+    target_samples: 1000
+  structural_operations:
+    action_types: ["split_node", "merge_nodes", "retype_node", "deprecate_node"]
+    target_samples: 500
+
+# Environment configuration (task sampling)
+environment:
+  task_weights:
+    propose_edge: 0.35
+    add_node: 0.20
+    update_node: 0.15
+    deprecate_node: 0.10
+    split_node: 0.08
+    merge_nodes: 0.07
+    retype_node: 0.05
+
+# Success metrics targets
+metrics:
+  training:
+    proposal_quality_score: 0.65
+    valid_action_rate: 0.85
+    edge_auto_promote_rate: 0.40
+    node_human_approval_rate: 0.60
+    action_type_diversity: 0.50
+  graph_health:
+    orphan_rate: 0.05
+    duplicate_rate: 0.10
+    contradiction_rate: 0.02
+    drift_score: 0.20
+  downstream:
+    graph_completeness_improvement: 0.10
+    cross_domain_links_improvement: 0.15
+    evidence_coverage_improvement: 0.20
+    human_effort_reduction: 0.30
+  deletion_pressure:
+    clean_deprecation_rate: 0.90
+    contradiction_cluster_reduction: 0.15
+    speculative_resolution_rate: 0.70
+    average_speculative_lifespan_epochs: 5
+    probationary_decay_rate: 0.20
+
+# Neo4j connection (uses .env)
+neo4j:
+  use_graph: false  # Set to true if you have a Neo4j knowledge graph
+  uri_env: "NEO4J_URI"
+  username_env: "NEO4J_USERNAME"
+  password_env: "NEO4J_PASSWORD"
+
+# Embedding generation
+embedding:
+  enabled: true
+  model: "text-embedding-3-large"
+  dimensions: 3072
+  batch_size: 100
+  api_key_env: "OPENAI_API_KEY"

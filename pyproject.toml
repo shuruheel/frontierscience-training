@@ -1,0 +1,35 @@
+[project]
+name = "frontierscience-training"
+version = "0.1.0"
+description = "Scientific reasoning training pipeline inspired by the FrontierScience benchmark"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = [
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+neo4j = ["neo4j>=5.0"]
+openai = ["openai>=1.0"]
+anthropic = ["anthropic>=0.20"]
+tinker = ["tinker"]
+dev = ["pytest>=7.0", "pytest-asyncio>=0.21"]
+all = [
+    "neo4j>=5.0",
+    "openai>=1.0",
+    "anthropic>=0.20",
+]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

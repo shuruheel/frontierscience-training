@@ -1,0 +1,2774 @@
+[
+  {
+    "sample_id": "p7_rt_claim_minflux_photon_efficiency_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_minflux_photon_efficiency",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "MINFLUX requires up to 100-fold fewer photons to achieve equivalent resolutions to state-of-the-art SMLM techniques",
+      "node_properties": {
+        "quantitative_value": 100,
+        "source_location": "Single fluorophore detection techniques section",
+        "unit": "fold reduction",
+        "truth_status": "established",
+        "extraction_confidence": 0.88,
+        "certainty_degree": 0.9,
+        "claim_type": "empirical",
+        "content": "MINFLUX requires up to 100-fold fewer photons to achieve equivalent resolutions to state-of-the-art SMLM techniques",
+        "source_file": "Seeing beyond the limit_A guide to choosing the right super-resolution microscopy technique",
+        "source_doc_id": "med-072"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_minflux_photon_efficiency",
+    "source_doc_id": "med-072",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_optimal_methods_emerging_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_optimal_methods_emerging",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "More-or-less optimal methods for dealing with each aspect of atom-molecule collisions are emerging from testing and intercomparison of alternative approaches",
+      "node_properties": {
+        "source_location": "Preface",
+        "truth_status": "supported",
+        "extraction_confidence": 0.85,
+        "certainty_degree": 0.75,
+        "claim_type": "methodological",
+        "text_span": "many of the alternative theoretical approaches and computational procedures have been tested and intercompared. More-or-less optimal methods for dealing with each aspect are emerging",
+        "content": "More-or-less optimal methods for dealing with each aspect of atom-molecule collisions are emerging from testing and intercomparison of alternative approaches",
+        "source_file": "Atom\u2014Molecule_Collision_Theory_A_Guide_for_the_Experimentalist_1980",
+        "source_doc_id": "phys-064"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_method_comparison",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "warrant_approximation_hierarchy",
+          "source_type": "Warrant",
+          "type": "JUSTIFIES"
+        },
+        {
+          "source_id": "arg_theory_maturity",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_optimal_methods_emerging",
+    "source_doc_id": "phys-064",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_existing_frameworks_inadequate_Claim_Theory",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_existing_frameworks_inadequate",
+      "current_type": "Claim",
+      "new_type": "Theory",
+      "node_content": "Existing frameworks for classifying behaviour change interventions do not meet criteria of comprehensiveness, coherence, and linkage to an overarching model of behaviour",
+      "node_properties": {
+        "source_location": "Background, Results",
+        "truth_status": "supported",
+        "certainty_degree": 0.85,
+        "claim_type": "empirical",
+        "content": "Existing frameworks for classifying behaviour change interventions do not meet criteria of comprehensiveness, coherence, and linkage to an overarching model of behaviour",
+        "source_file": "Michie_The_behaviour_change_wheel_A_2011",
+        "source_doc_id": "disc-0029",
+        "scope": "behaviour change intervention frameworks",
+        "extraction_confidence": 0.9,
+        "controversial": "yes",
+        "text_span": "None of the frameworks reviewed covered the full range of intervention functions or policies, and only a minority met the criteria of coherence or linkage to a model of behaviour"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "framework_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "claim_main_thesis",
+          "target_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "ev_framework_coverage",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "ev_coherence_minority",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "ev_model_linkage",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "arg_existing_inadequate",
+          "source_type": "Argument",
+          "type": "HAS_CONCLUSION"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_existing_frameworks_inadequate",
+    "source_doc_id": "disc-0029",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_proposed_better_contrast_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_proposed_better_contrast",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "The proposed method produces better contrast than other variational Retinex methods",
+      "node_properties": {
+        "source_location": "Section V",
+        "truth_status": "supported",
+        "scope": "tested images",
+        "extraction_confidence": 0.85,
+        "certainty_degree": 0.8,
+        "claim_type": "empirical",
+        "text_span": "the proposed method produces a better contrast than these three methods, as shown in the following objective assessment",
+        "content": "The proposed method produces better contrast than other variational Retinex methods",
+        "source_file": "A Probabilistic Method for Image Enhancement With Simultaneous Illumination and Reflectance Estimation",
+        "source_doc_id": "disc-1820"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_contrast_gain",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_proposed_better_contrast",
+    "source_doc_id": "disc-1820",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_multiple_pathways_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_multiple_pathways",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "People come to report misinformation items through multiple pathways: having no original memory, deliberation, or actual impairment of original event memories",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Fate of original memory, paragraph 3",
+        "truth_status": "established",
+        "certainty_degree": 0.85,
+        "claim_type": "theoretical",
+        "content": "People come to report misinformation items through multiple pathways: having no original memory, deliberation, or actual impairment of original event memories",
+        "source_file": "Misinformation_Effect_Loftus_Review_2005",
+        "source_doc_id": "psych-003",
+        "extraction_confidence": 0.9,
+        "text_span": "the entire debate heightened appreciation for the different ways by which people come to report a misinformation item as their memory. Sometimes this occurs because they have no original memory... Sometimes this occurs because of deliberation. And sometimes it appears as if the original event memories have been impaired"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "pathway_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "assumption_encoding_storage_retrieval",
+          "target_type": "Assumption",
+          "type": "ASSUMES"
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_multiple_pathways",
+    "source_doc_id": "psych-003",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_srm_techniques_vary_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_srm_techniques_vary",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "Different SRM techniques vary greatly in the resolution they attain, the constraints they place on sample type, and their general versatility and ease of use",
+      "node_properties": {
+        "source_location": "Introduction",
+        "truth_status": "established",
+        "extraction_confidence": 0.96,
+        "certainty_degree": 0.95,
+        "claim_type": "empirical",
+        "content": "Different SRM techniques vary greatly in the resolution they attain, the constraints they place on sample type, and their general versatility and ease of use",
+        "source_file": "the_cell_biologists_guide_to_super_resolution_microscopy",
+        "source_doc_id": "bio-036"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "arg_technique_selection",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_srm_techniques_vary",
+    "source_doc_id": "bio-036",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_frequentist_null_rejection_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_frequentist_null_rejection",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "In frequentist statistics, inference hinges on the rejection of a chance explanation (the null hypothesis)",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Section 3.3",
+        "truth_status": "established",
+        "certainty_degree": 0.95,
+        "claim_type": "theoretical",
+        "content": "In frequentist statistics, inference hinges on the rejection of a chance explanation (the null hypothesis)",
+        "source_file": "Causal_Inference_in_Biomedical_Research_2020",
+        "source_doc_id": "med-003",
+        "extraction_confidence": 0.95
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "arg_comparability_not_required",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        },
+        {
+          "source_id": "claim_comparability_not_required_stats",
+          "source_type": "Claim",
+          "type": "SENSITIVE_TO"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_frequentist_null_rejection",
+    "source_doc_id": "med-003",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_dorea_ifn_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_dorea_ifn",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "Dorea longicatena and glycogen biosynthesis pathway are correlated with elevated serum IFN-\u03b3 levels",
+      "node_properties": {
+        "source_location": "Results",
+        "truth_status": "supported",
+        "extraction_confidence": 0.85,
+        "certainty_degree": 0.8,
+        "claim_type": "empirical",
+        "text_span": "highly abundant Dorea longicatena and the pathway of glycogen biosynthesis I (from ADP-d-Glucose) were correlated with elevated level of serum IFN-\u03b3 (FDR<0.05)",
+        "content": "Dorea longicatena and glycogen biosynthesis pathway are correlated with elevated serum IFN-\u03b3 levels",
+        "source_file": "Gut_microbiome,_cognitive_function_and_brain_structure_a_multi-omics_integration_analysis_2022",
+        "source_doc_id": "med-040"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "pathway_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "claim_inflammation_role",
+          "target_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "arg_inflammation",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_dorea_ifn",
+    "source_doc_id": "med-040",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_tests_three_cornered_Claim_Evidence",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_tests_three_cornered",
+      "current_type": "Claim",
+      "new_type": "Evidence",
+      "node_content": "Scientific tests are at least three-cornered fights between rival theories and experiment, not two-cornered fights between theory and experiment",
+      "node_properties": {
+        "source_location": "Section 2b",
+        "truth_status": "proposed",
+        "scope": "philosophy of science",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.9,
+        "claim_type": "theoretical",
+        "text_span": "tests are - at least - three-cornered fights between rival theories and experiment",
+        "content": "Scientific tests are at least three-cornered fights between rival theories and experiment, not two-cornered fights between theory and experiment",
+        "source_file": "Falsification_and_the_Methodology_of_Scientific_Research_Programmes_1976",
+        "source_doc_id": "phys-054"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "arg_for_sophisticated_falsificationism",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_tests_three_cornered",
+    "source_doc_id": "phys-054",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_beta_quadratic_Claim_Theory",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_beta_quadratic",
+      "current_type": "Claim",
+      "new_type": "Theory",
+      "node_content": "The beta functions for general quadratic curvature theory are \u03b2_\u03bb = -(133/10)\u03bb\u00b2/(4\u03c0)\u00b2, \u03b2_\u03be = -(5/36)(72\u03bb\u00b2 - 36\u03bb\u03be + \u03be\u00b2)/(4\u03c0)\u00b2, \u03b2_\u03c1 = -(196/45)\u03c1\u00b2/(4\u03c0)\u00b2",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Section 2, Eq. 2.11",
+        "truth_status": "established",
+        "certainty_degree": 0.95,
+        "claim_type": "empirical",
+        "content": "The beta functions for general quadratic curvature theory are \u03b2_\u03bb = -(133/10)\u03bb\u00b2/(4\u03c0)\u00b2, \u03b2_\u03be = -(5/36)(72\u03bb\u00b2 - 36\u03bb\u03be + \u03be\u00b2)/(4\u03c0)\u00b2, \u03b2_\u03c1 = -(196/45)\u03c1\u00b2/(4\u03c0)\u00b2",
+        "source_file": "Noncritical_Conformal_Gravity_and_Four-Dimensional_Liouville_Theory_2024",
+        "source_doc_id": "phys-009",
+        "scope": "General quadratic curvature gravity",
+        "extraction_confidence": 0.95
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "theory_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "method_heat_kernel",
+          "target_type": "Method",
+          "type": "USES_METHOD"
+        },
+        {
+          "target_id": "theory_quadratic_gravity",
+          "target_type": "Theory",
+          "type": "PART_OF"
+        },
+        {
+          "source_id": "arg_mismatch_resolution",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_beta_quadratic",
+    "source_doc_id": "phys-009",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_existing_methods_inadequate_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_existing_methods_inadequate",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "Existing methods fall far short of atomic accuracy, especially when no homologous structure is available",
+      "node_properties": {
+        "source_location": "Introduction, paragraph 1",
+        "truth_status": "established",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.9,
+        "claim_type": "empirical",
+        "text_span": "existing methods fall far short of atomic accuracy, especially when no homologous structure is available",
+        "content": "Existing methods fall far short of atomic accuracy, especially when no homologous structure is available",
+        "source_file": "Highly accurate protein structure prediction with AlphaFold",
+        "source_doc_id": "med-063"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "claim_main_achievement",
+          "source_type": "Claim",
+          "type": "CONTRADICTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_existing_methods_inadequate",
+    "source_doc_id": "med-063",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_pathway_migration_001_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_pathway_migration_001",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "Genes involved in focal adhesion, cell adhesion molecules, leukocyte transendothelial migration, and regulation of actin cytoskeleton pathways are highly expressed in effector T cell clusters",
+      "node_properties": {
+        "source_location": "Results, Figure 2e",
+        "truth_status": "supported",
+        "scope": "NSCLC effector T cell gene expression",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.9,
+        "claim_type": "empirical",
+        "text_span": "Genes involved in the 'focal adhesion', 'cell adhesion molecules (CAMs)', 'leukocyte transendothelial migration' and 'regulation of actin cytoskeleton' pathways were highly expressed",
+        "content": "Genes involved in focal adhesion, cell adhesion molecules, leukocyte transendothelial migration, and regulation of actin cytoskeleton pathways are highly expressed in effector T cell clusters",
+        "source_file": "global_characterization_of_t-cells_in_non-small-cell_lung_cancer_by_single-cell-sequencing",
+        "source_doc_id": "bio-027"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "pathway_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "claim_inter_tissue_001",
+          "target_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "arg_migratory_effector_001",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_pathway_migration_001",
+    "source_doc_id": "bio-027",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_no_fixed_sample_power_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_no_fixed_sample_power",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "Regardless of sample size, the probability of detecting the hypothesis to be false when \u03be \u2265 \u03be\u2081 > 0 cannot be made \u2265 \u03b2 > \u03b1 for all \u03c3",
+      "node_properties": {
+        "source_location": "Section 5.2",
+        "truth_status": "established",
+        "extraction_confidence": 0.95,
+        "certainty_degree": 0.95,
+        "claim_type": "theoretical",
+        "content": "Regardless of sample size, the probability of detecting the hypothesis to be false when \u03be \u2265 \u03be\u2081 > 0 cannot be made \u2265 \u03b2 > \u03b1 for all \u03c3",
+        "source_file": "Testing Statistical Hypotheses",
+        "source_doc_id": "disc-0251"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_no_fixed_sample_power",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_toroidal_current_insufficient_Claim_Evidence",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_toroidal_current_insufficient",
+      "current_type": "Claim",
+      "new_type": "Evidence",
+      "node_content": "The measured toroidal current appears too small to account for the experimental growth rate in terms of the current-driven Kruskal-Shafranov mode",
+      "node_properties": {
+        "source_location": "Paper E1-2, Abstract",
+        "truth_status": "proposed",
+        "extraction_confidence": 0.8,
+        "certainty_degree": 0.7,
+        "claim_type": "interpretive",
+        "content": "The measured toroidal current appears too small to account for the experimental growth rate in terms of the current-driven Kruskal-Shafranov mode",
+        "source_file": "PLASMA PHYSICS AND CONTROLLED NUCLEAR FUSION RESEARCH_1974",
+        "source_doc_id": "phys-057"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_toroidal_current_insufficient",
+    "source_doc_id": "phys-057",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_generalizability_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_generalizability",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "While the methods development was motivated by gene expression data, the underlying data mining approach can be applied to a variety of different settings",
+      "node_properties": {
+        "source_location": "Abstract, Conclusion",
+        "truth_status": "supported",
+        "scope": "high-dimensional data analysis",
+        "extraction_confidence": 0.85,
+        "certainty_degree": 0.85,
+        "claim_type": "methodological",
+        "controversial": "yes",
+        "content": "While the methods development was motivated by gene expression data, the underlying data mining approach can be applied to a variety of different settings",
+        "source_file": "Langfelder_WGCNA_an_R_package_for_2008",
+        "source_doc_id": "disc-0008"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_generalizability",
+    "source_doc_id": "disc-0008",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_space_time_relativity_Claim_Theory",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_space_time_relativity",
+      "current_type": "Claim",
+      "new_type": "Theory",
+      "node_content": "The theory of relativity revealed that space and time are not independent but connected through the Lorentz transformation, with simultaneity being relative to the observer's motion",
+      "node_properties": {
+        "source_location": "Chapter VII",
+        "truth_status": "established",
+        "extraction_confidence": 0.94,
+        "certainty_degree": 0.95,
+        "claim_type": "empirical",
+        "text_span": "the structure of space and time that has been brought to light by the theory of relativity has many consequences in different parts of physics",
+        "content": "The theory of relativity revealed that space and time are not independent but connected through the Lorentz transformation, with simultaneity being relative to the observer's motion",
+        "source_file": "Physics and Philosophy_The Revolution in Modern Science",
+        "source_doc_id": "phys-063"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "theory_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_space_time_relativity",
+    "source_doc_id": "phys-063",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_lysosomal_secretion_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_lysosomal_secretion",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "SOD1 is constitutively released by microglia through a lysosomal secretory pathway",
+      "node_properties": {
+        "source_location": "Abstract, Results",
+        "truth_status": "supported",
+        "scope": "in vitro microglial cultures",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.85,
+        "claim_type": "empirical",
+        "text_span": "SOD1, constitutively produced and released by microglia through a lysosomal secretory pathway",
+        "content": "SOD1 is constitutively released by microglia through a lysosomal secretory pathway",
+        "source_file": "Copper-Zinc Superoxide Dismutase (SOD1) Is Released by Microglial Cells and Confers Neuroprotection against 6-OHDA Neurotoxicity",
+        "source_doc_id": "disc-1733"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "pathway_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "assume_constitutive_release",
+          "target_type": "Assumption",
+          "type": "ASSUMES"
+        },
+        {
+          "source_id": "ev_atp_increases_sod1",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "ev_lamp1_colocalization",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "arg_lysosomal_pathway",
+          "source_type": "Argument",
+          "type": "HAS_CONCLUSION"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_lysosomal_secretion",
+    "source_doc_id": "disc-1733",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_no_critical_appraisal_scoping_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_no_critical_appraisal_scoping",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "An assessment of methodological limitations or risk of bias of the evidence included within a scoping review is generally not performed",
+      "node_properties": {
+        "source_location": "Deciding between a systematic review and a scoping review approach",
+        "truth_status": "established",
+        "extraction_confidence": 0.95,
+        "certainty_degree": 0.9,
+        "claim_type": "methodological",
+        "controversial": "yes",
+        "text_span": "an assessment of methodological limitations or risk of bias of the evidence included within a scoping review is generally not performed",
+        "content": "An assessment of methodological limitations or risk of bias of the evidence included within a scoping review is generally not performed",
+        "source_file": "Munn_Systematic_review_or_scoping_review_2018",
+        "source_doc_id": "disc-0046"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "claim_scoping_limited_practice_implications",
+          "target_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "arg_scoping_indications",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_no_critical_appraisal_scoping",
+    "source_doc_id": "disc-0046",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_amyloid_polymorphism_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_amyloid_polymorphism",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "Amyloid fibrillation exhibits polymorphic amyloidogenesis with physicochemical mechanisms based on molecular-level structures and solubility/supersaturation phase diagrams",
+      "node_properties": {
+        "source_location": "Paragraph 3",
+        "truth_status": "supported",
+        "scope": "Amyloid biochemistry",
+        "extraction_confidence": 0.82,
+        "certainty_degree": 0.8,
+        "claim_type": "empirical",
+        "content": "Amyloid fibrillation exhibits polymorphic amyloidogenesis with physicochemical mechanisms based on molecular-level structures and solubility/supersaturation phase diagrams",
+        "source_file": "Biophysical elucidation of neural network and chemical regeneration",
+        "source_doc_id": "neuro-014"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "mechanism_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "theory_protein_misfolding",
+          "target_type": "Theory",
+          "type": "PART_OF"
+        },
+        {
+          "target_id": "q_amyloid_mechanism",
+          "target_type": "Question",
+          "type": "ADDRESSES"
+        },
+        {
+          "source_id": "agent_lee",
+          "source_type": "Agent",
+          "type": "PROPOSED_BY"
+        },
+        {
+          "source_id": "ev_amyloid_structures",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_amyloid_polymorphism",
+    "source_doc_id": "neuro-014",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_single_molecule_power_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_single_molecule_power",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "Single-molecule imaging is a powerful technique to visualize the actions of neurons at the molecular level",
+      "node_properties": {
+        "source_location": "Paragraph 4",
+        "truth_status": "established",
+        "scope": "Neuroscience methodology",
+        "extraction_confidence": 0.92,
+        "certainty_degree": 0.9,
+        "claim_type": "methodological",
+        "text_span": "Single-molecule imaging is a powerful technique to visualize the actions of neurons at the molecular level",
+        "content": "Single-molecule imaging is a powerful technique to visualize the actions of neurons at the molecular level",
+        "source_file": "Biophysical elucidation of neural network and chemical regeneration",
+        "source_doc_id": "neuro-014"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "method_single_molecule_imaging",
+          "target_type": "Method",
+          "type": "USES_METHOD"
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_single_molecule_power",
+    "source_doc_id": "neuro-014",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_phonon_scattering_mechanisms_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_phonon_scattering_mechanisms",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "The most important scattering mechanisms for phonons, in order of increasing effectiveness as temperature increases, are: boundary scattering, electron scattering, dislocation scattering, point defect scattering, and umklapp processes",
+      "node_properties": {
+        "source_location": "Section 4",
+        "truth_status": "established",
+        "extraction_confidence": 0.95,
+        "certainty_degree": 0.9,
+        "claim_type": "theoretical",
+        "content": "The most important scattering mechanisms for phonons, in order of increasing effectiveness as temperature increases, are: boundary scattering, electron scattering, dislocation scattering, point defect scattering, and umklapp processes",
+        "source_file": "Solid state physics- advances in research and applications_1961",
+        "source_doc_id": "phys-055"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "mechanism_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "th_phonon_thermal_conductivity",
+          "target_type": "Theory",
+          "type": "PART_OF"
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_phonon_scattering_mechanisms",
+    "source_doc_id": "phys-055",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_cft_validity_Claim_Theory",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_cft_validity",
+      "current_type": "Claim",
+      "new_type": "Theory",
+      "node_content": "Crystal field theory gives a correct formal description of interactions and is primarily an application of the Wigner-Eckart theorem",
+      "node_properties": {
+        "source_location": "Section II",
+        "truth_status": "established",
+        "scope": "Solid state physics of paramagnetic ions",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.9,
+        "claim_type": "theoretical",
+        "text_span": "crystal field theory gives a correct formal description of the interactions under discussion, and is primarily an application of the Wigner-Eckart theorem",
+        "content": "Crystal field theory gives a correct formal description of interactions and is primarily an application of the Wigner-Eckart theorem",
+        "source_file": "Solid state physics- advances in research and applications_1961",
+        "source_doc_id": "phys-055"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "theory_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "agent_herzfeld",
+          "source_type": "Agent",
+          "type": "PROPOSED_BY"
+        },
+        {
+          "source_id": "agent_meijer",
+          "source_type": "Agent",
+          "type": "PROPOSED_BY"
+        },
+        {
+          "source_id": "claim_wigner_eckart_fundamental",
+          "source_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "arg_cft_validity",
+          "source_type": "Argument",
+          "type": "HAS_CONCLUSION"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_cft_validity",
+    "source_doc_id": "phys-055",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_balanced_pleiotropy_unbiased_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_balanced_pleiotropy_unbiased",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "Under balanced pleiotropy with InSIDE satisfied, all methods give close to unbiased causal estimates with reasonable Type 1 error rates",
+      "node_properties": {
+        "source_location": "Simulation Results",
+        "truth_status": "supported",
+        "scope": "Scenario 1 simulation conditions",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.9,
+        "claim_type": "empirical",
+        "text_span": "In Scenario 1 (balanced pleiotropy), the methods all give close to unbiased causal estimates, and have reasonable Type 1 error rates",
+        "content": "Under balanced pleiotropy with InSIDE satisfied, all methods give close to unbiased causal estimates with reasonable Type 1 error rates",
+        "source_file": "Consistent Estimation in Mendelian Randomization with Some Invalid Instruments Using a Weighted Median Estimator",
+        "source_doc_id": "disc-0247"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_simulation_scenario1",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_balanced_pleiotropy_unbiased",
+    "source_doc_id": "disc-0247",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_orbital_node_errors_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_orbital_node_errors",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "Density-functional energy differences suffer conspicuous errors if orbital nodes are created or lost in the process",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Section II",
+        "truth_status": "supported",
+        "certainty_degree": 0.85,
+        "claim_type": "theoretical",
+        "content": "Density-functional energy differences suffer conspicuous errors if orbital nodes are created or lost in the process",
+        "source_file": "Density-functional_thermochemistry_III_The_role_of_exact_exchange_B3LYP_1993",
+        "source_doc_id": "phys-036",
+        "extraction_confidence": 0.85,
+        "text_span": "Gunnarsson and Jones have argued convincingly that density-functional energy differences suffer conspicuous errors if orbital nodes are created or lost in the process"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "conditional_statement"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "agent_gunnarsson_jones",
+          "source_type": "Agent",
+          "type": "PROPOSED_BY"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_orbital_node_errors",
+    "source_doc_id": "phys-036",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_ppLFER_limitation_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_ppLFER_limitation",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "Methods developed to predict sorption of neutral compounds such as ppLFER are not applicable to charged compounds due to additional interactions",
+      "node_properties": {
+        "source_location": "Introduction",
+        "truth_status": "established",
+        "extraction_confidence": 0.95,
+        "certainty_degree": 0.9,
+        "claim_type": "theoretical",
+        "text_span": "methods developed to predict the sorption of neutral compounds, such as the ppLFER, are not applicable to charged compounds because the occurrence of additional interactions",
+        "content": "Methods developed to predict sorption of neutral compounds such as ppLFER are not applicable to charged compounds due to additional interactions",
+        "source_file": "Deep Learning Neural Network Approach for Predicting the Sorption of Ionizable and Polar Organic Pollutants to a Wide Range of Carbonaceous Materials",
+        "source_doc_id": "med-028"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "prediction_language"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "anomaly_cation_complexity",
+          "source_type": "Anomaly",
+          "type": "ANOMALOUS_TO"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_ppLFER_limitation",
+    "source_doc_id": "med-028",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_bismuth_bactericidal_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_bismuth_bactericidal",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "Tripotassium dicitratobismuthate is bactericidal to pyloric campylobacter and treatment with it causes gastritis improvement and bacterial disappearance",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Discussion",
+        "truth_status": "supported",
+        "certainty_degree": 0.85,
+        "claim_type": "empirical",
+        "content": "Tripotassium dicitratobismuthate is bactericidal to pyloric campylobacter and treatment with it causes gastritis improvement and bacterial disappearance",
+        "source_file": "Unidentified_Curved_Bacilli_Helicobacter_pylori_1984",
+        "source_doc_id": "bio-015",
+        "extraction_confidence": 0.85,
+        "text_span": "This compound is bactericidal to pyloric campylobacter and in patients treated with it the gastritis improved and the bacteria disappeared"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "hyp_bacterial_aetiology",
+          "target_type": "Hypothesis",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_bismuth_bactericidal",
+    "source_doc_id": "bio-015",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_neutral_aggregation_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_neutral_aggregation",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "Lack of surface charge on neutral liposomes increases aggregation, reducing physical stability, and causes drug release in extracellular space due to minimal cell interaction",
+      "node_properties": {
+        "source_location": "Charged liposomes section",
+        "truth_status": "established",
+        "extraction_confidence": 0.89,
+        "certainty_degree": 0.87,
+        "claim_type": "empirical",
+        "text_span": "Lack of surface charge (neutral liposomes) increases the aggregation of liposomes, reducing their physical stability",
+        "content": "Lack of surface charge on neutral liposomes increases aggregation, reducing physical stability, and causes drug release in extracellular space due to minimal cell interaction",
+        "source_file": "Liposomes as nanomedical devices",
+        "source_doc_id": "disc-0119"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_neutral_aggregation",
+    "source_doc_id": "disc-0119",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_lstm_superiority_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_lstm_superiority",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "LSTM-based models show better performance than traditional neural network models for soil moisture prediction",
+      "node_properties": {
+        "source_location": "Section I, Introduction",
+        "truth_status": "supported",
+        "scope": "soil moisture prediction",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.85,
+        "claim_type": "empirical",
+        "text_span": "the authors have found that LSTM-based model shows better performance than the traditional NN model",
+        "content": "LSTM-based models show better performance than traditional neural network models for soil moisture prediction",
+        "source_file": "Towards Precision Agriculture_IoT-enabled Intelligent Irrigation Systems Using Deep Learning Neural Network",
+        "source_doc_id": "cs-012"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "prediction_language"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "warrant_lstm_temporal",
+          "source_type": "Warrant",
+          "type": "JUSTIFIES"
+        },
+        {
+          "source_id": "arg_dlisa_superiority",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        },
+        {
+          "source_id": "arg_lstm_vs_ffann",
+          "source_type": "Argument",
+          "type": "HAS_CONCLUSION"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_lstm_superiority",
+    "source_doc_id": "cs-012",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_laump_characterization_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_laump_characterization",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "A test \u03c6\u2099 is LAUMP if and only if \u03c6\u2099 - \u03c6\u0303\u2099 \u2192 0 in probability under \u03b8\u2080, where \u03c6\u0303\u2099 is the score test",
+      "node_properties": {
+        "source_location": "Theorem 13.3.3 (ii) and (iii)",
+        "truth_status": "established",
+        "extraction_confidence": 0.96,
+        "certainty_degree": 1.0,
+        "claim_type": "theoretical",
+        "content": "A test \u03c6\u2099 is LAUMP if and only if \u03c6\u2099 - \u03c6\u0303\u2099 \u2192 0 in probability under \u03b8\u2080, where \u03c6\u0303\u2099 is the score test",
+        "source_file": "Testing Statistical Hypotheses_backup_before_recovery",
+        "source_doc_id": "disc-0251"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "conditional_statement"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "concept_laump",
+          "target_type": "Concept",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_laump_characterization",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_scs_challenges_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_scs_challenges",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "SCS technique remains challenging and is far from being used routinely due to technical limitations including single-cell collection difficulties, sample separation issues, amplification quality differences, high cost, and data analysis complexity",
+      "node_properties": {
+        "source_location": "Challenges",
+        "truth_status": "established",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.9,
+        "claim_type": "methodological",
+        "content": "SCS technique remains challenging and is far from being used routinely due to technical limitations including single-cell collection difficulties, sample separation issues, amplification quality differences, high cost, and data analysis complexity",
+        "source_file": "Single-cell_sequencing_a_promising_approach_for_uncovering_the_mechanisms_of_tumor_metastasis_2022",
+        "source_doc_id": "med-023"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_scs_challenges",
+    "source_doc_id": "med-023",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_bet_invalid_type_i_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_bet_invalid_type_i",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "The BET method is unlikely to yield a value of the actual surface area if the isotherm is of Type I",
+      "node_properties": {
+        "source_location": "Summary, Section 9.4",
+        "truth_status": "established",
+        "extraction_confidence": 0.98,
+        "certainty_degree": 0.95,
+        "claim_type": "methodological",
+        "content": "The BET method is unlikely to yield a value of the actual surface area if the isotherm is of Type I",
+        "source_file": "Sing_Reporting_physisorption_data_for_gassolid_1985",
+        "source_doc_id": "disc-1670"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "conditional_statement"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "claim_bet_linearity_range",
+          "source_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "claim_type_i_interpretation_change",
+          "source_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "arg_bet_limitations",
+          "source_type": "Argument",
+          "type": "HAS_CONCLUSION"
+        },
+        {
+          "source_id": "arg_micropore_reinterpretation",
+          "source_type": "Argument",
+          "type": "HAS_CONCLUSION"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_bet_invalid_type_i",
+    "source_doc_id": "disc-1670",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_category_theory_unifies_Claim_Theory",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_category_theory_unifies",
+      "current_type": "Claim",
+      "new_type": "Theory",
+      "node_content": "Category theory provides a unified mathematical framework for understanding compositionality across diverse domains including databases, circuits, signal processing, and collaborative design",
+      "node_properties": {
+        "source_location": "Throughout",
+        "scope": "Applied mathematics",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.9,
+        "claim_type": "theoretical",
+        "content": "Category theory provides a unified mathematical framework for understanding compositionality across diverse domains including databases, circuits, signal processing, and collaborative design",
+        "source_file": "Fong_Seven_Sketches_in_Compositionality_An_2018_chunk2",
+        "source_doc_id": "disc-1826"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "theory_keyword",
+        "framework_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "assumption_compositionality",
+          "target_type": "Assumption",
+          "type": "ASSUMES"
+        },
+        {
+          "target_id": "assumption_category_foundation",
+          "target_type": "Assumption",
+          "type": "ASSUMES"
+        },
+        {
+          "target_id": "oq_applications",
+          "target_type": "OpenQuestion",
+          "type": "ADDRESSES"
+        },
+        {
+          "source_id": "claim_adjunctions_ubiquitous",
+          "source_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "claim_limits_universal",
+          "source_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "claim_profunctors_generalize_relations",
+          "source_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "claim_sfg_matrices",
+          "source_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "claim_colimits_interconnection",
+          "source_type": "Claim",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_category_theory_unifies",
+    "source_doc_id": "disc-1826",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_debye_temperature_discrepancy_Claim_Evidence",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_debye_temperature_discrepancy",
+      "current_type": "Claim",
+      "new_type": "Evidence",
+      "node_content": "Only at very low temperatures should the Debye temperature calculated from elastic constants coincide with that determined experimentally; differences at higher temperatures are due to anharmonicity and deviations from Debye spectrum",
+      "node_properties": {
+        "source_location": "Section 6b",
+        "truth_status": "established",
+        "extraction_confidence": 0.85,
+        "certainty_degree": 0.85,
+        "claim_type": "theoretical",
+        "content": "Only at very low temperatures should the Debye temperature calculated from elastic constants coincide with that determined experimentally; differences at higher temperatures are due to anharmonicity and deviations from Debye spectrum",
+        "source_file": "Solid state physics- advances in research and applications_1961",
+        "source_doc_id": "phys-055"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "meth_de_launay",
+          "target_type": "Method",
+          "type": "USES_METHOD"
+        },
+        {
+          "source_id": "agent_debye",
+          "source_type": "Agent",
+          "type": "PROPOSED_BY"
+        },
+        {
+          "source_id": "anom_be_discrepancy",
+          "source_type": "Anomaly",
+          "type": "ANOMALOUS_TO"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_debye_temperature_discrepancy",
+    "source_doc_id": "phys-055",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_power_counting_Claim_Theory",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_power_counting",
+      "current_type": "Claim",
+      "new_type": "Theory",
+      "node_content": "Naive power counting suggests Yang-Mills theory is renormalizable",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Section 1, Introduction",
+        "truth_status": "established",
+        "certainty_degree": 0.85,
+        "claim_type": "theoretical",
+        "content": "Naive power counting suggests Yang-Mills theory is renormalizable",
+        "source_file": "Renormalizable_Lagrangians_for_Massive_Yang-Mills_Fields_1971",
+        "source_doc_id": "phys-031",
+        "scope": "Yang-Mills theory",
+        "extraction_confidence": 0.9,
+        "text_span": "Naive power counting suggests a renormalizable theory"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "theory_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_power_counting",
+    "source_doc_id": "phys-031",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_first_endtoend_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_first_endtoend",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "A-NeSI is the first end-to-end method to solve three neurosymbolic tasks with exponential combinatorial scaling",
+      "node_properties": {
+        "source_location": "Abstract",
+        "truth_status": "supported",
+        "extraction_confidence": 0.88,
+        "certainty_degree": 0.85,
+        "claim_type": "empirical",
+        "text_span": "Our experiments show that A-NESI is the first end-to-end method to solve three neurosymbolic tasks with exponential combinatorial scaling",
+        "content": "A-NeSI is the first end-to-end method to solve three neurosymbolic tasks with exponential combinatorial scaling",
+        "source_file": "Krieken_A-NeSI_A_Scalable_Approximate_Method_2022",
+        "source_doc_id": "disc-1816"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_warcraft_12x12",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_first_endtoend",
+    "source_doc_id": "disc-1816",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_volta_first_theory_Claim_Theory",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_volta_first_theory",
+      "current_type": "Claim",
+      "new_type": "Theory",
+      "node_content": "Volta's first theory held that metals are the 'motors' of electricity while the animal preparation is a mere passive conductor and sensitive electroscope",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Section 5",
+        "truth_status": "contested",
+        "certainty_degree": 0.85,
+        "claim_type": "theoretical",
+        "content": "Volta's first theory held that metals are the 'motors' of electricity while the animal preparation is a mere passive conductor and sensitive electroscope",
+        "source_file": "Luigi_Galvani_and_the_Debate_on_Animal_Electricity_1791",
+        "source_doc_id": "neuro-015",
+        "extraction_confidence": 0.92
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "theory_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "exp_aldini_mercury",
+          "source_type": "Experiment",
+          "type": "TESTS"
+        },
+        {
+          "source_id": "claim_volta_second_theory",
+          "source_type": "Claim",
+          "type": "EXTENDS"
+        },
+        {
+          "source_id": "ev_mercury_works",
+          "source_type": "Evidence",
+          "type": "REFUTES"
+        },
+        {
+          "source_id": "anomaly_single_metal",
+          "source_type": "Anomaly",
+          "type": "ANOMALOUS_TO"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_volta_first_theory",
+    "source_doc_id": "neuro-015",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_macroscopic_vs_interparticle_friction_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_macroscopic_vs_interparticle_friction",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "Macroscopic friction angle is larger than interparticle friction angle if interparticle friction angle is smaller than 20 degrees",
+      "node_properties": {
+        "source_location": "Section 11.6",
+        "truth_status": "supported",
+        "extraction_confidence": 0.85,
+        "certainty_degree": 0.85,
+        "claim_type": "empirical",
+        "content": "Macroscopic friction angle is larger than interparticle friction angle if interparticle friction angle is smaller than 20 degrees",
+        "source_file": "Fundamentals of Soil Behavior_2005_merge_backup_20251205_144538",
+        "source_doc_id": "mat-005"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "conditional_statement"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_skinner_friction",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_macroscopic_vs_interparticle_friction",
+    "source_doc_id": "mat-005",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_f_test_ump_invariant_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_f_test_ump_invariant",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "The F-test with rejection region W* = (\u03a3\u1d62\u208c\u2081\u02b3 Y\u1d62\u00b2/r)/(\u03a3\u1d62\u208c\u209b\u208a\u2081\u207f Y\u1d62\u00b2/(n-s)) > C is UMP among all invariant tests for the linear hypothesis",
+      "node_properties": {
+        "source_location": "Section 7.1",
+        "truth_status": "established",
+        "scope": "Linear hypothesis testing",
+        "extraction_confidence": 0.95,
+        "certainty_degree": 1.0,
+        "claim_type": "theoretical",
+        "content": "The F-test with rejection region W* = (\u03a3\u1d62\u208c\u2081\u02b3 Y\u1d62\u00b2/r)/(\u03a3\u1d62\u208c\u209b\u208a\u2081\u207f Y\u1d62\u00b2/(n-s)) > C is UMP among all invariant tests for the linear hypothesis",
+        "source_file": "Testing Statistical Hypotheses",
+        "source_doc_id": "disc-0251"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "theory_linear_hypothesis",
+          "target_type": "Theory",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "claim_f_test_admissible",
+          "source_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "warrant_invariance_reduction",
+          "source_type": "Warrant",
+          "type": "JUSTIFIES"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_f_test_ump_invariant",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_phase_meaning_Claim_Theory",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_phase_meaning",
+      "current_type": "Claim",
+      "new_type": "Theory",
+      "node_content": "The phases of quantum-theoretical amplitudes have physical meaning analogous to classical theory, entering essentially into calculated quantities",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Section 1",
+        "truth_status": "proposed",
+        "certainty_degree": 0.85,
+        "claim_type": "theoretical",
+        "content": "The phases of quantum-theoretical amplitudes have physical meaning analogous to classical theory, entering essentially into calculated quantities",
+        "source_file": "Quantum-Theoretical_Re-interpretation_of_Kinematic_and_Mechanical_Relations_-_Heisenberg_Matrix_Mech_1925",
+        "source_doc_id": "phys-018",
+        "extraction_confidence": 0.85,
+        "text_span": "the phases of the quantum-theoretical A have just a great a physical meaning as the ones in the classical theory"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "theory_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_phase_meaning",
+    "source_doc_id": "phys-018",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_planets_not_mechanical_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_planets_not_mechanical",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "The regular position of planetary orbits could not have been derived from mere mechanical causes",
+      "node_properties": {
+        "source_location": "General Scholium",
+        "truth_status": "proposed",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.9,
+        "claim_type": "theoretical",
+        "text_span": "though these bodies may, indeed, persevere in their orbits by the mere laws of gravity, yet they could by no means have at first derived the regular position of the orbits themselves from those laws",
+        "content": "The regular position of planetary orbits could not have been derived from mere mechanical causes",
+        "source_file": "Philosophiae_Naturalis_Principia_Mathematica_1687",
+        "source_doc_id": "phys-011"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "arg_intelligent_design",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        },
+        {
+          "source_id": "arg_intelligent_design",
+          "source_type": "Argument",
+          "type": "HAS_CONCLUSION"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_planets_not_mechanical",
+    "source_doc_id": "phys-011",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_lid_mechanism_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_lid_mechanism",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "Simultaneous stimulation of medium spiny neurons of direct and indirect pathway induces dyskinesia with levodopa",
+      "node_properties": {
+        "source_location": "Parkinson's disease section",
+        "truth_status": "supported",
+        "scope": "levodopa-induced dyskinesia",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.8,
+        "claim_type": "empirical",
+        "content": "Simultaneous stimulation of medium spiny neurons of direct and indirect pathway induces dyskinesia with levodopa",
+        "source_file": "Optogenetics and its application in neural degeneration and regeneration",
+        "source_doc_id": "med-043"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "pathway_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_yoon_lid",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_lid_mechanism",
+    "source_doc_id": "med-043",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_agreement_with_darwin_Claim_Evidence",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_agreement_with_darwin",
+      "current_type": "Claim",
+      "new_type": "Evidence",
+      "node_content": "The present theory will, in the first approximation, lead to the same energy levels as those obtained by Darwin, which are in agreement with experiment",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Section 6, final paragraph",
+        "truth_status": "supported",
+        "certainty_degree": 0.95,
+        "claim_type": "empirical",
+        "content": "The present theory will, in the first approximation, lead to the same energy levels as those obtained by Darwin, which are in agreement with experiment",
+        "source_file": "The_Quantum_Theory_of_the_Electron_-_Dirac_Equation_1928",
+        "source_doc_id": "phys-020",
+        "extraction_confidence": 0.95,
+        "text_span": "The present theory will thus, in the first approximation, lead to the same energy levels as those obtained by Darwin, which are in agreement with experiment"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "claim_main_thesis",
+          "target_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "target_id": "doc_phys020",
+          "target_type": "Document",
+          "type": "EXTRACTED_FROM"
+        },
+        {
+          "source_id": "ev_darwin_agreement",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_agreement_with_darwin",
+    "source_doc_id": "phys-020",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_latent_optimization_preferable_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_latent_optimization_preferable",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "Latent optimization is generally a preferable method for protein editing compared to latent interpolation",
+      "node_properties": {
+        "source_location": "Results, Text-guided Protein Editing",
+        "truth_status": "supported",
+        "scope": "protein editing methods",
+        "extraction_confidence": 0.85,
+        "certainty_degree": 0.8,
+        "claim_type": "empirical",
+        "text_span": "latent optimization is, in general, a preferable method for protein editing",
+        "content": "Latent optimization is generally a preferable method for protein editing compared to latent interpolation",
+        "source_file": "Liu_A_text-guided_protein_design_framework_2023",
+        "source_doc_id": "disc-1813"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "method_latent_optimization",
+          "target_type": "Method",
+          "type": "USES_METHOD"
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_latent_optimization_preferable",
+    "source_doc_id": "disc-1813",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_pvalue_uniform_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_pvalue_uniform",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "If the rejection regions are nested and P_\u03b8{X \u2208 S_\u03b1} = \u03b1 for all 0 < \u03b1 < 1, then the p-value is uniformly distributed over (0,1) under the null hypothesis",
+      "node_properties": {
+        "source_location": "Lemma 3.3.1(ii)",
+        "truth_status": "established",
+        "extraction_confidence": 0.98,
+        "certainty_degree": 1.0,
+        "claim_type": "theoretical",
+        "content": "If the rejection regions are nested and P_\u03b8{X \u2208 S_\u03b1} = \u03b1 for all 0 < \u03b1 < 1, then the p-value is uniformly distributed over (0,1) under the null hypothesis",
+        "source_file": "Testing Statistical Hypotheses_chunk1",
+        "source_doc_id": "disc-0251"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "conditional_statement"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_pvalue_uniform",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_2_3_iterations_optimal_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_2_3_iterations_optimal",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "2-3 iterations of the iterative training procedure provide the best performance",
+      "node_properties": {
+        "source_location": "Results - scDblFinder consistently outperforms alternative methods",
+        "truth_status": "supported",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.85,
+        "claim_type": "empirical",
+        "text_span": "We found that 2-3 iterations provided the best performance",
+        "content": "2-3 iterations of the iterative training procedure provide the best performance",
+        "source_file": "Doublet_identification_in_single-cell_sequencing_data_using_scDblFinder_2021",
+        "source_doc_id": "cs-008"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "procedure_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_2_3_iterations_optimal",
+    "source_doc_id": "cs-008",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_nmr_time_problem_Claim_Evidence",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_nmr_time_problem",
+      "current_type": "Claim",
+      "new_type": "Evidence",
+      "node_content": "Duration of NMR experiments increases rapidly with spectral resolution and dimensionality, imposing limitations due to low sample stability and excessive costs",
+      "node_properties": {
+        "source_location": "Introduction, paragraph 1",
+        "truth_status": "established",
+        "scope": "NMR spectroscopy",
+        "extraction_confidence": 0.95,
+        "certainty_degree": 0.95,
+        "claim_type": "empirical",
+        "text_span": "duration of NMR experiments increase rapidly with spectral resolution and dimensionality, which often imposes unbearable limitations due to low sample stability and/or excessive costs of NMR measurement time",
+        "content": "Duration of NMR experiments increases rapidly with spectral resolution and dimensionality, imposing limitations due to low sample stability and excessive costs",
+        "source_file": "Qu_Accelerated_Nuclear_Magnetic_Resonance_Spectroscopy_2019",
+        "source_doc_id": "disc-1811"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "q_main",
+          "target_type": "Question",
+          "type": "GENERATES"
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_nmr_time_problem",
+    "source_doc_id": "disc-1811",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_scs_treatment_response_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_scs_treatment_response",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "SCS can be used for monitoring and predicting the treatment response of metastatic tumors and screening novel molecular markers to optimize clinical drug treatment options",
+      "node_properties": {
+        "source_location": "Monitoring of treatment response",
+        "truth_status": "supported",
+        "extraction_confidence": 0.85,
+        "certainty_degree": 0.85,
+        "claim_type": "empirical",
+        "content": "SCS can be used for monitoring and predicting the treatment response of metastatic tumors and screening novel molecular markers to optimize clinical drug treatment options",
+        "source_file": "Single-cell_sequencing_a_promising_approach_for_uncovering_the_mechanisms_of_tumor_metastasis_2022",
+        "source_doc_id": "med-023"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "prediction_language"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_kim_mrcc",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "arg_scs_metastasis_tool",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        },
+        {
+          "source_id": "arg_scs_clinical_application",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        },
+        {
+          "source_id": "arg_scs_clinical_application",
+          "source_type": "Argument",
+          "type": "HAS_CONCLUSION"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_scs_treatment_response",
+    "source_doc_id": "med-023",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_fish_electricity_established_Claim_Evidence",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_fish_electricity_established",
+      "current_type": "Claim",
+      "new_type": "Evidence",
+      "node_content": "The existence of electricity in electric fish was established by the 1770s through experiments by Walsh and others showing the fluid passed through conductors and was stopped by insulators",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Section 2",
+        "truth_status": "established",
+        "certainty_degree": 0.9,
+        "claim_type": "empirical",
+        "content": "The existence of electricity in electric fish was established by the 1770s through experiments by Walsh and others showing the fluid passed through conductors and was stopped by insulators",
+        "source_file": "Luigi_Galvani_and_the_Debate_on_Animal_Electricity_1791",
+        "source_doc_id": "neuro-015",
+        "extraction_confidence": 0.92
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_fish_electricity",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "war_same_conductors",
+          "source_type": "Warrant",
+          "type": "JUSTIFIES"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_fish_electricity_established",
+    "source_doc_id": "neuro-015",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_rellich_hilbert_schmidt_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_rellich_hilbert_schmidt",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "A linear bounded self-adjoint (or normal) operator X in a Hilbert space H is compact if and only if X = \u03a3\u03bb\u2096 E\u2096 where E\u2096 are mutually orthogonal projections on finite-dimensional subspaces, |\u03bb\u2096| \u2192 0 as k \u2192 \u221e, and H = \u2295H\u2096 + H\u2080 where H\u2080 = X\u207b\u00b9(0)",
+      "node_properties": {
+        "source_location": "Rellich-Hilbert-Schmidt theorem",
+        "truth_status": "established",
+        "scope": "Hilbert space operators",
+        "extraction_confidence": 0.97,
+        "certainty_degree": 1.0,
+        "claim_type": "theoretical",
+        "content": "A linear bounded self-adjoint (or normal) operator X in a Hilbert space H is compact if and only if X = \u03a3\u03bb\u2096 E\u2096 where E\u2096 are mutually orthogonal projections on finite-dimensional subspaces, |\u03bb\u2096| \u2192 0 as k \u2192 \u221e, and H = \u2295H\u2096 + H\u2080 where H\u2080 = X\u207b\u00b9(0)",
+        "source_file": "Theory of groups representations and applications_1980_chunk9",
+        "source_doc_id": "math-005"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "conditional_statement"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "th_spectral_theory",
+          "target_type": "Theory",
+          "type": "SUPPORTS"
+        },
+        {
+          "target_id": "analogy_matrix_operator",
+          "target_type": "Analogy",
+          "type": "ANALOGOUS_TO"
+        },
+        {
+          "target_id": "pattern_decomposition",
+          "target_type": "Pattern",
+          "type": "INSTANTIATES"
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_rellich_hilbert_schmidt",
+    "source_doc_id": "math-005",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_aldini_all_animal_Claim_Evidence",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_aldini_all_animal",
+      "current_type": "Claim",
+      "new_type": "Evidence",
+      "node_content": "After 1800, Aldini performed numerous experiments with all-animal circuits containing parts of different animals",
+      "node_properties": {
+        "expansion_version": 2,
+        "source_location": "Section 9",
+        "truth_status": "established",
+        "certainty_degree": 0.9,
+        "claim_type": "empirical",
+        "content": "After 1800, Aldini performed numerous experiments with all-animal circuits containing parts of different animals",
+        "source_file": "Luigi_Galvani_and_the_Debate_on_Animal_Electricity_1791",
+        "source_doc_id": "neuro-015",
+        "extraction_confidence": 0.9
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_aldini_all_animal",
+    "source_doc_id": "neuro-015",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_sequence_length_range_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_sequence_length_range",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "AlphaFold DB provides predictions for proteins with sequence lengths of 16-2700 amino acids",
+      "node_properties": {
+        "source_location": "Table 1",
+        "truth_status": "established",
+        "scope": "database coverage",
+        "extraction_confidence": 0.95,
+        "certainty_degree": 0.95,
+        "claim_type": "empirical",
+        "text_span": "The data set contains proteins with sequence lengths of 16-2700",
+        "content": "AlphaFold DB provides predictions for proteins with sequence lengths of 16-2700 amino acids",
+        "source_file": "AlphaFold Protein Structure Database - massively expanding the structural coverage of protein-sequence space with high-accuracy models",
+        "source_doc_id": "chem-019"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "prediction_language"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_sequence_length_range",
+    "source_doc_id": "chem-019",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_casp14_performance_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_casp14_performance",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "AlphaFold demonstrated considerable improvement over previous methods in CASP14 with routinely high accuracy",
+      "node_properties": {
+        "source_location": "Introduction",
+        "truth_status": "established",
+        "scope": "CASP14 competition",
+        "extraction_confidence": 0.95,
+        "certainty_degree": 0.95,
+        "claim_type": "empirical",
+        "text_span": "demonstrated a considerable improvement over previous methods in terms of providing routinely high accuracy",
+        "content": "AlphaFold demonstrated considerable improvement over previous methods in CASP14 with routinely high accuracy",
+        "source_file": "Highly accurate protein structure prediction for the human proteome",
+        "source_doc_id": "med-064"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_casp14_results",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "ev_cameo_evaluation",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "war_benchmark_validity",
+          "source_type": "Warrant",
+          "type": "JUSTIFIES"
+        },
+        {
+          "source_id": "arg_main",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_casp14_performance",
+    "source_doc_id": "med-064",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_computational_007_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_computational_007",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "Large-scale bioinformatics analysis requiring prediction of massive numbers of protein structures is computationally expensive, redundant, and contributes to significant carbon footprint",
+      "node_properties": {
+        "source_location": "Introduction",
+        "truth_status": "supported",
+        "extraction_confidence": 0.88,
+        "certainty_degree": 0.9,
+        "claim_type": "empirical",
+        "text_span": "the necessity to predict a massive number of protein structures becomes computationally expensive and redundant, contributing to a significant carbon footprint",
+        "content": "Large-scale bioinformatics analysis requiring prediction of massive numbers of protein structures is computationally expensive, redundant, and contributes to significant carbon footprint",
+        "source_file": "AlphaFold Protein Structure Database in 2024_providing structure coverage for over 214 million protein sequences",
+        "source_doc_id": "cs-027"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "prediction_language"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "arg_database_necessity",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_computational_007",
+    "source_doc_id": "cs-027",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_sg_filter_advantage_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_sg_filter_advantage",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "Savitzky-Golay filter preserves local features better than existing preprocessing methods while reducing noise",
+      "node_properties": {
+        "source_location": "Introduction, Section 3.2",
+        "truth_status": "proposed",
+        "extraction_confidence": 0.8,
+        "certainty_degree": 0.75,
+        "claim_type": "methodological",
+        "text_span": "SG filter is a low-pass finite impulse response filter depending on local polynomial regression. It is optimised to reduce low-square error when fitting polynomials to frames of noise data",
+        "content": "Savitzky-Golay filter preserves local features better than existing preprocessing methods while reducing noise",
+        "source_file": "Efficient Framework for Brain Tumour Classification using Hierarchical Deep Learning Neural Network Classifier",
+        "source_doc_id": "cs-011"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "question_preprocessing",
+          "target_type": "Question",
+          "type": "ADDRESSES"
+        },
+        {
+          "source_id": "warrant_noise_reduction",
+          "source_type": "Warrant",
+          "type": "JUSTIFIES"
+        },
+        {
+          "source_id": "arg_preprocessing",
+          "source_type": "Argument",
+          "type": "HAS_CONCLUSION"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_sg_filter_advantage",
+    "source_doc_id": "cs-011",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_complex_models_better_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_complex_models_better",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "CONUS-scale deep learning networks have smaller test errors than alternative methods trained point-by-point, contrary to conventional statistical wisdom that simpler models are more robust",
+      "node_properties": {
+        "source_location": "Discussion, Section 4",
+        "truth_status": "supported",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.88,
+        "claim_type": "empirical",
+        "text_span": "Conventional statistical wisdom suggests that simpler models are more robust... However, the present work shows the CONUS-scale deep learning networks have smaller test errors than three alternative methods trained point-by-point",
+        "content": "CONUS-scale deep learning networks have smaller test errors than alternative methods trained point-by-point, contrary to conventional statistical wisdom that simpler models are more robust",
+        "source_file": "Prolongation_of_SMAP_to_Spatiotemporally_Seamless_Coverage_of_Continental_U.S._Using_a_Deep_Learning_2017",
+        "source_doc_id": "cs-018"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "claim_lsm_bias",
+          "target_type": "Claim",
+          "type": "CONTRADICTS"
+        },
+        {
+          "source_id": "reb_simpler_better",
+          "source_type": "Rebuttal",
+          "type": "REBUTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_complex_models_better",
+    "source_doc_id": "cs-018",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_single_double_angle_Claim_Evidence",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_single_double_angle",
+      "current_type": "Claim",
+      "new_type": "Evidence",
+      "node_content": "The bent-bond description of double bonds predicts a single-bond:double-bond angle of 125\u00b016', which is close to experimental values for many molecules",
+      "node_properties": {
+        "source_location": "Section 4-8",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.9,
+        "claim_type": "empirical",
+        "text_span": "the tetrahedral value 125\u00b016' for the single-bond: double-bond angle",
+        "content": "The bent-bond description of double bonds predicts a single-bond:double-bond angle of 125\u00b016', which is close to experimental values for many molecules",
+        "source_file": "The Nature of the Chemical Bond and the Structure of Molecules and Crystals_1960_partial_backup_20251204_094503",
+        "source_doc_id": "chem-024"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_propylene_angle",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_single_double_angle",
+    "source_doc_id": "chem-024",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_order_robustness_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_order_robustness",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "The method is generally robust with respect to the number and order of derivatives included in the nonlinear function N",
+      "node_properties": {
+        "source_location": "Section 3.1",
+        "truth_status": "supported",
+        "scope": "derivative order selection",
+        "extraction_confidence": 0.85,
+        "certainty_degree": 0.8,
+        "claim_type": "empirical",
+        "text_span": "the method seems to be generally robust with respect to the number and order of derivatives included in the nonlinear function N",
+        "content": "The method is generally robust with respect to the number and order of derivatives included in the nonlinear function N",
+        "source_file": "Raissi_Deep_Hidden_Physics_Models_Deep_2018",
+        "source_doc_id": "disc-1860"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": "ev_burgers_order_1",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "ev_burgers_order_2",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "ev_burgers_order_3",
+          "source_type": "Evidence",
+          "type": "SUPPORTS"
+        },
+        {
+          "source_id": "exp_burgers_order",
+          "source_type": "Experiment",
+          "type": "TESTS"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_order_robustness",
+    "source_doc_id": "disc-1860",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_two_micropore_mechanisms_Claim_Mechanism",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_two_micropore_mechanisms",
+      "current_type": "Claim",
+      "new_type": "Mechanism",
+      "node_content": "There are likely two different micropore filling mechanisms: the first at low p/p\u00b0 involving entry of individual molecules into very narrow pores; the second at somewhat higher p/p\u00b0 being a cooperative process involving interaction between adsorbate molecules",
+      "node_properties": {
+        "source_location": "Section 8.1",
+        "truth_status": "proposed",
+        "extraction_confidence": 0.88,
+        "certainty_degree": 0.8,
+        "claim_type": "theoretical",
+        "content": "There are likely two different micropore filling mechanisms: the first at low p/p\u00b0 involving entry of individual molecules into very narrow pores; the second at somewhat higher p/p\u00b0 being a cooperative process involving interaction between adsorbate molecules",
+        "source_file": "Sing_Reporting_physisorption_data_for_gassolid_1985",
+        "source_doc_id": "disc-1670"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "mechanism_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "claim_no_micropore_distribution_method",
+          "target_type": "Claim",
+          "type": "SUPPORTS"
+        },
+        {
+          "target_id": "oq_micropore_mechanisms",
+          "target_type": "OpenQuestion",
+          "type": "ADDRESSES"
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_two_micropore_mechanisms",
+    "source_doc_id": "disc-1670",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_peak_prediction_sensitivity_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_peak_prediction_sensitivity",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "The peak prediction algorithm was tuned on ABI-processed traces and works well only when the trace processing includes a step to render the peak spacing relatively uniform",
+      "node_properties": {
+        "source_location": "Sensitivity to Lane-Processing Method",
+        "truth_status": "supported",
+        "extraction_confidence": 0.9,
+        "certainty_degree": 0.85,
+        "claim_type": "methodological",
+        "controversial": "yes",
+        "content": "The peak prediction algorithm was tuned on ABI-processed traces and works well only when the trace processing includes a step to render the peak spacing relatively uniform",
+        "source_file": "Ewing_Base-Calling_of_Automated_Sequencer_Traces_1998",
+        "source_doc_id": "disc-0146"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "prediction_language"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_peak_prediction_sensitivity",
+    "source_doc_id": "disc-0146",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_058_Claim_Hypothesis",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_058",
+      "current_type": "Claim",
+      "new_type": "Hypothesis",
+      "node_content": "Random ensemble stimulation with simultaneous imaging could be used to construct a predictive model of the network under study",
+      "node_properties": {
+        "source_location": "Optimally designing perturbations",
+        "truth_status": "proposed",
+        "scope": "experimental design",
+        "extraction_confidence": 0.8,
+        "certainty_degree": 0.8,
+        "claim_type": "methodological",
+        "text_span": "one could instead use random ensemble stimulation with simultaneous imaging to first construct a predictive model of the network under study",
+        "content": "Random ensemble stimulation with simultaneous imaging could be used to construct a predictive model of the network under study",
+        "source_file": "Probing neural codes with two-photon holographic optogenetics",
+        "source_doc_id": "med-042"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "prediction_language"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": null,
+          "target_type": null,
+          "type": null
+        },
+        {
+          "source_id": null,
+          "source_type": null,
+          "type": null
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_058",
+    "source_doc_id": "med-042",
+    "pressure_point": "misclassified"
+  },
+  {
+    "sample_id": "p7_rt_claim_network_heterogeneous_Claim_Method",
+    "task_type": "retype_node",
+    "context": {
+      "node_id": "claim_network_heterogeneous",
+      "current_type": "Claim",
+      "new_type": "Method",
+      "node_content": "Biological networks are heterogeneous, making it reasonable to use more than one method for catching essential proteins",
+      "node_properties": {
+        "source_location": "Conclusions",
+        "truth_status": "proposed",
+        "certainty_degree": 0.8,
+        "claim_type": "theoretical",
+        "content": "Biological networks are heterogeneous, making it reasonable to use more than one method for catching essential proteins",
+        "source_file": "Chin_cytoHubba_identifying_hub_objects_and_2014",
+        "source_doc_id": "disc-0167",
+        "scope": "biological network analysis",
+        "extraction_confidence": 0.85,
+        "controversial": "yes",
+        "text_span": "Since the biological network is heterogeneous, it is reasonable to use more than one method for catching essential proteins"
+      },
+      "retype_reason": "misclassified",
+      "type_indicators": [
+        "method_keyword"
+      ],
+      "property_mapping": {},
+      "existing_edges": [
+        {
+          "target_id": "oq_method_combination",
+          "target_type": "OpenQuestion",
+          "type": "GENERATES"
+        },
+        {
+          "source_id": "arg_multiple_methods",
+          "source_type": "Argument",
+          "type": "HAS_PREMISE"
+        }
+      ]
+    },
+    "target": "",
+    "node_id": "claim_network_heterogeneous",
+    "source_doc_id": "disc-0167",
+    "pressure_point": "misclassified"
+  }
+]

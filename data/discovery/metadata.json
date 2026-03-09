@@ -1,0 +1,17 @@
+{
+  "extraction_timestamp": "2025-12-12T10:46:14.863089",
+  "tasks": [
+    "experiment_design"
+  ],
+  "limits": {
+    "open_question_elaboration": 1000,
+    "hypothesis_proposal": 1000,
+    "mechanism_proposal": 1000,
+    "experiment_design": 1000,
+    "rival_hypothesis_generation": 1000
+  },
+  "counts": {
+    "experiment_design": 865
+  },
+  "total_samples": 865
+}

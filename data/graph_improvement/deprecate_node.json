@@ -1,0 +1,3634 @@
+[
+  {
+    "sample_id": "p7_dn_claim_pharma_limitation_claim_optogenetics_dual_features",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_pharma_limitation",
+      "node_type": "Claim",
+      "node_content": "Pharmacologic therapy can provide spatial specificity but lacks temporal control of cellular processes",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_optogenetics_dual_features: Optogenetics provides both spatial and temporal precision in controlling neurons, overcoming limitations of existing treatments",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_pharma_limitation",
+    "source_doc_id": "med-043",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_tokamak_beta_theoretical_claim_tokamak_beta_experimental",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_tokamak_beta_theoretical",
+      "node_type": "Claim",
+      "node_content": "Tokamak theoretical upper limit for beta is approximately equal to aspect ratio A",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_tokamak_beta_experimental: Current Tokamak experiments achieve beta of approximately 0.5 with scaling suggesting lower values at higher currents",
+      "refuting_evidence": "- ev_tokamak_beta: Tokamak experiments achieving beta ~ 0.5 with q ~ 4-5"
+    },
+    "target": "",
+    "node_id": "claim_tokamak_beta_theoretical",
+    "source_doc_id": "phys-057",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_lipid_loss_white_matter_claim_second_upper_more_lipids",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_lipid_loss_white_matter",
+      "node_type": "Claim",
+      "node_content": "No more than 0.3% of tissue lipides other than strandin is lost in washing of white matter extracts",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_second_upper_more_lipids: Second upper phases contain more lipides than corresponding first upper phases due to removal of distribution-altering mineral salts in first wash",
+      "refuting_evidence": "- ev_table_ii: Comparative data on lipid and non-lipid removal across tissues (white matter, gray matter, liver, muscle) showing first washing removes essentially all non-lipide contaminants w...\n- ev_table_iii: Successive upper phase analysis showing lipides increased markedly from first to second upper phase, remained constant third to fourth, then decreased by factor of ~2.7 distribu..."
+    },
+    "target": "",
+    "node_id": "claim_lipid_loss_white_matter",
+    "source_doc_id": "bio-022",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_024_claim_020",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_024",
+      "node_type": "Claim",
+      "node_content": "In vivo global mRNA half-life is approximately 6.8 min, whereas in vitro mRNA half-life is approximately 13 min",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_020: Matthies et al. performed the synthesis and assembly of Caldalkalibacillus thermarum ATP synthase, a 542-kDa membrane protein consisting of 25 individual proteins arranged into eight subunits",
+      "refuting_evidence": "- ev_004: Matthies et al. achieved synthesis and assembly of 542-kDa ATP synthase consisting of 25 individual proteins\n- ev_005: Shin et al. demonstrated complete in vitro DNA replication, synthesis, and assembly of bacteriophage T7 from 60 genes\n- ev_008: RF-1 deletion strain showed 250% improvement in nsAA incorporation compared to parent strain\n- ev_009: Guarino and DeLisa achieved 50-100 \u03bcg/mL yields of glycosylated AcrA protein\n- ev_010: VLP yields improved up to 15-fold compared to in vivo production"
+    },
+    "target": "",
+    "node_id": "claim_024",
+    "source_doc_id": "bio-033",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_reticular_plexus_not_network_claim_no_anastomosis_retina",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_reticular_plexus_not_network",
+      "node_type": "Claim",
+      "node_content": "The external reticular layer is constituted by fibers from cone/rod feet, bipolar cells, and stellate cells, all interweaving to form a very tight plexus, but not a network as Tartuferi maintains",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_no_anastomosis_retina: The fibrils from cone/rod feet do not anastomose with those emanating from the upper end of bipolar cells; they always terminate freely when impregnation is fine and complete",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_reticular_plexus_not_network",
+    "source_doc_id": "neuro-017",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_thermodynamic_vs_practical_nobility_claim_diagrams_predict_equilibria",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_thermodynamic_vs_practical_nobility",
+      "node_type": "Claim",
+      "node_content": "The thermodynamic nobility of metals (based on immunity domain) can differ appreciably from practical nobility due to passivation effects and kinetic factors",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_diagrams_predict_equilibria: For every electrochemical reaction involving gases and/or dissolved substances, there exists an equilibrium constant whose value is a function of partial pressures, activities, and electrode potential",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_thermodynamic_vs_practical_nobility",
+    "source_doc_id": "mat-004",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_041_claim_038",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_041",
+      "node_type": "Claim",
+      "node_content": "The Nanking examination compound could hold 7,500 candidates in 1630 and 17,000 in 1850",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_038: Han Learning and evidential research had penetrated civil examinations throughout the empire beginning in the late eighteenth century through individual choices made by examiners tied to the Yangtzu delta",
+      "refuting_evidence": "- ev_007: Albayrak and Swartz produced ~1.5 mg/mL sfGFP containing pAzF with 50%-88% amber suppression efficiency\n- ev_009: Guarino and DeLisa achieved 50-100 \u03bcg/mL yields of glycosylated AcrA protein"
+    },
+    "target": "",
+    "node_id": "claim_041",
+    "source_doc_id": "phys-078",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_existing_methods_inadequate_claim_main_achievement",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_existing_methods_inadequate",
+      "node_type": "Claim",
+      "node_content": "Existing methods fall far short of atomic accuracy, especially when no homologous structure is available",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_achievement: AlphaFold is the first computational method that can regularly predict protein structures with atomic accuracy even in cases in which no similar structure is known",
+      "refuting_evidence": "- ev_casp14_results: CASP14 assessment results showing AlphaFold's median backbone accuracy of 0.96 \u00c5 r.m.s.d.95 versus 2.8 \u00c5 for the next best method\n- ev_pdb_validation: Validation on 10,795 recent PDB structures showing median backbone r.m.s.d. of 1.46 \u00c5 for full chains\n- ev_zinc_binding: CASP14 target T1056 (PDB 6YJ1) showing accurate zinc-binding site prediction with correct side chains even without explicit zinc ion prediction"
+    },
+    "target": "",
+    "node_id": "claim_existing_methods_inadequate",
+    "source_doc_id": "med-063",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_no_basis_commitment_claim_interpretability_tradeoff",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_no_basis_commitment",
+      "node_type": "Claim",
+      "node_content": "Using neural networks to represent nonlinear dynamics eliminates the need to commit to a particular family of basis functions",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_interpretability_tradeoff: Using neural networks for nonlinear dynamics representation provides expressiveness at the cost of losing interpretability of the learned dynamics",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_no_basis_commitment",
+    "source_doc_id": "disc-1860",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_chlorate_perchlorate_stable_claim_chlorate_kinetic_barrier",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_chlorate_perchlorate_stable",
+      "node_type": "Claim",
+      "node_content": "From a purely thermodynamic point of view, the chloride-perchlorate system is the most stable system for chlorine in aqueous solution",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_chlorate_kinetic_barrier: The chlorate to perchlorate transformation is very slow at room temperature, causing practical transformation to stop at the chlorate stage",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_chlorate_perchlorate_stable",
+    "source_doc_id": "mat-004",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_computational_hardness_claim_main_contribution",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_computational_hardness",
+      "node_type": "Claim",
+      "node_content": "Finding a state avoiding all events can be computationally hard even when the LLL applies, under standard complexity assumptions",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_contribution: Scissor can identify cell subpopulations from single-cell data that are associated with a given phenotype by integrating phenotype-associated bulk expression data",
+      "refuting_evidence": "- ev_designability_40_scrmsd: 40% of FrameDiff samples achieve scRMSD < 2\u00c5 with noise scale 0.1 and 100 designed sequences\n- ev_foldingdiff_comparison: FrameDiff achieves 60% scTM > 0.5 vs FoldingDiff's 6% on same evaluation protocol\n- ev_permutation_oracle: Algorithm 3 implements efficient resampling oracle for permutations based on Fisher-Yates shuffle\n- ev_matching_oracle: Algorithm 4 implements efficient resampling oracle for perfect matchings in complete graphs\n- ev_spanning_tree_oracle: Algorithm 5 implements efficient resampling oracle for spanning trees in complete graphs"
+    },
+    "target": "",
+    "node_id": "claim_computational_hardness",
+    "source_doc_id": "disc-1815",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_calculated_alpha_discrepancy_claim_alpha_calculation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_calculated_alpha_discrepancy",
+      "node_type": "Claim",
+      "node_content": "If N is taken as unity and experimental values of \u03b8 and K\u221e are used, the calculated value of \u03b1 appears to be about four times greater than that obtained from actual measurements",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_alpha_calculation: The coefficient \u03b1 can only be calculated with the aid of other experimental data, particularly K\u221e and \u03b8",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_calculated_alpha_discrepancy",
+    "source_doc_id": "phys-055",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_europe_opposition_claim_efsa_conclusion",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_europe_opposition",
+      "node_type": "Claim",
+      "node_content": "Animal cloning for food production in Europe meets with considerable opposition",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_efsa_conclusion: The European Food Safety Authority has drawn similar conclusions about safety of meat from clones",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_europe_opposition",
+    "source_doc_id": "bio-017",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_cdw_monolayer_enhancement_claim_cdw_monolayer_contested",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_cdw_monolayer_enhancement",
+      "node_type": "Claim",
+      "node_content": "A considerable enhancement of the CDW transition temperature from TCDW = 33 K in bulk to TCDW = 145 K in monolayer 2H-NbSe2 was reported",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_cdw_monolayer_contested: Other authors have not found enhancement of CDW transition temperature in monolayer NbSe2 and reported 3\u00d73 periodicity",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_cdw_monolayer_enhancement",
+    "source_doc_id": "disc-1527",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_shetty_hybrid_claim_sahayaarthy_single",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_shetty_hybrid",
+      "node_type": "Claim",
+      "node_content": "Hybrid systems achieve 89% accuracy for heart disease prediction",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_sahayaarthy_single: Use of single algorithm results in better accuracy than hybridization for heart disease prediction",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_shetty_hybrid",
+    "source_doc_id": "phys-071",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_lasso_no_oracle_claim_adaptive_lasso_oracle",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_lasso_no_oracle",
+      "node_type": "Claim",
+      "node_content": "Lasso does not have oracle properties",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_adaptive_lasso_oracle: Adaptive Lasso has oracle properties in finite parameter setting",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_lasso_no_oracle",
+    "source_doc_id": "disc-1849",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_fast_reactor_doppler_claim_doppler_safety",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_fast_reactor_doppler",
+      "node_type": "Claim",
+      "node_content": "In fast reactors, the Doppler effect may produce net positive reactivity because the neutron spectrum spans resonance regions of both fertile and fissile materials, increasing both capture and fission",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_doppler_safety: The Doppler effect becomes the principal mechanism acting to terminate power excursions in reactor safety analysis, despite being small during normal operation",
+      "refuting_evidence": "- ev_temperature_coefficients_table: Table of temperature coefficients for different reactor types showing Doppler coefficients of -4 to -1 pcm/\u00b0K for BWR/PWR, -7 for HTGR, -0.6 to -2.5 for LMFBR; void coefficients..."
+    },
+    "target": "",
+    "node_id": "claim_fast_reactor_doppler",
+    "source_doc_id": "phys-053",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_sensitivity_tradeoff_claim_mummer_fastest",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sensitivity_tradeoff",
+      "node_type": "Claim",
+      "node_content": "At default settings, MUMmer is less sensitive at detecting matches than AVID, BLASTZ, and LAGAN",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_mummer_fastest: MUMmer is among the fastest programs for large-scale alignment",
+      "refuting_evidence": "- ev_speed_comparison: MUMmer reported 4 to 110 times faster than AVID, BLASTZ, and LAGAN in recent tests"
+    },
+    "target": "",
+    "node_id": "claim_sensitivity_tradeoff",
+    "source_doc_id": "disc-0194",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_main_negative_claim_binary_auc",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_main_negative",
+      "node_type": "Claim",
+      "node_content": "Current deep learning algorithms are ineffective for classifying multi-class retinal images from small datasets",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_binary_auc: VGG19-TL-RF predicted abnormal retinal disease status with AUC of 0.903, sensitivity of 80.3%, and specificity of 85.5%",
+      "refuting_evidence": "- ev_binary_roc: ROC analysis for normal vs abnormal classification: AUC 0.903, sensitivity 80.3%, specificity 85.5%"
+    },
+    "target": "",
+    "node_id": "claim_main_negative",
+    "source_doc_id": "med-030",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_progressive_quality_claim_divergent_unreliable",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_progressive_quality",
+      "node_type": "Claim",
+      "node_content": "In simple cases, the quality of progressive alignments is excellent as judged by ability to correctly align corresponding domains from sequences of known structure",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_divergent_unreliable: When all sequences are highly divergent (less than ~25-30% identity between any pair), the progressive approach becomes much less reliable",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_progressive_quality",
+    "source_doc_id": "bio-023",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_lsm_bias_claim_complex_models_better",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_lsm_bias",
+      "node_type": "Claim",
+      "node_content": "Land surface models may differ significantly from observations with notable biases that vary by region, model, season, and soil depths",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_complex_models_better: CONUS-scale deep learning networks have smaller test errors than alternative methods trained point-by-point, contrary to conventional statistical wisdom that simpler models are more robust",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_lsm_bias",
+    "source_doc_id": "cs-018",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_polyatomic_complexity_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_polyatomic_complexity",
+      "node_type": "Claim",
+      "node_content": "Collisions of polyatomic molecules remain too complex for complete theoretical understanding despite their importance",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_polyatomic_complexity",
+    "source_doc_id": "disc-0152",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_halo_limitations_claim_arch_superior",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_halo_limitations",
+      "node_type": "Claim",
+      "node_content": "Halorhodopsins have performance limitations including low current magnitude and tendency to get stuck in an inactivated state when illuminated for tens of seconds, with slow recovery taking tens of minutes",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_arch_superior: Archaerhodopsin-3 (Arch) from Halobacterium sodomense is capable of high amplitude neural silencing - the first that could support complete 100% shutdown of neurons in awake behaving animals - and has rapid recovery after extended illumination",
+      "refuting_evidence": "- ev_arch_100_percent: Archaerhodopsin-3 achieved complete 100% shutdown of neurons in awake behaving animals"
+    },
+    "target": "",
+    "node_id": "claim_halo_limitations",
+    "source_doc_id": "neuro-013",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_cnn_limitation_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_cnn_limitation",
+      "node_type": "Claim",
+      "node_content": "Traditional deep learning methods including CNNs have not leveraged related information from points with a large span of vibration signal data",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_cnn_limitation",
+    "source_doc_id": "cs-005",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_organic_duality_law_claim_left_hemisphere_1865",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_organic_duality_law",
+      "node_type": "Claim",
+      "node_content": "Two organs that are equal and symmetrical have the same attributes",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_left_hemisphere_1865: True aph\u00e9mie is linked to lesions of the third left frontal convolution",
+      "refuting_evidence": "- ev_25_patients_1863: Over 25 patients with aph\u00e9mie described in 1863, all with lesions of the left hemisphere and all but one with pathologic involvement including the third left frontal convolution\n- ev_ten_observations_1863: Ten observations of aph\u00e9mie in which diverse lesions in the third frontal convolution were found at autopsy"
+    },
+    "target": "",
+    "node_id": "claim_organic_duality_law",
+    "source_doc_id": "neuro-016",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_schmid_ke_varies_claim_helmholtz_ke_independent",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_schmid_ke_varies",
+      "node_type": "Claim",
+      "node_content": "According to Schmid theory, ke should vary as r\u00b2 (pore radius squared), in contrast to Helmholtz-Smoluchowski theory",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_helmholtz_ke_independent: According to the Helmholtz-Smoluchowski theory, ke should be relatively independent of pore size",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_schmid_ke_varies",
+    "source_doc_id": "mat-005",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_nv_predicted_sensitivity_claim_nv_actual_sensitivity",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_nv_predicted_sensitivity",
+      "node_type": "Claim",
+      "node_content": "The predicted sensitivity of diamond magnetometers using NV center ensembles is 250 aT/\u221aHz/cm^(-3/2).",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_nv_actual_sensitivity: Even the most advanced NV ensemble devices are currently limited to ~1 pT/\u221aHz, operating several orders of magnitude above the theory limit.",
+      "refuting_evidence": "- ev_nv_ensemble_limit: Most advanced NV ensemble devices limited to ~1 pT/\u221aHz, several orders of magnitude above theory limit of 250 aT/\u221aHz/cm^(-3/2)"
+    },
+    "target": "",
+    "node_id": "claim_nv_predicted_sensitivity",
+    "source_doc_id": "phys-075",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_fine_sand_ripple_transition_claim_air_water_ripple_difference",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_fine_sand_ripple_transition",
+      "node_type": "Claim",
+      "node_content": "Very fine sand (peak diameter less than 0.15mm) shows a transition from normal impact ripples to a new type of discontinuous ripple pattern when wind strength exceeds a critical value",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_air_water_ripple_difference: Sand ripples in air and water are fundamentally different phenomena despite superficial similarity - air ripples result from grain impact mechanisms while water ripples result from fluid drag mechanisms",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_fine_sand_ripple_transition",
+    "source_doc_id": "phys-056",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_wang_no_blowup_claim_cheap_ns_blowup",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_wang_no_blowup",
+      "node_type": "Claim",
+      "node_content": "Wang's modified Navier-Stokes equation has global existence for all initial data in H^1",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_cheap_ns_blowup: The cheap Navier-Stokes equation admits solutions that blow up in finite time",
+      "refuting_evidence": "- ev_cheap_ns_proof: Proof that cheap Navier-Stokes preserves non-negativity of Fourier transform and that Picard iterates grow without bound"
+    },
+    "target": "",
+    "node_id": "claim_wang_no_blowup",
+    "source_doc_id": "disc-1862",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_no_difference_winter_claim_assumed_corollary",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_no_difference_winter",
+      "node_type": "Claim",
+      "node_content": "There was no significant difference in A&E use between inner city population (King's) and winter population in Eastbourne",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_assumed_corollary: It has been assumed that A&E use is less inappropriate in non-inner-city areas",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_no_difference_winter",
+    "source_doc_id": "phys-022",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_beg_bound_claim_main_result",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_beg_bound",
+      "node_type": "Claim",
+      "node_content": "Beg et al. obtained a bound M_R > 230 GeV using muon decay data with light left-handed neutrino",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_result: An organism's efficiency in converting free energy to work divided by temperature equals the growth rate of the organism compared with the overall population when performing Bayesian inference",
+      "refuting_evidence": "- ev_chromatogram: Paper chromatogram showing spots corresponding to glycine, \u03b1-alanine, \u03b2-alanine, and possibly aspartic acid and \u03b1-amino-n-butyric acid\n- ev_rf_values: Rf values, spot shapes, and colors matched between known amino acid standards, unknowns, and mixtures\n- ev_null_result: Observed fringe displacement was less than 0.01 of the distance between fringes, compared to expected 0.4 fringes\n- ev_s_measurement: Measured value of S parameter from polarization correlation experiments\n- ev_internal_mae: AI achieved MAE of 1.10 U (95% CI: 1.07, 1.12) on internal test set for daily insulin dosage prediction"
+    },
+    "target": "",
+    "node_id": "claim_beg_bound",
+    "source_doc_id": "phys-034",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_overfitting_resistance_claim_overfitting_can_occur",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_overfitting_resistance",
+      "node_type": "Claim",
+      "node_content": "Boosting seems resistant to overfitting, with test error consistently decreasing and then leveling off as more classifiers are added",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_overfitting_can_occur: Boosting can overfit in certain situations, particularly with noisy data or inappropriate base learners",
+      "refuting_evidence": "- ev_overfitting_example: Example showing boosting overfits on two spherical Gaussians with 25% Bayes error\n- ev_ridgeway_overfit: Example showing dramatic overfitting when using 4-terminal node trees vs stumps"
+    },
+    "target": "",
+    "node_id": "claim_overfitting_resistance",
+    "source_doc_id": "disc-0520",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_prior_ortho_success_claim_chatgpt_not_6th_grade",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_prior_ortho_success",
+      "node_type": "Claim",
+      "node_content": "In a previous study on orthopaedic surgery online patient education material, ChatGPT was capable of reducing the reading level to that of 6th graders",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_chatgpt_not_6th_grade: ChatGPT could not achieve the recommended 6th-grade reading level for the tested materials",
+      "refuting_evidence": "- ev_chatgpt_jama_results: ChatGPT reduced JAMA article from grade 11 to grade 9-10, word count from 525 to 421-534\n- ev_chatgpt_cochrane_results: ChatGPT reduced Cochrane summary from grade 17 to grade 11-13, word count from 365 to 290-315\n- ev_chatgpt_ejcn_results: ChatGPT could not reduce EJCN article below grade 10, word count reduced from 1013 to 563-818"
+    },
+    "target": "",
+    "node_id": "claim_prior_ortho_success",
+    "source_doc_id": "med-056",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_summer_difference_claim_assumed_corollary",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_summer_difference",
+      "node_type": "Claim",
+      "node_content": "Summer attendance at Eastbourne showed significantly greater primary care use than King's College Hospital",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_assumed_corollary: It has been assumed that A&E use is less inappropriate in non-inner-city areas",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_summer_difference",
+    "source_doc_id": "phys-022",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_smlm_live_challenge_claim_smlm_resolution",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_smlm_live_challenge",
+      "node_type": "Claim",
+      "node_content": "The time necessary to accumulate enough localizations and high illumination intensities makes SMLM challenging for live samples",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_smlm_resolution: SMLM reconstructs images at 10 to 15 nm resolution, with final resolution depending on fluorophore brightness, labeling density, and capacity to accurately detect individual fluorophores",
+      "refuting_evidence": "- ev_smlm_10_15nm: SMLM reconstructs images at 10 to 15 nm resolution\n- ev_smlm_localization: SMLM localization precision can be improved to sub-100-nm range along optical axis using astigmatic or helical optical distortions or bi-plane detection"
+    },
+    "target": "",
+    "node_id": "claim_smlm_live_challenge",
+    "source_doc_id": "bio-036",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_randomization_not_comparability_claim_common_answer_randomization",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_randomization_not_comparability",
+      "node_type": "Claim",
+      "node_content": "The role of randomization vis-\u00e0-vis the validity of causal inference is not to promote comparability, but rather to ensure the accuracy of the intervention by removing systematic error",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_common_answer_randomization: A common answer is that randomization ensures comparability through even distribution of potential confounders among patients in test and control groups",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_randomization_not_comparability",
+    "source_doc_id": "med-003",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_optogenetics_dual_features_claim_dbs_limitation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_optogenetics_dual_features",
+      "node_type": "Claim",
+      "node_content": "Optogenetics provides both spatial and temporal precision in controlling neurons, overcoming limitations of existing treatments",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_dbs_limitation: Deep brain stimulation provides precise temporal control of neurons but lacks spatial specificity",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_optogenetics_dual_features",
+    "source_doc_id": "med-043",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_moral_breach_claim_acting_against_values",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_moral_breach",
+      "node_type": "Claim",
+      "node_content": "Subjects have learned from childhood that it is a fundamental breach of moral conduct to hurt another person against his will",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_acting_against_values: Many subjects were acting against their own values when punishing the victim, expressing deep disapproval while still complying",
+      "refuting_evidence": "- ev_defiant_quotes: Transcribed remarks of defiant subjects showing moral reasoning and distress"
+    },
+    "target": "",
+    "node_id": "claim_moral_breach",
+    "source_doc_id": "psych-002",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_non_uniqueness_claim_global_existence",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_non_uniqueness",
+      "node_type": "Claim",
+      "node_content": "Non-uniqueness of weak solutions may occur",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_global_existence: For initial data and forcing vanishing at infinity, there exists a global suitable weak solution",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_non_uniqueness",
+    "source_doc_id": "disc-1862",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_ks_superior_kolmogorov_claim_chi_squared_can_outperform",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ks_superior_kolmogorov",
+      "node_type": "Claim",
+      "node_content": "The Kolmogorov-Smirnov test is asymptotically superior to the Chi-squared test when measuring deviations using Kolmogorov-Smirnov distance",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_chi_squared_can_outperform: Chi-squared test can asymptotically outperform Kolmogorov-Smirnov test when using L2 distance between densities",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_ks_superior_kolmogorov",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_brain_regeneration_old_claim_brain_regeneration_new",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_brain_regeneration_old",
+      "node_type": "Claim",
+      "node_content": "It was previously believed that the brain is a non-regenerative tissue",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_brain_regeneration_new: The injured brain has regenerative potential",
+      "refuting_evidence": "- ev_jigsaw_peptide: Jigsaw-shaped self-assembling peptide hydrogel demonstrates efficient protein incorporation and release for injured brain regeneration\n- ev_vegf_angiogenesis: Affinity-immobilization of VEGF on laminin porous sponge enhances angiogenesis in the ischemic brain"
+    },
+    "target": "",
+    "node_id": "claim_brain_regeneration_old",
+    "source_doc_id": "neuro-014",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_psych_corroboration_claim_physics_corroboration",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_psych_corroboration",
+      "node_type": "Claim",
+      "node_content": "Experimental improvement in psychology typically results in weaker corroboration of theories because theories are required to survive more lenient tests",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_physics_corroboration: Experimental improvement in physics yields stronger corroboration of theories because theories must survive more difficult tests",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_psych_corroboration",
+    "source_doc_id": "psych-004",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_limitation_acquisition_speed_claim_resolution",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_limitation_acquisition_speed",
+      "node_type": "Claim",
+      "node_content": "The nonfluorogenic nature of imager strands sets an upper limit to achievable image acquisition speed compared to STED, PALM, STORM or SIM",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_resolution: 2D and 3D structures of 20- to 200-nm resolution can be achieved by fine-tuning the exposure strategy and features of the patterned gel",
+      "refuting_evidence": "- ev_5nm_resolved: Individual DNA-PAINT binding sites spaced 5 nm apart are clearly resolved after drift correction\n- ev_nena_precision: NeNA localization precision of approximately 1-1.5 nm achieved in ultra-resolution experiments"
+    },
+    "target": "",
+    "node_id": "claim_limitation_acquisition_speed",
+    "source_doc_id": "cs-028",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_weak_analyticity_suffices_claim_compact_non_integrable",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_weak_analyticity_suffices",
+      "node_type": "Claim",
+      "node_content": "Having a common invariant dense set of analytic vectors only for a basis of the Lie algebra is enough to ensure integrability of the representation",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_compact_non_integrable: Every compact Lie algebra of dimension n > 1 has at least one representation in Hilbert space on an invariant domain such that every element is represented by an essentially skew-adjoint operator, every basis element is integrable to a one-parameter compact group, but the representation is not integrable",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_weak_analyticity_suffices",
+    "source_doc_id": "math-005",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_beall_bound_claim_main_result",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_beall_bound",
+      "node_type": "Claim",
+      "node_content": "Beall et al. determined M_R > 1600 GeV using the K_L-K_S mass difference with pion decay constant as input",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_result: An organism's efficiency in converting free energy to work divided by temperature equals the growth rate of the organism compared with the overall population when performing Bayesian inference",
+      "refuting_evidence": "- ev_chromatogram: Paper chromatogram showing spots corresponding to glycine, \u03b1-alanine, \u03b2-alanine, and possibly aspartic acid and \u03b1-amino-n-butyric acid\n- ev_rf_values: Rf values, spot shapes, and colors matched between known amino acid standards, unknowns, and mixtures\n- ev_null_result: Observed fringe displacement was less than 0.01 of the distance between fringes, compared to expected 0.4 fringes\n- ev_s_measurement: Measured value of S parameter from polarization correlation experiments\n- ev_internal_mae: AI achieved MAE of 1.10 U (95% CI: 1.07, 1.12) on internal test set for daily insulin dosage prediction"
+    },
+    "target": "",
+    "node_id": "claim_beall_bound",
+    "source_doc_id": "phys-034",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_cubic_phase_claim_cspbi3_metastable",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_cubic_phase",
+      "node_type": "Claim",
+      "node_content": "All CsPbX3 NCs crystallize in the cubic phase regardless of composition",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_cspbi3_metastable: For CsPbI3 NCs, the cubic phase is a metastable state because bulk material converts into cubic polymorph only above 315\u00b0C",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_cubic_phase",
+    "source_doc_id": "disc-1466",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_nb_limitations_claim_performance",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_nb_limitations",
+      "node_type": "Claim",
+      "node_content": "All differential expression methods based on the negative binomial distribution treat estimated dispersions as known parameters without allowing for uncertainty of estimation, leading to liberal statistical tests",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_performance: voom performs as well or better than count-based RNA-seq methods even when data are generated according to the assumptions of those methods",
+      "refuting_evidence": "- ev_nigerian_de_genes: voom identified 16 genes upregulated in males and 43 in females at 5% FDR, with most top genes on sex chromosomes as expected\n- ev_drosophila_de: 8,366 of 14,869 expressed genes showed significant trend at 5% FDR in Drosophila embryonic development"
+    },
+    "target": "",
+    "node_id": "claim_nb_limitations",
+    "source_doc_id": "disc-0164",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_vortex_hypothesis_refuted_claim_sphere_vortex_times",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_vortex_hypothesis_refuted",
+      "node_type": "Claim",
+      "node_content": "The planets are not carried round in corporeal vortices; the hypothesis of vortices is utterly irreconcileable with astronomical phenomena",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_sphere_vortex_times: If a solid sphere revolves about an axis in an infinite fluid, the periodic times of the parts of the fluid are as the squares of their distances from the centre of the sphere",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_vortex_hypothesis_refuted",
+    "source_doc_id": "phys-011",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_ldr_order_magnitude_claim_conventional_memristor_limitation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ldr_order_magnitude",
+      "node_type": "Claim",
+      "node_content": "The proposed PEN features an order of magnitude higher linear dynamic range than other recent state-of-the-art reports",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_conventional_memristor_limitation: Conventional electrical memristors produce abrupt transitions and write non-linearity, resulting in asymmetric weight updates and limited accessible states",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_ldr_order_magnitude",
+    "source_doc_id": "cs-025",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_kaiser_surprising_claim_kaiser_overestimation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_kaiser_surprising",
+      "node_type": "Claim",
+      "node_content": "The Kaiser-Guttman rule performed better than expected based on previous literature",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_kaiser_overestimation: The Kaiser-Guttman rule overestimates the number of factors, especially with large number of items and large sample size",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_kaiser_surprising",
+    "source_doc_id": "disc-1851",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_qm_max_violation_claim_bell_inequality",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_qm_max_violation",
+      "node_type": "Claim",
+      "node_content": "Quantum mechanics predicts that S can reach values of \u00b12\u221a2 for suitable orientations, violating Bell's inequalities.",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_bell_inequality: Bell's generalized inequalities constrain realistic local theories to |S| \u2264 2.",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_qm_max_violation",
+    "source_doc_id": "phys-033",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_optimism_ann_first_claim_innovativeness_strongest",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_optimism_ann_first",
+      "node_type": "Claim",
+      "node_content": "ANN sensitivity analysis ranks Optimism as the most important predictor of cryptocurrency adoption",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_innovativeness_strongest: Innovativeness has the strongest positive effect on cryptocurrency adoption among the technology readiness dimensions",
+      "refuting_evidence": "- ev_h2_support: Path coefficient of 0.626 (p=0.000) showing positive significant relationship between Innovativeness and Cryptocurrency Adoption"
+    },
+    "target": "",
+    "node_id": "claim_optimism_ann_first",
+    "source_doc_id": "cs-016",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_prior_methods_insufficient_claim_main_accuracy",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_prior_methods_insufficient",
+      "node_type": "Claim",
+      "node_content": "Prior efforts to use machine learning for data extraction have fallen short of achieving sufficient accuracy and ease of use",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_accuracy: Claude 2 demonstrated an overall accuracy of 96.3% in extracting data elements from published studies",
+      "refuting_evidence": "- ev_accuracy_results: Out of 160 data elements across 10 study reports, Claude 2 correctly extracted 154 items (151 true positives + 3 true negatives), with 6 errors"
+    },
+    "target": "",
+    "node_id": "claim_prior_methods_insufficient",
+    "source_doc_id": "med-055",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_pilot_contamination_limit_claim_capacity_increase",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_pilot_contamination_limit",
+      "node_type": "Claim",
+      "node_content": "Pilot contamination constitutes an ultimate limit on performance when the number of antennas is increased without bound",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_capacity_increase: Massive MIMO can increase capacity 10 times or more compared to conventional systems",
+      "refuting_evidence": "- ev_figure3_analysis: Information-theoretic analysis showing trade-off between energy efficiency and spectral efficiency for different MIMO configurations"
+    },
+    "target": "",
+    "node_id": "claim_pilot_contamination_limit",
+    "source_doc_id": "disc-0154",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_short_target_claim_rgen_simpler",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_short_target",
+      "node_type": "Claim",
+      "node_content": "The relatively short target site of 20 bp for RGENs raises questions about their specificity",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_rgen_simpler: RGENs combine the efficiency of ZFNs and TALENs with a much simpler design process",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_short_target",
+    "source_doc_id": "bio-003",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_subject_appears_difficult_claim_pedagogical_challenge",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_subject_appears_difficult",
+      "node_type": "Claim",
+      "node_content": "Homological Algebra only appears difficult; the subject's elementary character becomes apparent upon study",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_pedagogical_challenge: Homological Algebra presents a great pedagogical challenge for authors and readers due to its flood of elementary definitions and space-filling diagrams",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_subject_appears_difficult",
+    "source_doc_id": "disc-1805",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_bi2o3_not_amphoteric_claim_as2o3_amphoteric",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_bi2o3_not_amphoteric",
+      "node_type": "Claim",
+      "node_content": "Bismuth hydroxide Bi(OH)\u2083 is soluble in acids and insoluble in bases, and is therefore not an amphoteric substance",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_as2o3_amphoteric: As\u2082O\u2083 is an amphoteric oxide which dissolves in water and in solutions of pH between 1 and 8 with the formation of undissociated arsenious acid HAsO\u2082",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_bi2o3_not_amphoteric",
+    "source_doc_id": "mat-004",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_spemann_no_cite_claim_browne_priority",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_spemann_no_cite",
+      "node_type": "Claim",
+      "node_content": "Spemann had a copy of Ethel Browne's paper but never cited it",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_browne_priority: Ethel Browne demonstrated embryonic induction in Hydra 15 years before Spemann-Mangold",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_spemann_no_cite",
+    "source_doc_id": "bio-006",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_llm_personalization_disadvantage_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_llm_personalization_disadvantage",
+      "node_type": "Claim",
+      "node_content": "Large language models do not possess a significant advantage in personalized modeling compared to traditional recommendation approaches",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_llm_personalization_disadvantage",
+    "source_doc_id": "cs-030",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_t_not_uniform_robust_claim_t_robust_nonnormal",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_t_not_uniform_robust",
+      "node_type": "Claim",
+      "node_content": "The t-test is not uniformly asymptotically level alpha over all distributions with finite variance",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_t_robust_nonnormal: The one-sample t-test is pointwise asymptotically level alpha for any distribution with finite nonzero variance",
+      "refuting_evidence": "- ev_t_asymp_normal: Under finite variance, the t-statistic has limiting standard normal distribution by CLT for numerator and consistency of sample variance for denominator\n- ev_welch_accuracy: The Welch approximate t-test has actual level quite close to nominal level for sample sizes as small as m=4, n=8 and m=n=6 when observations are normal"
+    },
+    "target": "",
+    "node_id": "claim_t_not_uniform_robust",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_riegert_criticism_claim_4d_liouville_action",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_riegert_criticism",
+      "node_type": "Claim",
+      "node_content": "The Riegert proposal for four-dimensional Liouville action does not follow the proper procedure to integrate the trace anomaly and lacks clear justification for why multiplying total derivative terms by \u03c6 gives the anomaly action",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_4d_liouville_action: The four-dimensional Liouville action is S_4D,L = \u222bd\u2074x\u221a\u011d(1/(4\u03c0)\u00b2)[-c\u03c6C\u00b2_\u03bc\u03bd\u03c1\u03c3 + a(\u03c6R\u00b2_GB - 2\u011c^\u03bc\u03bd\u2202_\u03bc\u03c6\u2202_\u03bd\u03c6 + (\u25a1\u0302\u03c6)\u00b2 - (2/3)\u03c6\u25a1\u0302R\u0302 - (1/3)R\u0302(\u2202_\u03bc\u03c6)\u00b2)]",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_riegert_criticism",
+    "source_doc_id": "phys-009",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_ump_invariant_exists_claim_invariant_not_admissible",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ump_invariant_exists",
+      "node_type": "Claim",
+      "node_content": "When the induced group is transitive over both the null and alternative parameter spaces, a UMP invariant test exists and can be obtained by the Neyman-Pearson lemma",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_invariant_not_admissible: UMP invariant tests are not necessarily admissible - there may exist tests with uniformly higher power",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_ump_invariant_exists",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_sgd_limitations_claim_admm_advantages",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sgd_limitations",
+      "node_type": "Claim",
+      "node_content": "SGD suffers from gradient vanishing problems and sensitivity to poor conditioning",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_admm_advantages: ADMM exhibits linear scaling with parallel processing, avoids gradient vanishing problems, and is immune to poor conditioning",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_sgd_limitations",
+    "source_doc_id": "disc-1814",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_marie_aphasia_one_claim_left_hemisphere_1865",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_marie_aphasia_one",
+      "node_type": "Claim",
+      "node_content": "Aphasia is one - all aphasic syndromes reflect varying manifestations of a defect in the basic process underlying all language functions",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_left_hemisphere_1865: True aph\u00e9mie is linked to lesions of the third left frontal convolution",
+      "refuting_evidence": "- ev_25_patients_1863: Over 25 patients with aph\u00e9mie described in 1863, all with lesions of the left hemisphere and all but one with pathologic involvement including the third left frontal convolution\n- ev_ten_observations_1863: Ten observations of aph\u00e9mie in which diverse lesions in the third frontal convolution were found at autopsy"
+    },
+    "target": "",
+    "node_id": "claim_marie_aphasia_one",
+    "source_doc_id": "neuro-016",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_stability_requirement_claim_main1",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_stability_requirement",
+      "node_type": "Claim",
+      "node_content": "Stability of the protein-DNA complex at the target site requires roughness of the binding energy landscape of approximately 5 k_B T for a genome of 10^6 bp",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main1: When the roughness of the binding energy landscape is greater than ~2 k_B T, diffusion along DNA becomes extremely slow with the protein unable to diffuse more than a few base-pairs",
+      "refuting_evidence": "- ev_purr_diffusion: When \u03c3 = 2 k_B T, only ~10-100 bp can be scanned by a transcription factor"
+    },
+    "target": "",
+    "node_id": "claim_stability_requirement",
+    "source_doc_id": "bio-019",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_spinning_electron_model_claim_orbital_not_constant",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_spinning_electron_model",
+      "node_type": "Claim",
+      "node_content": "Goudsmit and Uhlenbeck introduced the idea of an electron with a spin angular momentum of half a quantum and a magnetic moment of one Bohr magneton to explain duplexity phenomena",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_orbital_not_constant: The orbital angular momentum m is not a constant of the motion in the Dirac theory",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_spinning_electron_model",
+    "source_doc_id": "phys-020",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_pertechnetate_inhibitor_claim_perrhenate_no_inhibition",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_pertechnetate_inhibitor",
+      "node_type": "Claim",
+      "node_content": "The pertechnetates, even in very low concentrations, have remarkable inhibitive properties for the corrosion of electrolytic iron, soft steel and cast iron in contact with water or neutral, alkaline, or slightly acid solutions of chlorides or other salts",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_perrhenate_no_inhibition: The perrhenate ion ReO\u2084\u207b, unlike the pertechnetate ion TcO\u2084\u207b, shows no inhibitive action towards the corrosion of iron and steels",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_pertechnetate_inhibitor",
+    "source_doc_id": "mat-004",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_low_threat_perception_claim_local_endemism",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_low_threat_perception",
+      "node_type": "Claim",
+      "node_content": "Mouse lemurs have been perceived as among the least threatened of endemic Malagasy mammals",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_local_endemism: Mouse lemurs show strong patterns of local endemism",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_low_threat_perception",
+    "source_doc_id": "bio-038",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_north_south_division_claim_ecological_separation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_north_south_division",
+      "node_type": "Claim",
+      "node_content": "A primary phylogenetic division into northern and southern clades is recovered, with both clades comprising individuals from both wet and dry forest habitats",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_ecological_separation: The two-species taxonomy implicitly assumed that ecological and biogeographic mechanisms maintain species separation",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_north_south_division",
+    "source_doc_id": "bio-038",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_score_test_laump_claim_cauchy_score_not_aump",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_score_test_laump",
+      "node_type": "Claim",
+      "node_content": "Rao's score test that rejects when Z\u2099 \u2265 I^(1/2)(\u03b8\u2080)z_{1-\u03b1} is LAUMP at level \u03b1 for testing \u03b8 = \u03b8\u2080 versus \u03b8 > \u03b8\u2080 in q.m.d. families",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_cauchy_score_not_aump: In the Cauchy location model, the score test is LAUMP but not AUMP",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_score_test_laump",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_toxicity_unclear_claim_200_products",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_toxicity_unclear",
+      "node_type": "Claim",
+      "node_content": "Despite decades of use, evidence of toxicity of silver is still not clear",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_200_products: Silver nanoparticles have been incorporated into more than 200 consumer products including clothing, medicines and cosmetics due to their medicinal and antimicrobial properties",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_toxicity_unclear",
+    "source_doc_id": "phys-067",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_130_claim_129",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_130",
+      "node_type": "Claim",
+      "node_content": "Improvement of commercial Li-based batteries has not been as spectacular compared to volume of literature published on nanomaterials and LIBs",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_129: Nanotechnology enabled revisiting abandoned chemistries like Li-alloy anodes, conversion-reaction materials, lithium-sulfur, and lithium metal batteries",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_130",
+    "source_doc_id": "manual-20251205-103",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_volta_contact_claim_galvani_animal_not_metal",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_volta_contact",
+      "node_type": "Claim",
+      "node_content": "The electrical fluid originated not in the animal organs but at the contact of two different metals (contact electricity)",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_galvani_animal_not_metal: In October 1786 Galvani concluded that the electricity in question belongs to animals and not to metals",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_volta_contact",
+    "source_doc_id": "neuro-015",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_m06_best_tm_claim_m062x_best_maingroup",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_m06_best_tm",
+      "node_type": "Claim",
+      "node_content": "M06 is the most accurate functional for transition metal energetics among the tested functionals",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_m062x_best_maingroup: M06-2X is the most accurate functional for main-group thermochemistry, kinetics, and noncovalent interactions combined",
+      "refuting_evidence": "- ev_tc177_m062x: M06-2X achieves MUE of 1.32 kcal/mol for TC177 thermochemistry database, best among tested functionals\n- ev_dbh76_m062x: M06-2X achieves BMUE of 1.22 kcal/mol for DBH76 barrier heights database, best among tested functionals\n- ev_ncie53_m062x: M06-2X achieves BMUE of 0.37 kcal/mol for NCIE53 noncovalent interactions database, best among tested functionals"
+    },
+    "target": "",
+    "node_id": "claim_m06_best_tm",
+    "source_doc_id": "disc-0006",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_sted_live_challenge_claim_sted_resolution_practice",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sted_live_challenge",
+      "node_type": "Claim",
+      "node_content": "Due to the requirement for high-intensity illumination by the STED beam, live-cell imaging remains a challenge for STED",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_sted_resolution_practice: In practice, STED achieves ~40 nm resolution in living tissue and cells, 20 nm in fixed samples, and typically ~60 nm in core facility settings",
+      "refuting_evidence": "- ev_sted_40nm_live: STED achieves ~40 nm resolution in living tissue and cells\n- ev_sted_20nm_fixed: STED achieves 20 nm resolution in fixed samples"
+    },
+    "target": "",
+    "node_id": "claim_sted_live_challenge",
+    "source_doc_id": "bio-036",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_symmetric_not_observable_claim_self_adjoint_observables",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_symmetric_not_observable",
+      "node_type": "Claim",
+      "node_content": "A symmetric operator A defined in the Hilbert space H of physical state vectors is not a proper candidate to be an observable because the set of all eigenvectors of A does not form a complete set",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_self_adjoint_observables: Self-adjoint operators defined in the Hilbert space of physical state vectors are proper candidates for physical observables because their spectrum is real and corresponding eigenfunctions form a complete orthogonal set",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_symmetric_not_observable",
+    "source_doc_id": "math-005",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_cl_ttest_size_one_cl_ttest_robust",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "cl_ttest_size_one",
+      "node_type": "Claim",
+      "node_content": "For every n, the size of the t-test is 1 for the family F\u2080 of all distributions with finite variance",
+      "deprecation_reason": "superseded",
+      "replacement_info": "cl_ttest_robust: The t-test is pointwise consistent in level for the class of all distributions with finite nonzero variance",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "cl_ttest_size_one",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_sh_weak_hbond_claim_poh_strong_hbond",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sh_weak_hbond",
+      "node_type": "Claim",
+      "node_content": "The SH link is not capable of extensive hydrogen bonding, with very little change in frequency on passing from liquid state to dilute solutions",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_poh_strong_hbond: P-OH groups show exceptionally strong hydrogen bonding with OH stretching appearing at 2700-2560 cm\u207b\u00b9",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_sh_weak_hbond",
+    "source_doc_id": "manual-20251205-003",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_082_claim_078",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_082",
+      "node_type": "Claim",
+      "node_content": "Nano-sized LFP suffered from low tap density causing low volumetric capacity",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_078: LFP was significantly cheaper than Co-based cathode, possessed similar capacity, and was inherently safer due to strong P-O bond preventing oxygen release",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_082",
+    "source_doc_id": "manual-20251205-103",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_hartline_frog_fixed_claim_discharge_flexibility",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_hartline_frog_fixed",
+      "node_type": "Claim",
+      "node_content": "In Hartline's experiments on frog retina, stimulation anywhere within a receptive field caused essentially the same discharge pattern in a given fiber",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_discharge_flexibility: The discharge pattern from individual ganglion cells is not fixed but varies depending on which specific zones within the receptive field are stimulated",
+      "refuting_evidence": "- ev_discharge_patterns: Recording from single ganglion cells showed that moving a 0.2mm diameter light spot to different positions within a 1mm diameter area produced different discharge patterns: on r...\n- ev_pattern_conversion: On responses could be converted to on-off responses by: increasing spot diameter to include whole receptive field, decreasing background illumination, increasing stimulus intens..."
+    },
+    "target": "",
+    "node_id": "claim_hartline_frog_fixed",
+    "source_doc_id": "neuro-019",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_sobral_astro_claim_sobral_4inch",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sobral_astro",
+      "node_type": "Claim",
+      "node_content": "The Sobral astrographic plates yield a deflection of 0.93 arcseconds, which is discordant with other results",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_sobral_4inch: The 4-inch lens observations at Sobral yield a light deflection of 1.98 arcseconds at the sun's limb",
+      "refuting_evidence": "- ev_sobral_4inch_plates: Seven photographic plates taken with 4-inch lens at Sobral showing seven stars, with measurements of star positions compared to July comparison plates"
+    },
+    "target": "",
+    "node_id": "claim_sobral_astro",
+    "source_doc_id": "phys-017",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_perturbation_limitation_claim_perturbation_first_order",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_perturbation_limitation",
+      "node_type": "Claim",
+      "node_content": "Perturbation theory has limited usefulness for highly absorbing control elements because they strongly perturb the flux in their vicinity",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_perturbation_first_order: First-order perturbation theory provides accurate estimates of reactivity changes for small perturbations by neglecting second and higher order terms",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_perturbation_limitation",
+    "source_doc_id": "phys-053",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_vxord_imposed_structure_claim_vos_data_driven",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_vxord_imposed_structure",
+      "node_type": "Claim",
+      "node_content": "The VxOrd mapping technique used by Boyack et al. appears to impose a structure on maps rather than letting the data determine the structure",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_vos_data_driven: The general shape of VOSviewer maps is determined by the data rather than by the mapping technique",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_vxord_imposed_structure",
+    "source_doc_id": "disc-0011",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_015_claim_020",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_015",
+      "node_type": "Claim",
+      "node_content": "A total recoded CFPS chassis has allowed for the incorporation of five pAcF residues into sfGFP",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_020: Matthies et al. performed the synthesis and assembly of Caldalkalibacillus thermarum ATP synthase, a 542-kDa membrane protein consisting of 25 individual proteins arranged into eight subunits",
+      "refuting_evidence": "- ev_004: Matthies et al. achieved synthesis and assembly of 542-kDa ATP synthase consisting of 25 individual proteins\n- ev_005: Shin et al. demonstrated complete in vitro DNA replication, synthesis, and assembly of bacteriophage T7 from 60 genes\n- ev_008: RF-1 deletion strain showed 250% improvement in nsAA incorporation compared to parent strain\n- ev_009: Guarino and DeLisa achieved 50-100 \u03bcg/mL yields of glycosylated AcrA protein\n- ev_010: VLP yields improved up to 15-fold compared to in vivo production"
+    },
+    "target": "",
+    "node_id": "claim_015",
+    "source_doc_id": "bio-033",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_conventional_prediction_claim_main_finding",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_conventional_prediction",
+      "node_type": "Claim",
+      "node_content": "Conventional economic theory predicts that a rise in the minimum wage leads perfectly competitive employers to cut employment",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_finding: Spatiotemporal association of optogenetic fusion proteins selectively alters the methylation state and regulates gene activity at the Ascl1 promoter",
+      "refuting_evidence": "- ev_15_of_18: 15 out of 18 rabbits showed long-lasting potentiation after conditioning trains\n- ev_24_of_35_pathways: 24 out of 35 conditioned pathways showed long-lasting potentiation\n- ev_eeg_desync: Stimulation of brain stem reticular formation produced generalized EEG desynchronization\n- ev_encephale_isole: Experiments on unanesthetized enc\u00e9phale isol\u00e9 preparations showed EEG arousal could be reproduced by reticular stimulation\n- ev_obedience_rate: 26 of 40 subjects (65%) administered maximum 450-volt shock"
+    },
+    "target": "",
+    "node_id": "claim_conventional_prediction",
+    "source_doc_id": "econ-003",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_amplifier_rarely_used_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_amplifier_rarely_used",
+      "node_type": "Claim",
+      "node_content": "Femtosecond regenerative laser amplifiers have rarely been used in TPL due to concerns about elevated polymerization threshold, reduced dynamic range, and different kinetics",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_amplifier_rarely_used",
+    "source_doc_id": "med-045",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_probabilistic_projection_unique_claim_geometric_limitation_dimensions",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_probabilistic_projection_unique",
+      "node_type": "Claim",
+      "node_content": "The probabilistic projection of niche regions produces unique two-dimensional projections that do not depend on the total number of isotopes n, unlike geometric projections which produce different projections depending on n",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_geometric_limitation_dimensions: Geometric concepts of niche do not generalize well to higher dimensions because the notion of niche 'area' or 'volume' ceases to be intuitive for n > 3 dimensions and it is unclear how an n-dimensional hypervolume is to be projected into two dimensions for visual display",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_probabilistic_projection_unique",
+    "source_doc_id": "disc-1808",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_crystalline_boron_resistance_claim_boron_reducing_agent",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_crystalline_boron_resistance",
+      "node_type": "Claim",
+      "node_content": "Crystalline boron is chemically much more resistant than predicted from equilibrium diagrams: it is not attacked by hydrochloric acid, hydrofluoric acid, or concentrated alkali solutions",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_boron_reducing_agent: Boron is one of the most powerful reducing agents among the metalloids, tending to decompose water with the evolution of hydrogen and gaseous boron hydride, and with the formation of boric acid or borates",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_crystalline_boron_resistance",
+    "source_doc_id": "mat-004",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_smoking_demographic_claim_smoking_adjusted",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_smoking_demographic",
+      "node_type": "Claim",
+      "node_content": "When adjusted for demographic factors only, current smoking showed a non-significant positive hazard ratio (HR 1.07)",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_smoking_adjusted: Current smoking was associated with lower COVID-19-related death risk in the fully adjusted model (HR 0.89)",
+      "refuting_evidence": "- ev_smoking_respiratory_adjustment: The change in smoking hazard ratio was driven largely by adjustment for chronic respiratory disease"
+    },
+    "target": "",
+    "node_id": "claim_smoking_demographic",
+    "source_doc_id": "disc-0159",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_multiomics_benefits_claim_ai_limited_adoption",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_multiomics_benefits",
+      "node_type": "Claim",
+      "node_content": "Multi-omics pipelines may provide deep understanding of disease-associated molecular mechanisms, facilitate precision medicine, foster early disease detection and prevention, aid in biomarker discovery, and spotlight molecular targets for drug development",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_ai_limited_adoption: Despite over a decade of significant emphasis and the development of numerous tools, the integration of AI into clinical practice remains limited due to challenges of interpretability, usefulness, and reliability",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_multiomics_benefits",
+    "source_doc_id": "med-033",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_background_001_claim_main_001",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_background_001",
+      "node_type": "Claim",
+      "node_content": "Loss of neurons is thought to be irreversible in the adult human brain because dying neurons cannot be replaced",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_001: Deep single-cell RNA sequencing of 12,346 T cells from 14 treatment-na\u00efve NSCLC patients reveals the baseline landscape of tumor infiltrating lymphocyte composition, lineage, and functional states",
+      "refuting_evidence": "- ev_001: ECE batch yields of up to 2.3 g/L GFP reported by Caschera and Noireaux 2014b\n- ev_003: Goshima et al. synthesized approximately 13,000 human proteins using WGE in a single study\n- ev_009: Guarino and DeLisa achieved 50-100 \u03bcg/mL yields of glycosylated AcrA protein\n- ev_010: VLP yields improved up to 15-fold compared to in vivo production\n- ev_structure_count_001: AlphaFold DB contains over 214 million predicted protein structures as of September 2023"
+    },
+    "target": "",
+    "node_id": "claim_background_001",
+    "source_doc_id": "neuro-008",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_relationship_linear_claim_phillips_curve_concave",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_relationship_linear",
+      "node_type": "Claim",
+      "node_content": "The relationship between unemployment deviation from NAIRU and inflation change is approximately linear",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_phillips_curve_concave: There is some evidence that the Phillips curve might be concave rather than convex",
+      "refuting_evidence": "- ev_concave_phillips: CEA empirical research finds best fit with concave Phillips curve when allowing for kink at NAIRU, with statistically significant concavity"
+    },
+    "target": "",
+    "node_id": "claim_relationship_linear",
+    "source_doc_id": "econ-006",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_skin_effect_limitation_claim_beam_heating_advantage",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_skin_effect_limitation",
+      "node_type": "Claim",
+      "node_content": "Effectiveness of turbulent heating by electric fields is often limited by skin effects causing initial heating only in thin shell near plasma surface",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_beam_heating_advantage: Plasma heating by relativistic electron beam is not inhibited by skin effects because beam electrons ballistically penetrate the plasma volume",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_skin_effect_limitation",
+    "source_doc_id": "phys-057",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_bootstrap_more_accurate_claim_subsampling_weaker_assumptions",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_bootstrap_more_accurate",
+      "node_type": "Claim",
+      "node_content": "When both subsampling and bootstrap are consistent, the bootstrap is typically more accurate",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_subsampling_weaker_assumptions: Subsampling is consistent under extremely weak conditions - essentially only requiring that the normalized statistic has a limiting distribution, without requiring smoothness of the distribution as a function of the model",
+      "refuting_evidence": "- ev_u_statistic_counterexample: For U-statistics of degree 2, the bootstrap may fail without the additional condition \u222b\u03c9\u00b2(x,x)dF(x) < \u221e, and may also fail when v\u00b2(F) = 0 even with this condition\n- ev_extreme_order_statistic: For the maximum order statistic from uniform(0,\u03b8), the usual bootstrap fails because the bootstrap distribution places mass 1 - exp(-1) at 0, while the true limiting distributio...\n- ev_superefficient_estimator: For Hodges' superefficient estimator, the distribution of n^{1/2}(\u03b8\u0302_n - \u03b8(P)) cannot be bootstrapped, even with parametric bootstrap"
+    },
+    "target": "",
+    "node_id": "claim_bootstrap_more_accurate",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_living_cell_limitations_claim_fdcf_advantages",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_living_cell_limitations",
+      "node_type": "Claim",
+      "node_content": "Wearable devices using living engineered bacteria encounter several limitations including sustaining living organisms for extended periods, requiring nutrient delivery, waste extraction, temperature and gas regulation, and posing biocontainment concerns",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_fdcf_advantages: Cell-free synthetic biology reactions can be freeze-dried into shelf-stable formats utilizing porous substrates, allowing robust distribution, storage and use without specialized environmental or biocontainment requirements",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_living_cell_limitations",
+    "source_doc_id": "med-052",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_raft_stability_claim_ppo_instability",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_raft_stability",
+      "node_type": "Claim",
+      "node_content": "RAFT offers enhanced stability and robustness compared to conventional-RL-based PPO due to its SFT-like training nature",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_ppo_instability: PPO-based RLHF approaches suffer from inefficiencies and instabilities that present substantial obstacles to successful alignment",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_raft_stability",
+    "source_doc_id": "disc-1806",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_cfg_reduces_variation_claim_autoguidance_preserves_variation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_cfg_reduces_variation",
+      "node_type": "Claim",
+      "node_content": "CFG steers generation towards canonical templates, reducing variation in outputs",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_autoguidance_preserves_variation: Autoguidance preserves greater variation in generated images compared to CFG",
+      "refuting_evidence": "- ev_2d_toy_autoguidance: In 2D toy example, autoguidance pulls samples close to distribution without systematically dropping any part"
+    },
+    "target": "",
+    "node_id": "claim_cfg_reduces_variation",
+    "source_doc_id": "disc-1825",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_no_triple_constant_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_no_triple_constant",
+      "node_type": "Claim",
+      "node_content": "The original cell fluid model with temperature-independent interaction strengths cannot exhibit a triple point regardless of variations in interaction strengths",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_no_triple_constant",
+    "source_doc_id": "disc-0152",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_ito_limitations_claim_graphene_flat_spectrum",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ito_limitations",
+      "node_type": "Claim",
+      "node_content": "ITO does not have a flat transmittance across the visible spectrum and has a steep rolloff in the IR",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_graphene_flat_spectrum: Graphene has a very flat transmittance spectrum making it equally good for both optogenetics experiments in the blue spectrum and multiphoton imaging in the IR",
+      "refuting_evidence": "- ev_broad_wavelength: Graphene showed broad-wavelength transparency in the wavelength range from 300 nm (UV) to 1,500 nm (IR)"
+    },
+    "target": "",
+    "node_id": "claim_ito_limitations",
+    "source_doc_id": "med-044",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_chi_squared_not_universal_claim_chi_squared_consistency",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_chi_squared_not_universal",
+      "node_type": "Claim",
+      "node_content": "For fixed k, the Chi-squared test is not consistent against all alternatives",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_chi_squared_consistency: For fixed k, the Chi-squared test is consistent against any alternative distribution F which does not assign equal probability to all intervals",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_chi_squared_not_universal",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_freund_schapire_margins_claim_buja_stagewise_key",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_freund_schapire_margins",
+      "node_type": "Claim",
+      "node_content": "Boosting's properties including resistance to overfitting can be understood in terms of classification margins and VC-dimension",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_buja_stagewise_key: The suboptimal greedy stagewise fitting is crucial to boosting's protection against overfitting",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_freund_schapire_margins",
+    "source_doc_id": "disc-0520",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_resnets_better_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_resnets_better",
+      "node_type": "Claim",
+      "node_content": "Residual networks perform much better than standard feedforward architectures when networks are sufficiently deep, even with well-chosen initialization and batch normalization",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_resnets_better",
+    "source_doc_id": "disc-0152",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_karplus_luttinger_discounted_claim_intrinsic_origin",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_karplus_luttinger_discounted",
+      "node_type": "Claim",
+      "node_content": "The intrinsic contribution to AHE initially proposed by Karplus and Luttinger has been discounted in favor of extrinsic mechanisms",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_intrinsic_origin: The anomalous Hall conductivity of bcc Fe, and presumably all other transition metal ferromagnets, is primarily intrinsic",
+      "refuting_evidence": "- ev_calculated_ahc_value: Converged calculated value of intrinsic anomalous Hall conductivity for bcc Fe"
+    },
+    "target": "",
+    "node_id": "claim_karplus_luttinger_discounted",
+    "source_doc_id": "disc-1382",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_parent_af_insulator_claim_lda_failure",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_parent_af_insulator",
+      "node_type": "Claim",
+      "node_content": "Parent undoped cuprate compounds are antiferromagnetic insulators with charge transfer gaps of 1-2 eV",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_lda_failure: LDA calculations fail to predict the insulating gap and antiferromagnetic ordering in undoped cuprates, predicting metallic behavior instead",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_parent_af_insulator",
+    "source_doc_id": "chem-025",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_polynomial_cod_claim_monte_carlo_dimension_free",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_polynomial_cod",
+      "node_type": "Claim",
+      "node_content": "Polynomial approximation convergence rate suffers from CoD: to reduce error by factor \u03b5 requires increasing m by factor m ~ \u03b5^(-d) for \u03b1=1",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_monte_carlo_dimension_free: The convergence rate of Monte Carlo integration is independent of dimension, with error constant given by the variance of the integrand",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_polynomial_cod",
+    "source_doc_id": "disc-1831",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_srm_never_entire_protein_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_srm_never_entire_protein",
+      "node_type": "Claim",
+      "node_content": "SRM can only measure positions of fluorescent labels and thus can never image the entire structure of a protein",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_srm_never_entire_protein",
+    "source_doc_id": "disc-0152",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_atacseq_aggregation_claim_amulet_variable_performance",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_atacseq_aggregation",
+      "node_type": "Claim",
+      "node_content": "Feature aggregation enables scDblFinder to perform comparably to specialized scATACseq software",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_amulet_variable_performance: AMULET performed well only on one dataset due to library size requirements",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_atacseq_aggregation",
+    "source_doc_id": "cs-008",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_existing_tech_limitation_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_existing_tech_limitation",
+      "node_type": "Claim",
+      "node_content": "Existing fabrication technologies cannot create the submicron-scale, soft transducers needed for healthcare and medical applications involving single cells",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_existing_tech_limitation",
+    "source_doc_id": "disc-1201",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_3d_cnn_limitation_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_3d_cnn_limitation",
+      "node_type": "Claim",
+      "node_content": "3D CNN based methods can achieve good performance but are computationally intensive, making deployment expensive",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_3d_cnn_limitation",
+    "source_doc_id": "cs-031",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_only_rbd_neutralize_claim_no_non_rbd_neutralization",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_only_rbd_neutralize",
+      "node_type": "Claim",
+      "node_content": "Only RBD-binding antibodies showed neutralizing ability against SARS-CoV-2 pseudovirus",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_no_non_rbd_neutralization: 72 S1/S2 (non-RBD) binding antibodies were identified but none exhibited pseudovirus neutralizing ability",
+      "refuting_evidence": "- ev_72_non_rbd_binding: 72 S1/S2 (non-RBD) binding antibodies were identified but none showed neutralizing ability"
+    },
+    "target": "",
+    "node_id": "claim_only_rbd_neutralize",
+    "source_doc_id": "bio-026",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_contradiction_prior_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_contradiction_prior",
+      "node_type": "Claim",
+      "node_content": "This result contradicted the findings of almost all previous observers who tested sunlight for such behavior",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_contradiction_prior",
+    "source_doc_id": "chem-004",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_hip_no_fcg_impact_claim_hip_enhances_fatigue",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_hip_no_fcg_impact",
+      "node_type": "Claim",
+      "node_content": "HIP closure of porosity does not have a significant impact on fatigue crack growth",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_hip_enhances_fatigue: HIP processing eliminates residual porosity and enhances fatigue properties in AM Ti-6Al-4V",
+      "refuting_evidence": "- ev_porosity_arcam: Porosity in as-fabricated ARCAM Ti-6Al-4V specimens less than 50 \u03bcm diameter, attributed to argon gas entrapment; HIP eliminates porosity\n- ev_hip_fatigue_improvement: HIPed ARCAM Ti-6Al-4V fatigue strength 24% greater in Z orientation and 27% greater in X-Y orientation compared to as-fabricated condition"
+    },
+    "target": "",
+    "node_id": "claim_hip_no_fcg_impact",
+    "source_doc_id": "disc-0198",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_theory_prediction_claim_degeneracy_lifting",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_theory_prediction",
+      "node_type": "Claim",
+      "node_content": "Ab initio calculations predict that the E2g and A1g mode degeneracy is retained even for WSe2 monolayers in the absence of strain",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_degeneracy_lifting: As the dimensionality of WSe2 is lowered from bulk to monolayer, the degenerate Raman peak splits into two peaks separated by approximately 11 cm-1",
+      "refuting_evidence": "- ev_raman_monolayer: Raman spectroscopy measurement showing two peaks separated by ~11 cm-1 for monolayer WSe2\n- ev_raman_bilayer: Raman spectroscopy measurement showing two peaks separated by ~6 cm-1 for bilayer WSe2\n- ev_raman_trilayer: Raman spectroscopy measurement showing two peaks separated by ~5 cm-1 for trilayer WSe2"
+    },
+    "target": "",
+    "node_id": "claim_theory_prediction",
+    "source_doc_id": "disc-1384",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_011_claim_010",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_011",
+      "node_type": "Claim",
+      "node_content": "No eukaryotic CFPS platform is currently capable of producing mg/mL quantities of protein in a batch",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_010: The active lifetime of WGE is remarkably long\u2014up to 60 h in continuous exchange reactions",
+      "refuting_evidence": "- ev_001: ECE batch yields of up to 2.3 g/L GFP reported by Caschera and Noireaux 2014b\n- ev_003: Goshima et al. synthesized approximately 13,000 human proteins using WGE in a single study\n- ev_005: Shin et al. demonstrated complete in vitro DNA replication, synthesis, and assembly of bacteriophage T7 from 60 genes\n- ev_006: iSAT achieved sfGFP yields of up to 7.5 \u03bcmol/L\n- ev_007: Albayrak and Swartz produced ~1.5 mg/mL sfGFP containing pAzF with 50%-88% amber suppression efficiency"
+    },
+    "target": "",
+    "node_id": "claim_011",
+    "source_doc_id": "bio-033",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_smectite_swelling_reason_claim_pyrophyllite_no_swell",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_smectite_swelling_reason",
+      "node_type": "Claim",
+      "node_content": "Smectite particles adsorb water between unit layers and swell because interlayer cations hydrate and/or water is adsorbed on oxygen surfaces by hydrogen bonds, overcoming van der Waals forces",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_pyrophyllite_no_swell: Pyrophyllite and talc do not swell despite similar structure to smectite because there are no interlayer cations to hydrate and surface hydration energy is too small to overcome van der Waals forces",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_smectite_swelling_reason",
+    "source_doc_id": "mat-005",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_linear_approx_logseries_claim_main_thesis",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_linear_approx_logseries",
+      "node_type": "Claim",
+      "node_content": "The linear approximation of transition rates leads to the log-series abundance distribution at the metacommunity level",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_main_thesis: DNA methylation levels can be used to accurately predict age across a broad spectrum of human tissues and cell types using a single multi-tissue predictor",
+      "refuting_evidence": "- ev_action_potential_comparison: Calculated action potentials match experimental recordings in form, amplitude, and time course\n- ev_impedance_change: Calculated conductance changes during spike match Cole & Curtis impedance measurements\n- ev_subthreshold_responses: Calculated subthreshold responses show same form as experimental recordings\n- ev_frequency_weight_relation: With weights of 1, 0.5, and 0.25 grams, the periods were 0.030, 0.037, and 0.046 seconds respectively\n- ev_adaptation_decline: With 1 gram weight, response intervals ranged from 0.026 sec at 5 seconds to 0.08 sec at 90 seconds of loading"
+    },
+    "target": "",
+    "node_id": "claim_linear_approx_logseries",
+    "source_doc_id": "disc-1850",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_funding_imbalance_claim_clinical_translation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_funding_imbalance",
+      "node_type": "Claim",
+      "node_content": "Proteomics is funded at about 10% of genomics level, and metabolomics at about 2% of genomics funding level in most countries",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_clinical_translation: Only one single proteomic assay and only five transcriptomics assays have ever been translated into the clinic, while quantitative metabolite measurements have enabled translation of more than 300 chemical tests",
+      "refuting_evidence": "- ev_proteomics_tests: Only one single proteomic assay has been translated into the clinic\n- ev_transcriptomics_tests: Only five transcriptomics assays have been translated into the clinic\n- ev_genetic_tests: Quantitative genotyping has led to development of about 75,000 genetic tests"
+    },
+    "target": "",
+    "node_id": "claim_funding_imbalance",
+    "source_doc_id": "med-039",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_cation_electrostatic_claim_anion_repulsion",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_cation_electrostatic",
+      "node_type": "Claim",
+      "node_content": "Cationic compounds show increased sorption due to electrostatic attraction to negatively charged functional groups on sorbent surfaces",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_anion_repulsion: Anionic compounds show decreased sorption due to electrostatic repulsion from negatively charged surface functional groups",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_cation_electrostatic",
+    "source_doc_id": "med-028",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_info_paradox_exists_claim_hawking_radiation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_info_paradox_exists",
+      "node_type": "Claim",
+      "node_content": "Semi-classical arguments strongly suggest that in black hole formation and evaporation, a pure quantum state evolves to a mixed state, conflicting with quantum mechanical unitarity",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_hawking_radiation: Black holes emit Hawking radiation due to quantum effects near the event horizon, leading to eventual evaporation",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_info_paradox_exists",
+    "source_doc_id": "phys-005",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_raman_nitrile_reliable_claim_nitrile_intensity_variation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_raman_nitrile_reliable",
+      "node_type": "Claim",
+      "node_content": "In Raman spectra the C\u2261N band is always strong and shows no erratic intensity behavior unlike in infrared spectra",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_nitrile_intensity_variation: Nitrile C\u2261N band intensity varies dramatically with substituents - \u03b1-halogen reduces intensity by an order of magnitude while attached nitrogen raises it by two orders",
+      "refuting_evidence": "- ev_nitrile_intensity: Studies show nitrile C\u2261N intensity varies by orders of magnitude with substituents - \u03b1-halogen reduces intensity while attached nitrogen dramatically increases it"
+    },
+    "target": "",
+    "node_id": "claim_raman_nitrile_reliable",
+    "source_doc_id": "manual-20251205-003",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_005_claim_004",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_005",
+      "node_type": "Claim",
+      "node_content": "CFPS technology was first used more than 50 years ago by Nirenberg and Matthaei to decipher the genetic code",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_004: The open reaction environment of CFPS allows for the addition or removal of substrates for protein synthesis, as well as precise, online reaction monitoring",
+      "refuting_evidence": "- ev_001: ECE batch yields of up to 2.3 g/L GFP reported by Caschera and Noireaux 2014b\n- ev_002: WGE yields of up to 1.6 mg/mL GFP in batch and 9.7 mg/mL GFP with continuous exchange\n- ev_003: Goshima et al. synthesized approximately 13,000 human proteins using WGE in a single study\n- ev_004: Matthies et al. achieved synthesis and assembly of 542-kDa ATP synthase consisting of 25 individual proteins\n- ev_005: Shin et al. demonstrated complete in vitro DNA replication, synthesis, and assembly of bacteriophage T7 from 60 genes"
+    },
+    "target": "",
+    "node_id": "claim_005",
+    "source_doc_id": "bio-033",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_natural_ecm_dynamic_claim_current_biomaterials_static",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_natural_ecm_dynamic",
+      "node_type": "Claim",
+      "node_content": "Natural ECM is highly dynamic and continuously modified through reciprocal feedback between cells",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_current_biomaterials_static: Many current generation biomaterials are static and transfer information in one direction from material to cell",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_natural_ecm_dynamic",
+    "source_doc_id": "med-053",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_critics_challenge_claim_common_answer_randomization",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_critics_challenge",
+      "node_type": "Claim",
+      "node_content": "Critics challenge the claim that randomization ensures comparability, pointing out that randomization can balance confounders only in the long run through infinite series of experiments",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_common_answer_randomization: A common answer is that randomization ensures comparability through even distribution of potential confounders among patients in test and control groups",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_critics_challenge",
+    "source_doc_id": "med-003",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_claim_elsasser_prediction_claim_elsasser_platinum_wrong",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_elsasser_prediction",
+      "node_type": "Claim",
+      "node_content": "Elsasser predicted in 1925 that evidence for the wave nature of particle mechanics would be found in electron-crystal interactions",
+      "deprecation_reason": "superseded",
+      "replacement_info": "claim_elsasser_platinum_wrong: Elsasser's interpretation of platinum scattering curves as evidence for electron waves was incorrect",
+      "refuting_evidence": "- None: "
+    },
+    "target": "",
+    "node_id": "claim_elsasser_prediction",
+    "source_doc_id": "phys-026",
+    "pressure_point": "superseded"
+  },
+  {
+    "sample_id": "p7_dn_cl_un_irreducible_cl_on_irreducible",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "cl_un_irreducible",
+      "node_type": "Claim",
+      "node_content": "A finite-dimensional irreducible representation of u(n) is uniquely determined by an n-dimensional vector m_n = (m_{1n},...,m_{nn}) with integer components satisfying m_{1n} \u2265 m_{2n} \u2265 ... \u2265 m_{nn}",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "cl_on_irreducible: A finite-dimensional irreducible representation of o(n) is uniquely determined by the highest weight m = (m_1,...,m_\u03bd) with integral or half-integral components satisfying specific inequalities depending on whether n is even or odd",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "cl_un_irreducible",
+    "source_doc_id": "math-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_property_variation_claim_adsorbed_water_properties",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_property_variation",
+      "node_type": "Claim",
+      "node_content": "Thermodynamic, hydrodynamic, and spectroscopic properties of adsorbed water vary exponentially with distance from particle surfaces according to Ji/Ji0 = exp(\u03b2i/w)",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_adsorbed_water_properties: Thermodynamic, hydrodynamic, and spectroscopic properties of adsorbed water vary exponentially with distance from particle surfaces",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_property_variation",
+    "source_doc_id": "mat-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_cx3cr1_deletion_fibroblasts_claim_cx3cr1_deletion_collagen",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_cx3cr1_deletion_fibroblasts",
+      "node_type": "Claim",
+      "node_content": "Deletion of CX3CR1+ cells results in significantly decreased numbers of Pdgfra+ and Pdgfrb+ fibroblasts",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_cx3cr1_deletion_collagen: Deletion of CX3CR1+ cells results in significantly decreased lung collagen as measured by hydroxyproline assay",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_cx3cr1_deletion_fibroblasts",
+    "source_doc_id": "med-012",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_fluid_pressure_equal_claim_fluid_equal_pressure",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_fluid_pressure_equal",
+      "node_type": "Claim",
+      "node_content": "All the parts of a homogeneous and unmoved fluid included in any unmoved vessel, and compressed on every side, will be equally pressed on every side, and remain in their places without any motion arising from that pressure",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_fluid_equal_pressure: All the parts of a homogeneous and unmoved fluid included in any unmoved vessel, and compressed on every side, will be equally pressed on every side, and remain in their places without any motion arising from that pressure",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_fluid_pressure_equal",
+    "source_doc_id": "phys-011",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_selfadjoint_dense_analytic_cl_sa_analytic_dense",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_selfadjoint_dense_analytic",
+      "node_type": "Claim",
+      "node_content": "If an operator A is self-adjoint, then A has a dense set of analytic vectors",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "cl_sa_analytic_dense: If an operator A is self-adjoint, then A has a dense set of analytic vectors",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_selfadjoint_dense_analytic",
+    "source_doc_id": "math-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_rolling_reduces_dissipation_claim_particle_rolling_energy",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_rolling_reduces_dissipation",
+      "node_type": "Claim",
+      "node_content": "Particle rotations reduce contact sliding and dissipation rate in granular systems; if all particles could roll upon one another, assembly would deform without energy dissipation",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_particle_rolling_energy: Particle rotations reduce contact sliding and dissipation rate in granular systems; if all particles could roll upon one another, a granular assembly would deform without energy dissipation",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_rolling_reduces_dissipation",
+    "source_doc_id": "mat-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_sulphate_correlation_claim_sulphate_freq",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sulphate_correlation",
+      "node_type": "Claim",
+      "node_content": "Inorganic sulphates show very strong band at 1130-1080 cm\u207b\u00b9 and weaker band at 680-610 cm\u207b\u00b9",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_sulphate_freq: Inorganic sulphates show a very strong band at 1130-1080 cm\u207b\u00b9 and a weaker band at 680-610 cm\u207b\u00b9",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_sulphate_correlation",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_comet_parabolic_claim_comets_conic_sections",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_comet_parabolic",
+      "node_type": "Claim",
+      "node_content": "Comets move in conic sections, having one focus in the centre of the sun, and by radii drawn to that centre describe areas proportional to the times",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_comets_conic_sections: Comets move in conic sections having their foci in the centre of the sun, and by radii drawn to the sun describe areas proportional to the times",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_comet_parabolic",
+    "source_doc_id": "phys-011",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_minimal_norm_claim_minimal_blowup_exists",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_minimal_norm",
+      "node_type": "Claim",
+      "node_content": "If blow-up occurs for some L\u00b3 initial data, there exists a minimal-norm initial value in L\u00b3 that also leads to blow-up",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_minimal_blowup_exists: If blow-up occurs for some L\u00b3 initial data, then there exists initial data with minimal L\u00b3 norm that also leads to blow-up",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_minimal_norm",
+    "source_doc_id": "disc-1862",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_carbonate_correlation_claim_carbonate_freq",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_carbonate_correlation",
+      "node_type": "Claim",
+      "node_content": "Normal carbonates show strong band at 1450-1410 cm\u207b\u00b9 and medium intensity band at 880-860 cm\u207b\u00b9",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_carbonate_freq: Normal carbonates show a strong band at 1490-1410 cm\u207b\u00b9 and a medium intensity band at 880-860 cm\u207b\u00b9",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_carbonate_correlation",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_confidence_inadmissible_claim_confidence_sphere_inadmissible",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_confidence_inadmissible",
+      "node_type": "Claim",
+      "node_content": "The uniformly most accurate equivariant confidence spheres for multivariate normal mean are not admissible for s\u22653",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_confidence_sphere_inadmissible: The uniformly most accurate equivariant confidence spheres for multivariate normal means are inadmissible for dimension s \u2265 3",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_confidence_inadmissible",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_comets_conic_claim_comets_conic_sections",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_comets_conic",
+      "node_type": "Claim",
+      "node_content": "The comets move in some of the conic sections having their foci in the centre of the sun, and by radii drawn to the sun describe areas proportional to the times",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_comets_conic_sections: Comets move in conic sections having their foci in the centre of the sun, and by radii drawn to the sun describe areas proportional to the times",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_comets_conic",
+    "source_doc_id": "phys-011",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_dye_primer_improvement_sets12_claim_dye_primer_improvement_set3",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_dye_primer_improvement_sets12",
+      "node_type": "Claim",
+      "node_content": "For dye primer data in cosmid sets 1 and 2, phred has approximately 41% fewer errors than ABI",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_dye_primer_improvement_set3: For dye primer data in cosmid set 3, phred has 52% fewer errors than ABI",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_dye_primer_improvement_sets12",
+    "source_doc_id": "disc-0146",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_collider_ii_result_claim_collider_i_result",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_collider_ii_result",
+      "node_type": "Claim",
+      "node_content": "For the Collider-II model, the constraint is f_NL^neural = -17 \u00b1 40, indicating no detection",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_collider_i_result: For the Collider-I model, the constraint is f_NL^neural = 48 \u00b1 38, indicating no detection",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_collider_ii_result",
+    "source_doc_id": "phys-041",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_predictor_accuracy_training_claim_predictor_accuracy_test",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_predictor_accuracy_training",
+      "node_type": "Claim",
+      "node_content": "The multi-tissue age predictor achieves age correlation of 0.97 and error of 2.9 years in training data",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_predictor_accuracy_test: The multi-tissue age predictor achieves age correlation of 0.96 and error of 3.6 years in test data",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_predictor_accuracy_training",
+    "source_doc_id": "disc-0152",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_diabetes_uncontrolled_claim_diabetes_controlled",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_diabetes_uncontrolled",
+      "node_type": "Claim",
+      "node_content": "Diabetes with HbA1c at least 58 mmol/mol is associated with higher COVID-19-related death risk (HR 1.95)",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_diabetes_controlled: Diabetes with HbA1c less than 58 mmol/mol is associated with increased COVID-19-related death risk (HR 1.31)",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_diabetes_uncontrolled",
+    "source_doc_id": "disc-0159",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_kidney_severe_claim_kidney_moderate",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_kidney_severe",
+      "node_type": "Claim",
+      "node_content": "Severely reduced kidney function (eGFR <30) is associated with substantially increased COVID-19-related death risk (HR 2.52)",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_kidney_moderate: Moderately reduced kidney function (eGFR 30-60) is associated with increased COVID-19-related death risk (HR 1.33)",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_kidney_severe",
+    "source_doc_id": "disc-0159",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_sulphone_two_bands_claim_sulphone_freq",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sulphone_two_bands",
+      "node_type": "Claim",
+      "node_content": "Sulphones show two characteristic bands at 1160-1120 cm\u207b\u00b9 and 1350-1300 cm\u207b\u00b9",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_sulphone_freq: Sulphones show two very intense bands at 1160-1120 cm\u207b\u00b9 and 1350-1300 cm\u207b\u00b9 corresponding to symmetric and asymmetric SO\u2082 stretching",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_sulphone_two_bands",
+    "source_doc_id": "manual-20251205-003",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_ump_unbiased_normal_variance_claim_ump_unbiased_variance",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ump_unbiased_normal_variance",
+      "node_type": "Claim",
+      "node_content": "For testing H: \u03c3 \u2265 \u03c3\u2080 in a normal distribution with unknown mean, the UMP unbiased test rejects when \u03a3(X\u1d62-X\u0304)\u00b2/\u03c3\u2080\u00b2 \u2264 C\u2080",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_ump_unbiased_variance: For testing H: \u03c3 \u2265 \u03c3\u2080 in a normal distribution with unknown mean, there exists a UMP unbiased test with rejection region \u03a3(x\u1d62 - x\u0304)\u00b2/\u03c3\u2080\u00b2 \u2264 C\u2080",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_ump_unbiased_normal_variance",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_two_sided_better_approximation_cl_twosided_better",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_two_sided_better_approximation",
+      "node_type": "Claim",
+      "node_content": "The two-sided t-test has error in rejection probability O(n^{-1}) even when skewness is nonzero, while the one-sided test has error O(n^{-1/2})",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "cl_twosided_better: For the two-sided t-test, the error in rejection probability is O(n\u207b\u00b9) even if skewness is nonzero, unlike the one-sided case",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_two_sided_better_approximation",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_fdgcn_improvement_resnet_claim_fdgcn_improvement_gcnet",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_fdgcn_improvement_resnet",
+      "node_type": "Claim",
+      "node_content": "FDGCN achieves 4.57% higher accuracy than ResNet at 2dB SNR on DDS dataset",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_fdgcn_improvement_gcnet: FDGCN achieves 4.14% higher accuracy than GCNet at 2dB SNR on DDS dataset",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_fdgcn_improvement_resnet",
+    "source_doc_id": "cs-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_comets_parabolic_claim_comets_parabola",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_comets_parabolic",
+      "node_type": "Claim",
+      "node_content": "The orbits of comets will be so near to parabolas that parabolas may be used for them without sensible error",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_comets_parabola: Comet orbits are so near to parabolas that parabolas may be used for them without sensible error",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_comets_parabolic",
+    "source_doc_id": "phys-011",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_fdgcn_improvement_wdcnet_claim_fdgcn_improvement_gcnet",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_fdgcn_improvement_wdcnet",
+      "node_type": "Claim",
+      "node_content": "FDGCN achieves 16.58% higher accuracy than WDCNet at 2dB SNR on DDS dataset",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_fdgcn_improvement_gcnet: FDGCN achieves 4.14% higher accuracy than GCNet at 2dB SNR on DDS dataset",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_fdgcn_improvement_wdcnet",
+    "source_doc_id": "cs-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_odoribacter_wm_claim_odoribacter_hippocampus",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_odoribacter_wm",
+      "node_type": "Claim",
+      "node_content": "Odoribacter is positively associated with white matter volume",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_odoribacter_hippocampus: Odoribacter is positively associated with hippocampal volume",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_odoribacter_wm",
+    "source_doc_id": "med-040",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_fdgcn_improvement_lenet_claim_fdgcn_improvement_gcnet",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_fdgcn_improvement_lenet",
+      "node_type": "Claim",
+      "node_content": "FDGCN achieves 8.37% higher accuracy than LeNet at 2dB SNR on DDS dataset",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_fdgcn_improvement_gcnet: FDGCN achieves 4.14% higher accuracy than GCNet at 2dB SNR on DDS dataset",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_fdgcn_improvement_lenet",
+    "source_doc_id": "cs-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_darcy_validity_claim_darcy_law_validity",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_darcy_validity",
+      "node_type": "Claim",
+      "node_content": "Darcy's law is valid for laminar flow through saturated soils provided all system variables are held constant, though apparent deviations can occur from particle migrations, fabric changes, and chemical effects",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_darcy_law_validity: Darcy's law is valid for laminar flow through saturated porous media, provided all system variables are held constant",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_darcy_validity",
+    "source_doc_id": "mat-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_five_ring_ketone_claim_five_ring_ketone_co",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_five_ring_ketone",
+      "node_type": "Claim",
+      "node_content": "Five-membered ring ketones show carbonyl absorption at 1750-1740 cm\u207b\u00b9, raised from the normal value due to ring strain",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_five_ring_ketone_co: Five-membered ring ketones show carbonyl absorption at higher frequencies (1750-1740 cm\u207b\u00b9) than six-membered rings due to ring strain",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_five_ring_ketone",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_inverse_square_parabola_claim_inverse_square_hyperbola",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_inverse_square_parabola",
+      "node_type": "Claim",
+      "node_content": "If a body moves in the perimeter of a parabola, the centripetal force tending to the focus is reciprocally as the square of the distance",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_inverse_square_hyperbola: If a body moves in an hyperbola, the centripetal force tending to the focus is reciprocally as the square of the distance",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_inverse_square_parabola",
+    "source_doc_id": "phys-011",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_nonhalting_gapless_claim_halting_gapped",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_nonhalting_gapless",
+      "node_type": "Claim",
+      "node_content": "If the universal Turing machine does not halt on input n, then the associated family of Hamiltonians is gapless in the strong sense",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_halting_gapped: If the universal Turing machine halts on input n, then the associated family of Hamiltonians is gapped with gap at least 1",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_nonhalting_gapless",
+    "source_doc_id": "disc-1863",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_dye_terminator_improvement_claim_dye_primer_improvement_set3",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_dye_terminator_improvement",
+      "node_type": "Claim",
+      "node_content": "For dye terminator data, phred has 39% fewer errors than ABI in all three cosmid sets",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_dye_primer_improvement_set3: For dye primer data in cosmid set 3, phred has 52% fewer errors than ABI",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_dye_terminator_improvement",
+    "source_doc_id": "disc-0146",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_validation_nci_claim_validation_hawaiian",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_validation_nci",
+      "node_type": "Claim",
+      "node_content": "The multi-omics model achieves C-index of 0.67 on the NCI validation cohort",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_validation_hawaiian: The multi-omics model achieves C-index of 0.82 on the Hawaiian validation cohort",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_validation_nci",
+    "source_doc_id": "med-035",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_four_ring_ketone_co_claim_five_ring_ketone_co",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_four_ring_ketone_co",
+      "node_type": "Claim",
+      "node_content": "Four-membered ring ketones absorb at even higher frequencies (around 1789 cm\u207b\u00b9) due to increased ring strain",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_five_ring_ketone_co: Five-membered ring ketones show carbonyl absorption at higher frequencies (1750-1740 cm\u207b\u00b9) than six-membered rings due to ring strain",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_four_ring_ketone_co",
+    "source_doc_id": "manual-20251205-003",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_activation_energy_soil_claim_activation_energy_high",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_activation_energy_soil",
+      "node_type": "Claim",
+      "node_content": "The activation energy for creep of soils is in the range of 80 to 180 kJ/mol, much higher than for viscous flow of water, and is essentially the same for wet and dry soils",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_activation_energy_high: The activation energy for creep of soils is in the range of 80 to 180 kJ/mol, which is in the chemical reaction range and indicates breaking of strong bonds",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_activation_energy_soil",
+    "source_doc_id": "mat-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_inverse_lemma1_cl_sa_analytic_dense",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_inverse_lemma1",
+      "node_type": "Claim",
+      "node_content": "If a closed symmetric operator has a dense set of analytic vectors, then it is self-adjoint",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "cl_sa_analytic_dense: If an operator A is self-adjoint, then A has a dense set of analytic vectors",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_inverse_lemma1",
+    "source_doc_id": "math-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_fear_memory_microbiota_claim_fear_memory",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_fear_memory_microbiota",
+      "node_type": "Claim",
+      "node_content": "Gut microbiota regulates fear memory and extinction processes",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_fear_memory: The gut microbiota influences learned fear responses, specifically fear memory and extinction",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_fear_memory_microbiota",
+    "source_doc_id": "disc-0106",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_asd_overlap_claim_id_overlap",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_asd_overlap",
+      "node_type": "Claim",
+      "node_content": "There is evidence for overlap between genes in schizophrenia GWAS regions and those with de novo non-synonymous mutations in autism spectrum disorder",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_id_overlap: There is significant overlap between genes in schizophrenia GWAS regions and those with de novo non-synonymous mutations in intellectual disability",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_asd_overlap",
+    "source_doc_id": "disc-0122",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_sulphonamide_range_claim_sulphone_freq",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sulphonamide_range",
+      "node_type": "Claim",
+      "node_content": "Sulphonamides show SO\u2082 bands at 1180-1140 cm\u207b\u00b9 and 1360-1300 cm\u207b\u00b9, with tendency for broadening of range",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_sulphone_freq: Sulphones show two very intense bands at 1160-1120 cm\u207b\u00b9 and 1350-1300 cm\u207b\u00b9 corresponding to symmetric and asymmetric SO\u2082 stretching",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_sulphonamide_range",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_valence_band_composition_claim_conduction_band_composition",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_valence_band_composition",
+      "node_type": "Claim",
+      "node_content": "The upper valence band of CsPbX3 is formed predominantly by halide p-orbitals",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_conduction_band_composition: The lower conduction band of CsPbX3 is formed by the overlap of Pb p-orbitals",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_valence_band_composition",
+    "source_doc_id": "disc-1466",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_similar_quality_claim_interpretable_responses",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_similar_quality",
+      "node_type": "Claim",
+      "node_content": "ChatGPT demonstrated an ability to formulate interpretable responses which were similar in quality and content to Google's feature snippet",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_interpretable_responses: ChatGPT demonstrated a remarkable ability to formulate interpretable responses",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_similar_quality",
+    "source_doc_id": "med-078",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_lrt_bootstrap_error_claim_likelihood_ratio_bootstrap",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_lrt_bootstrap_error",
+      "node_type": "Claim",
+      "node_content": "For likelihood ratio tests, the parametric bootstrap test has error in rejection probability O(n^{-2}), while the usual likelihood ratio test has error O(n^{-1})",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_likelihood_ratio_bootstrap: Under regularity conditions, the bootstrap test for likelihood ratio statistics has error in rejection probability equal to O(n^{-2}), while the usual likelihood ratio test has error O(n^{-1})",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_lrt_bootstrap_error",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_validation_lirijp_claim_validation_hawaiian",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_validation_lirijp",
+      "node_type": "Claim",
+      "node_content": "The multi-omics model achieves C-index of 0.75 on the LIRI-JP validation cohort",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_validation_hawaiian: The multi-omics model achieves C-index of 0.82 on the Hawaiian validation cohort",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_validation_lirijp",
+    "source_doc_id": "med-035",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_disjunctive_underestimate_claim_conjunctive_overestimate",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_disjunctive_underestimate",
+      "node_type": "Claim",
+      "node_content": "People tend to underestimate the probability of disjunctive events",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_conjunctive_overestimate: People tend to overestimate the probability of conjunctive events",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_disjunctive_underestimate",
+    "source_doc_id": "psych-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_ump_unbiased_multiparameter_claim_ump_one_sided",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ump_unbiased_multiparameter",
+      "node_type": "Claim",
+      "node_content": "For multiparameter exponential families, UMP unbiased tests exist for hypotheses concerning a single parameter when other parameters are nuisance parameters",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_ump_one_sided: For one-parameter exponential families with monotone likelihood ratio, UMP tests exist for one-sided hypotheses",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_ump_unbiased_multiparameter",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_tropolone_bands_claim_tropolone_co",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_tropolone_bands",
+      "node_type": "Claim",
+      "node_content": "Tropolones show characteristic absorption in three regions: 1624-1605 cm\u207b\u00b9, 1570-1538 cm\u207b\u00b9, and 1280-1250 cm\u207b\u00b9, with the first two believed to originate from C=C stretching vibrations",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_tropolone_co: Tropolones show carbonyl absorption near 1600 cm\u207b\u00b9 due to the seven-membered aromatic ring structure",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_tropolone_bands",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_chi_sq_maximin_claim_chi_squared_maximin",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_chi_sq_maximin",
+      "node_type": "Claim",
+      "node_content": "The chi-squared test is asymptotically maximin for testing goodness of fit against smooth alternatives",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_chi_squared_maximin: Pearson's Chi-squared test is asymptotically maximin for multinomial goodness of fit",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_chi_sq_maximin",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_activation_energy_range_claim_activation_energy_high",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_activation_energy_range",
+      "node_type": "Claim",
+      "node_content": "The free energy of activation for creep of soils is in the range of about 80 to 180 kJ/mol, much higher than for viscous flow of water",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_activation_energy_high: The activation energy for creep of soils is in the range of 80 to 180 kJ/mol, which is in the chemical reaction range and indicates breaking of strong bonds",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_activation_energy_range",
+    "source_doc_id": "mat-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_leray_nonuniqueness_claim_nonuniqueness_leray",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_leray_nonuniqueness",
+      "node_type": "Claim",
+      "node_content": "Non-uniqueness holds for Leray weak solutions in absence of a mild solution",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_nonuniqueness_leray: Uniqueness does not hold for Leray weak solutions in absence of a mild solution (answered negatively by Albritton-Bru\u00e9-Colombo)",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_leray_nonuniqueness",
+    "source_doc_id": "disc-1862",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_kaolinite_cec_claim_illite_cec",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_kaolinite_cec",
+      "node_type": "Claim",
+      "node_content": "Kaolinite has cation exchange capacity in the range of 3 to 15 meq/100g",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_illite_cec: Illite has cation exchange capacity in the range of 10 to 40 meq/100g",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_kaolinite_cec",
+    "source_doc_id": "mat-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_treg_prognosis_001_claim_260gene_survival_001",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_treg_prognosis_001",
+      "node_type": "Claim",
+      "node_content": "The gene signature of activated tumor Tregs, including IL1R2, correlates with poor prognosis in lung adenocarcinoma",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_260gene_survival_001: The 260-gene signature of activated tumor Tregs is predictive of worse patient prognosis in TCGA LUAD dataset",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_treg_prognosis_001",
+    "source_doc_id": "bio-027",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_no_interference_symmetrical_claim_binocular_no_interference",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_no_interference_symmetrical",
+      "node_type": "Claim",
+      "node_content": "Light phases at one eye practically do not interfere or combine with coincident dark phases at the other eye in symmetrical flicker experiments",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_binocular_no_interference: Light phases at one eye do not interfere or combine with coincident dark phases at the corresponding point of the other eye in binocular vision",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_no_interference_symmetrical",
+    "source_doc_id": "neuro-018",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_svm_auc_claim_dlnn_auc",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_svm_auc",
+      "node_type": "Claim",
+      "node_content": "The SVM model achieved an AUC of 0.85 for gully erosion susceptibility prediction on testing data",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_dlnn_auc: The DLNN model achieved an AUC of 0.87 for gully erosion susceptibility prediction on testing data",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_svm_auc",
+    "source_doc_id": "cs-013",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_clark_alpha_existence_claim_ns_alpha_existence",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_clark_alpha_existence",
+      "node_type": "Claim",
+      "node_content": "For \u03b1 > 0, the Clark-\u03b1 model has a unique solution u_{(\u03b1)} \u2208 L^\u221e_t L\u00b2_x \u2229 L\u00b2_t H\u00b9_x",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_ns_alpha_existence: For \u03b1 > 0, the Navier-Stokes-\u03b1 model has a unique solution u_{(\u03b1)} \u2208 L^\u221e_t L\u00b2_x \u2229 L\u00b2_t H\u00b9_x",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_clark_alpha_existence",
+    "source_doc_id": "disc-1862",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_two_sided_cancellation_claim_normal_coverage_error",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_two_sided_cancellation",
+      "node_type": "Claim",
+      "node_content": "Two-sided normal theory intervals have coverage error O(n^-1) due to cancellation of skewness effects",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_normal_coverage_error: Normal theory one-sided confidence intervals have coverage error O(n^(-1/2))",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_two_sided_cancellation",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_aromatic_nitro_freq_claim_nitro_aromatic",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_aromatic_nitro_freq",
+      "node_type": "Claim",
+      "node_content": "Aromatic nitro compounds show NO\u2082 absorptions in the ranges 1555-1487 cm\u207b\u00b9 and 1357-1318 cm\u207b\u00b9",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_nitro_aromatic: Aromatic nitro compounds show NO2 asymmetric stretching at 1560-1500 cm-1 and symmetric stretching at 1360-1300 cm-1",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_aromatic_nitro_freq",
+    "source_doc_id": "manual-20251205-003",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_four_ring_ketone_claim_five_ring_ketone",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_four_ring_ketone",
+      "node_type": "Claim",
+      "node_content": "Four-membered ring ketones show carbonyl absorption near 1775 cm\u207b\u00b9",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_five_ring_ketone: Five-membered ring ketones show carbonyl absorption at 1750-1740 cm\u207b\u00b9, raised from the normal value due to ring strain",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_four_ring_ketone",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_blow_up_not_physical_claim_blowup_no_physical",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_blow_up_not_physical",
+      "node_type": "Claim",
+      "node_content": "Blow-up in Navier-Stokes is essentially a mathematical problem, not physical, as the equations become invalid before blow-up due to compressibility, non-Newtonian effects, or relativistic corrections",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_blowup_no_physical: The blow-up issue is essentially a mathematical problem, not a physical one, as physical approximations break down before blow-up",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_blow_up_not_physical",
+    "source_doc_id": "disc-1862",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_smectite_cec_claim_illite_cec",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_smectite_cec",
+      "node_type": "Claim",
+      "node_content": "Smectite minerals have cation exchange capacity in the range of 80 to 150 meq/100g",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_illite_cec: Illite has cation exchange capacity in the range of 10 to 40 meq/100g",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_smectite_cec",
+    "source_doc_id": "mat-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_normal_fit_lower_claim_density_lower",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_normal_fit_lower",
+      "node_type": "Claim",
+      "node_content": "Normal distribution fitting gives a significantly lower AUC estimate for WFNS (\u0394=-5.1, p=0.0006)",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_density_lower: Density smoothing produces a lower AUC for WFNS (\u0394=-1.5, p=6*10^-7)",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_normal_fit_lower",
+    "source_doc_id": "disc-0024",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_dmr_staging_claim_amd_staging",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_dmr_staging",
+      "node_type": "Claim",
+      "node_content": "For DMR severity classification (normal, BDR, PDR), VGG19-TL-RF achieved 80.8% accuracy, 0.420 RCI, and 0.711 kappa",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_amd_staging: For AMD severity classification (normal, dry AMD, wet AMD), VGG19-TL-RF achieved 77.2% accuracy, 0.371 RCI, and 0.657 kappa",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_dmr_staging",
+    "source_doc_id": "med-030",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_mocvd_mobility_claim_cvd_mobility",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_mocvd_mobility",
+      "node_type": "Claim",
+      "node_content": "MOCVD-grown MoS2 samples displayed electron mobility of ~30 cm\u00b2V\u207b\u00b9s\u207b\u00b9",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_cvd_mobility: CVD-grown MoS2 domains on SiO2 display room temperature field-effect mobilities on the order of 5 cm\u00b2V\u207b\u00b9s\u207b\u00b9",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_mocvd_mobility",
+    "source_doc_id": "disc-1527",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_sulphoxide_freq_claim_sulphone_freq",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sulphoxide_freq",
+      "node_type": "Claim",
+      "node_content": "Sulphoxides show S=O stretching at 1070-1035 cm\u207b\u00b9 as a very intense band",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_sulphone_freq: Sulphones show two very intense bands at 1160-1120 cm\u207b\u00b9 and 1350-1300 cm\u207b\u00b9 corresponding to symmetric and asymmetric SO\u2082 stretching",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_sulphoxide_freq",
+    "source_doc_id": "manual-20251205-003",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_chaurasia_bagging_claim_lr_accuracy",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_chaurasia_bagging",
+      "node_type": "Claim",
+      "node_content": "Bagging algorithm achieves 85.35% accuracy for heart disease classification",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_lr_accuracy: Logistic Regression achieves 85.25% accuracy on heart disease prediction",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_chaurasia_bagging",
+    "source_doc_id": "phys-071",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_xef4_square_planar_claim_xef2_linear",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_xef4_square_planar",
+      "node_type": "Claim",
+      "node_content": "Xenon tetrafluoride molecules show square planar coordination of xenon by fluorine atoms in both solid and gaseous states",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_xef2_linear: Xenon difluoride is a linear molecule in both solid and gaseous states",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_xef4_square_planar",
+    "source_doc_id": "manual-20251205-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_nitrate_covalent_claim_nitro_aromatic",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_nitrate_covalent",
+      "node_type": "Claim",
+      "node_content": "Covalent nitrates show NO2 asymmetric stretching at 1650-1610 cm-1 and symmetric at 1300-1250 cm-1",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_nitro_aromatic: Aromatic nitro compounds show NO2 asymmetric stretching at 1560-1500 cm-1 and symmetric stretching at 1360-1300 cm-1",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_nitrate_covalent",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_huntington_microbiota_claim_huntingtons_microbiota",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_huntington_microbiota",
+      "node_type": "Claim",
+      "node_content": "Altered gut microbiota-derived metabolites have been observed in early Huntington's disease",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_huntingtons_microbiota: Huntington's disease models show altered gut microbiota composition",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_huntington_microbiota",
+    "source_doc_id": "disc-0106",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_ilc3_differentiation_obesity_claim_ilc3_accumulation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ilc3_differentiation_obesity",
+      "node_type": "Claim",
+      "node_content": "The accumulation of WAT-resident ILC3 during obesity may be due to increased ILC3 differentiation from ILCP-like cells",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_ilc3_accumulation: ILC3s and ILCP-like cells accumulate in obese WAT and positively correlate with patient BMI",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_ilc3_differentiation_obesity",
+    "source_doc_id": "phys-067",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_ternary_correlation_photochem_claim_ternary_correlation_combustion",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ternary_correlation_photochem",
+      "node_type": "Claim",
+      "node_content": "High ternary correlation (r=0.8652, p=0.0317) for 2-NPYR, 2-NFLT, and 2-NBA at coastal site indicates photochemistry as common source",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_ternary_correlation_combustion: High ternary correlation (r=0.8643, p=0.0322) for 1-NPYR, 3-NFLT, and 3-NBA at bus station indicates diesel combustion as common source",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_ternary_correlation_photochem",
+    "source_doc_id": "disc-0114",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_pel_exceptional_isomorphism_claim_el_exceptional_isomorphism",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_pel_exceptional_isomorphism",
+      "node_type": "Claim",
+      "node_content": "For any PEL data D as in [KRZ], there is a natural isomorphism of formal schemes M^0_D \u2245 M^0_{Dr} \u00d7_{Spf \u01d1_{F_0}} Spf \u01d1_E where the Drinfeld moduli space is for n=2 and field F_0",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_el_exceptional_isomorphism: For any EL data D as in [RZ17], there is a natural J_b(Q_p)_1-equivariant isomorphism of formal schemes M^0_D \u2245 M^0_{Dr} \u00d7_{Spf \u01d1_F} Spf \u01d1_E",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_pel_exceptional_isomorphism",
+    "source_doc_id": "disc-1824",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_toposes_logic_claim_internal_language",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_toposes_logic",
+      "node_type": "Claim",
+      "node_content": "Toposes come with an internal language that looks like the usual formal language of mathematics, enabling higher-order logic",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_internal_language: Every topos can be assigned a formal language (internal language) in which to carry out constructions and formal proofs",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_toposes_logic",
+    "source_doc_id": "disc-1826",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_w_base_metal_claim_mo_base_metal",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_w_base_metal",
+      "node_type": "Claim",
+      "node_content": "Tungsten is a base metal, as its domain of stability lies completely below that of water",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_mo_base_metal: Molybdenum is a base metal, as its domain of stability lies completely below that of water",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_w_base_metal",
+    "source_doc_id": "mat-004",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_treg_heterogeneity_001_claim_tnfrsf9_bimodal_001",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_treg_heterogeneity_001",
+      "node_type": "Claim",
+      "node_content": "Tumor regulatory T cells (Tregs) exhibit further heterogeneity characterized by bimodal distribution of TNFRSF9, an activation marker for antigen-specific Tregs",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_tnfrsf9_bimodal_001: TNFRSF9 (4-1BB) exhibits striking bimodal expression distribution within CD4-C9-CTLA4 tumor Treg cells, delineating recently activated Tregs from resting ones",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_treg_heterogeneity_001",
+    "source_doc_id": "bio-027",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_lme4_advantages_2_claim_lme4_advantages_1",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_lme4_advantages_2",
+      "node_type": "Claim",
+      "node_content": "lme4 provides simpler syntax and more efficient implementation for fitting models with crossed random effects compared to nlme",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_lme4_advantages_1: lme4 provides more efficient linear algebra tools than nlme, giving improved performance on large problems",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_lme4_advantages_2",
+    "source_doc_id": "disc-1401",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_r2_n_claim_r2_logkf",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_r2_n",
+      "node_type": "Claim",
+      "node_content": "The neural network model achieves R\u00b2 > 0.91 for predicting the Freundlich exponent n",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_r2_logkf: The neural network model achieves R\u00b2 > 0.98 for predicting log KF",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_r2_n",
+    "source_doc_id": "med-028",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_chatgpt_high_school_design_claim_chatgpt_not_6th_grade",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_chatgpt_high_school_design",
+      "node_type": "Claim",
+      "node_content": "ChatGPT is designed to have a reading level comparable with that of an average high school student or above",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_chatgpt_not_6th_grade: ChatGPT could not achieve the recommended 6th-grade reading level for the tested materials",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_chatgpt_high_school_design",
+    "source_doc_id": "med-056",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_sulphonic_acid_range_claim_sulphone_freq",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sulphonic_acid_range",
+      "node_type": "Claim",
+      "node_content": "Sulphonic acids and salts show bands at 1260-1150 cm\u207b\u00b9 (strong) and 1080-1010 cm\u207b\u00b9 (medium)",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_sulphone_freq: Sulphones show two very intense bands at 1160-1120 cm\u207b\u00b9 and 1350-1300 cm\u207b\u00b9 corresponding to symmetric and asymmetric SO\u2082 stretching",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_sulphonic_acid_range",
+    "source_doc_id": "manual-20251205-003",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_bootstrap_consistent_claim_bootstrap_consistency",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_bootstrap_consistent",
+      "node_type": "Claim",
+      "node_content": "The bootstrap provides consistent estimates of sampling distributions under appropriate regularity conditions",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_bootstrap_consistency: Under suitable smoothness conditions on the distribution of the statistic as a function of the underlying probability measure, the bootstrap approximation converges to the true sampling distribution",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_bootstrap_consistent",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_4d_liouville_action_claim_liouville_action_2d",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_4d_liouville_action",
+      "node_type": "Claim",
+      "node_content": "The four-dimensional Liouville action is S_4D,L = \u222bd\u2074x\u221a\u011d(1/(4\u03c0)\u00b2)[-c\u03c6C\u00b2_\u03bc\u03bd\u03c1\u03c3 + a(\u03c6R\u00b2_GB - 2\u011c^\u03bc\u03bd\u2202_\u03bc\u03c6\u2202_\u03bd\u03c6 + (\u25a1\u0302\u03c6)\u00b2 - (2/3)\u03c6\u25a1\u0302R\u0302 - (1/3)R\u0302(\u2202_\u03bc\u03c6)\u00b2)]",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_liouville_action_2d: The two-dimensional Liouville action is S_L = (c/48\u03c0)\u222bd\u00b2\u03be\u221a\u011d[(1/2)(\u2202_\u03bc\u03c6)\u00b2 + R\u0302\u03c6], derived by integrating the trace anomaly",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_4d_liouville_action",
+    "source_doc_id": "phys-009",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_gamma_lactone_co_claim_five_ring_ketone",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_gamma_lactone_co",
+      "node_type": "Claim",
+      "node_content": "\u03b3-Lactones (five-membered ring) show carbonyl absorption at 1780-1770 cm\u207b\u00b9, raised from open-chain ester values due to ring strain",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_five_ring_ketone: Five-membered ring ketones show carbonyl absorption at 1750-1740 cm\u207b\u00b9, raised from the normal value due to ring strain",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_gamma_lactone_co",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_unconditional_improved_claim_record_fid_64",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_unconditional_improved",
+      "node_type": "Claim",
+      "node_content": "Autoguidance improves unconditional ImageNet-512 FID from 11.67 to 3.86",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_record_fid_64: Autoguidance achieves record FID of 1.01 for 64\u00d764 ImageNet generation",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_unconditional_improved",
+    "source_doc_id": "disc-1825",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_species_transfer_claim_species_loco",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_species_transfer",
+      "node_type": "Claim",
+      "node_content": "Species-level models demonstrate average cohort-to-cohort transfer AUROC ranging from 0.79 to 0.86",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_species_loco: Leave-one-cohort-out analysis for species models shows AUROC ranging from 0.71 to 0.94",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_species_transfer",
+    "source_doc_id": "med-034",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_s100b_second_best_claim_high_sensitivity_diff",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_s100b_second_best",
+      "node_type": "Claim",
+      "node_content": "S100\u03b2 has the second best pAUC (3.0%) closely following WFNS",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_high_sensitivity_diff: In the high sensitivity region (90-100%), there is a significant difference between WFNS and S100\u03b2 pAUCs (p=0.005)",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_s100b_second_best",
+    "source_doc_id": "disc-0024",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_tmdc_alternative_claim_unique_combination",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_tmdc_alternative",
+      "node_type": "Claim",
+      "node_content": "TMDCs provide a promising alternative to graphene for semiconducting 2D materials",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_unique_combination: TMDCs exhibit a unique combination of atomic-scale thickness, direct bandgap, strong spin-orbit coupling and favorable electronic and mechanical properties",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_tmdc_alternative",
+    "source_doc_id": "disc-1527",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_single_mismatch_claim_mismatch_effects",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_single_mismatch",
+      "node_type": "Claim",
+      "node_content": "A single base mismatch, even at the very 3' end, still allows amplification though sometimes at reduced efficiency",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_mismatch_effects: A target can be amplified even if it has a few mismatches to the primers, with mismatches towards the 3' end affecting target amplification much more than mismatches towards the 5' end",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_single_mismatch",
+    "source_doc_id": "disc-0181",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_wfns_s100b_not_significant_claim_high_sensitivity_diff",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_wfns_s100b_not_significant",
+      "node_type": "Claim",
+      "node_content": "The difference in pAUC between WFNS and S100\u03b2 is not statistically significant (p=0.8)",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_high_sensitivity_diff: In the high sensitivity region (90-100%), there is a significant difference between WFNS and S100\u03b2 pAUCs (p=0.005)",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_wfns_s100b_not_significant",
+    "source_doc_id": "disc-0024",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_tetrahedral_d3sp3_claim_square_planar_dsp2",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_tetrahedral_d3sp3",
+      "node_type": "Claim",
+      "node_content": "If three d eigenfunctions are available, four equivalent tetrahedral bond eigenfunctions can be formed with strength 2.950, nearly equal to the maximum 3",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_square_planar_dsp2: Four equivalent bond eigenfunctions formed from s, p and one d eigenfunction have their maxima in a plane, directed toward the corners of a square, with strength 2.694",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_tetrahedral_d3sp3",
+    "source_doc_id": "chem-006",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_density_lower_claim_binormal_best",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_density_lower",
+      "node_type": "Claim",
+      "node_content": "Density smoothing produces a lower AUC for WFNS (\u0394=-1.5, p=6*10^-7)",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_binormal_best: Binormal smoothing gives a slightly but not significantly higher AUC than the empirical ROC curve for WFNS (\u0394=+2.4, p=0.3)",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_density_lower",
+    "source_doc_id": "disc-0024",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_faces_vs_hands_claim_1back_task",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_faces_vs_hands",
+      "node_type": "Claim",
+      "node_content": "The fusiform face area responds more strongly to three-quarter-view faces with hair concealed than to photographs of human hands",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_1back_task: The fusiform face area responds more strongly during a consecutive matching task on faces than on hands",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_faces_vs_hands",
+    "source_doc_id": "disc-0125",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_teriele_previous_bounds_claim_jurkat_peyerimhoff_bounds",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_teriele_previous_bounds",
+      "node_type": "Claim",
+      "node_content": "Te Riele previously showed lim sup m(y) \u2265 0.860 and lim inf m(y) \u2264 -0.843",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_jurkat_peyerimhoff_bounds: Jurkat and Peyerimhoff showed lim sup m(y) \u2265 0.779 and lim inf m(y) \u2264 -0.638",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_teriele_previous_bounds",
+    "source_doc_id": "disc-1852",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_nitroso_monomer_freq_claim_aromatic_nitro_freq",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_nitroso_monomer_freq",
+      "node_type": "Claim",
+      "node_content": "Monomeric nitroso compounds show N=O absorption in the 1600-1500 cm\u207b\u00b9 range",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_aromatic_nitro_freq: Aromatic nitro compounds show NO\u2082 absorptions in the ranges 1555-1487 cm\u207b\u00b9 and 1357-1318 cm\u207b\u00b9",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_nitroso_monomer_freq",
+    "source_doc_id": "manual-20251205-003",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_ump_unbiased_exists_claim_ump_one_sided",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ump_unbiased_exists",
+      "node_type": "Claim",
+      "node_content": "UMP unbiased tests exist for two-sided hypotheses about a single parameter in exponential families with nuisance parameters",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_ump_one_sided: For one-parameter exponential families with monotone likelihood ratio, UMP tests exist for one-sided hypotheses",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_ump_unbiased_exists",
+    "source_doc_id": "disc-0251",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_aria_e_apoe4_claim_aria_e_rate",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_aria_e_apoe4",
+      "node_type": "Claim",
+      "node_content": "ARIA-E incidence was higher in ApoE4-positive subjects (14.3% at 10 mg/kg biweekly) compared to ApoE4-negative subjects (8.0%)",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_aria_e_rate: ARIA-E incidence was 9.9% at both 10 mg/kg monthly and 10 mg/kg biweekly doses for the overall population",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_aria_e_apoe4",
+    "source_doc_id": "med-061",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_heritability_39_older_claim_heritability_100_newborns",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_heritability_39_older",
+      "node_type": "Claim",
+      "node_content": "The broad sense heritability of age acceleration is 39% in older subjects",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_heritability_100_newborns: The broad sense heritability of age acceleration is 100% in newborns",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_heritability_39_older",
+    "source_doc_id": "disc-0152",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_sulphonate_range_claim_sulphonamide_range",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_sulphonate_range",
+      "node_type": "Claim",
+      "node_content": "Covalent sulphonates absorb at 1420-1330 cm\u207b\u00b9 and 1200-1145 cm\u207b\u00b9",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_sulphonamide_range: Sulphonamides show SO\u2082 bands at 1180-1140 cm\u207b\u00b9 and 1360-1300 cm\u207b\u00b9, with tendency for broadening of range",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_sulphonate_range",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_stroke_dementia_claim_neuro_disease",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_stroke_dementia",
+      "node_type": "Claim",
+      "node_content": "Stroke or dementia is associated with increased COVID-19-related death risk (HR 2.16)",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_neuro_disease: Other neurological disease is associated with increased COVID-19-related death risk (HR 2.58)",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_stroke_dementia",
+    "source_doc_id": "disc-0159",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_ester_co_range_claim_ketone_co_range",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ester_co_range",
+      "node_type": "Claim",
+      "node_content": "Saturated esters show carbonyl absorption in the range 1750-1735 cm\u207b\u00b9",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_ketone_co_range: Saturated open-chain ketones show carbonyl absorption in the range 1725-1705 cm\u207b\u00b9 in solution",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_ester_co_range",
+    "source_doc_id": "mat-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_prebiotics_stress_claim_prebiotics_anxiety",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_prebiotics_stress",
+      "node_type": "Claim",
+      "node_content": "Certain prebiotics can alter gut microbiota and affect stress responses",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_prebiotics_anxiety: Prebiotics can diminish stressor-induced anxiety-like behavior and colonic microbiota alterations",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_prebiotics_stress",
+    "source_doc_id": "disc-0106",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_dislocation_scattering_claim_dislocation_resistance",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_dislocation_scattering",
+      "node_type": "Claim",
+      "node_content": "Scattering of phonons by dislocations gives thermal resistance Wdis \u221d T\u207b\u00b2 due to elastic strain field around dislocations",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_dislocation_resistance: In the region where specific heat is proportional to T\u00b3, dislocation scattering gives thermal resistance Wdis = DT\u207b\u00b2",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_dislocation_scattering",
+    "source_doc_id": "phys-055",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_ke_range_claim_ke_independent_pore_size",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ke_range",
+      "node_type": "Claim",
+      "node_content": "The coefficient of electroosmotic hydraulic conductivity k_e is generally in the range of 1\u00d710^-9 to 1\u00d710^-8 m\u00b2/s\u00b7V and is of the same order of magnitude for most soil types",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_ke_independent_pore_size: The electroosmotic hydraulic conductivity k_e is relatively independent of pore size, in contrast to hydraulic conductivity k_h which varies as the square of effective pore size",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_ke_range",
+    "source_doc_id": "mat-005",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_intact_vs_scrambled_claim_faces_vs_houses",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_intact_vs_scrambled",
+      "node_type": "Claim",
+      "node_content": "The fusiform face area responds significantly more strongly to intact two-tone faces than scrambled two-tone faces",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_faces_vs_houses: The fusiform face area responds more than six times more strongly to faces than to houses",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_intact_vs_scrambled",
+    "source_doc_id": "disc-0125",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_average_fractionalization_claim_joint_fractionalization",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_average_fractionalization",
+      "node_type": "Claim",
+      "node_content": "Average symmetry fractionalization alone on anyons becomes ill-defined unless the fractionalization pattern involves certain 't Hooft anomalies",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_joint_fractionalization: An average symmetry and an exact symmetry can jointly fractionalize on anyons",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_average_fractionalization",
+    "source_doc_id": "disc-1828",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_target_device_performance_claim_control_device_performance",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_target_device_performance",
+      "node_type": "Claim",
+      "node_content": "Target PSC exhibited Voc of 1.1V, Jsc of 24.1 mA/cm2, FF of 81.9%, and PCE of 21.6%",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_control_device_performance: Control device showed PCE of 20.3% with Voc of 1.07V, Jsc of 23.5 mA/cm2, and FF of 80.8%",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_target_device_performance",
+    "source_doc_id": "disc-0204",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_odd_molecules_list_claim_odd_molecules_colored",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_odd_molecules_list",
+      "node_type": "Claim",
+      "node_content": "The only known compounds with odd numbers of electrons are: monatomic elements like Na and I, NO, NO2, ClO2, triphenylmethyl and related tri-aryl methyls, and colored compounds between alkali metals and di-aryl ketones",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_odd_molecules_colored: Substances with odd numbers of electrons, which hold one electron very loosely, are colored; with the exception of NO, every substance with odd molecules listed is colored",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_odd_molecules_list",
+    "source_doc_id": "chem-001",
+    "pressure_point": "duplicate"
+  },
+  {
+    "sample_id": "p7_dn_claim_ilc3_accumulation_claim_im_lam_accumulation",
+    "task_type": "deprecate_node",
+    "context": {
+      "node_id": "claim_ilc3_accumulation",
+      "node_type": "Claim",
+      "node_content": "ILC3s and ILCP-like cells accumulate in obese WAT and positively correlate with patient BMI",
+      "deprecation_reason": "duplicate",
+      "replacement_info": "claim_im_lam_accumulation: Inflammatory macrophages and lipid-associated macrophages accumulate in obese WAT and positively correlate with increasing patient BMI",
+      "refuting_evidence": "None"
+    },
+    "target": "",
+    "node_id": "claim_ilc3_accumulation",
+    "source_doc_id": "phys-067",
+    "pressure_point": "duplicate"
+  }
+]

@@ -1,0 +1,359 @@
+# Stage 2: Verification with Discovery-Verification Curriculum
+# Discovery-focused training with asymmetric reward structure
+
+# =============================================================================
+# Model Configuration
+# =============================================================================
+
+# Use previous stage's final checkpoint as base
+base_model: "Qwen/Qwen3-32B"
+# Set to your discovery RL checkpoint path
+checkpoint_path: "checkpoints/discovery_rl_best"
+
+# LoRA configuration
+lora_rank: 64
+lora_alpha: 128
+lora_dropout: 0.1
+
+# =============================================================================
+# Training Configuration
+# =============================================================================
+
+training:
+  # Total batches: 5 cycles x 30 batches/cycle = 150 batches
+  total_batches: 150
+  batch_size: 16
+  groups_per_batch: 16
+  group_size: 16
+
+  # Optimizer settings
+  learning_rate: 3.0e-6
+  loss_fn: "ppo"
+  kl_coefficient: 0.1
+
+  # Adam optimizer
+  adam_beta1: 0.9
+  adam_beta2: 0.95
+  adam_eps: 1.0e-8
+
+  # Generation settings
+  temperature: 1.0
+  max_tokens: 2048
+
+  # Task-specific max_tokens
+  task_max_tokens:
+    rival_hypothesis_generation: 3072
+    experiment_design: 2560
+
+  # Checkpointing
+  save_every: 10
+  eval_every: 5
+  log_every: 1
+
+# =============================================================================
+# Curriculum Configuration
+# =============================================================================
+
+curriculum:
+  type: "alternating"
+  num_cycles: 5
+
+  # Discovery mode - 15 batches per cycle
+  discovery:
+    batches_per_cycle: 15
+    acceptance_threshold: 0.50
+    reward_weights:
+      rubric: 0.40
+      novelty: 0.30
+      process: 0.15
+      critic: 0.15
+    task_weights:
+      hypothesis_proposal: 0.25
+      mechanism_proposal: 0.20
+      experiment_design: 0.15
+      open_question_elaboration: 0.20
+      rival_hypothesis_generation: 0.20
+
+  # Verification mode - 15 batches per cycle
+  verification:
+    batches_per_cycle: 15
+    pass_threshold: 0.75
+    reward_weights:
+      rubric: 0.70
+      calibration: 0.20
+      process: 0.10
+    task_weights:
+      consistency_check: 0.10
+      evidence_sufficiency: 0.10
+      contradiction_audit: 0.08
+      refutes_check: 0.08
+      anomaly_assessment: 0.12
+      testable_prediction: 0.16
+      method_justification: 0.16
+      confidence_calibration: 0.10
+      rubric_completion: 0.10
+
+  # Adaptive settings
+  adaptive_sampling: true
+  max_mode_gap: 0.20
+
+# =============================================================================
+# Discovery Rubric Configuration
+# =============================================================================
+
+rubric:
+  # 6 discovery-focused axes totaling 10 points
+  discovery_axes:
+    testability:
+      max_points: 2
+      pass_threshold: 0.5
+      weight: 1.0
+      description: "Testable predictions with if-then structure"
+
+    coherence:
+      max_points: 2
+      pass_threshold: 0.5
+      weight: 1.0
+      description: "Internal logical consistency"
+
+    novelty_value:
+      max_points: 2
+      pass_threshold: 0.3
+      weight: 1.0
+      description: "Distinct from existing, addresses gap"
+
+    assumption_clarity:
+      max_points: 2
+      pass_threshold: 0.5
+      weight: 1.2
+      description: "Explicitly labels assumptions"
+
+    pressure_point_relevance:
+      max_points: 1
+      pass_threshold: 0.5
+      weight: 1.0
+      description: "Addresses open question/anomaly"
+
+    comparative_advantage:
+      max_points: 1
+      pass_threshold: 0.3
+      weight: 0.8
+      description: "Why better than alternatives"
+
+  acceptance_threshold: 0.50
+
+  # Confidence bands by task type
+  confidence_bands:
+    hypothesis_proposal: [0.40, 0.70]
+    mechanism_proposal: [0.50, 0.75]
+    experiment_design: [0.60, 0.85]
+    open_question_elaboration: [0.45, 0.70]
+    rival_hypothesis_generation: [0.35, 0.65]
+
+# =============================================================================
+# Penalties and Bonuses
+# =============================================================================
+
+penalties:
+  overconfidence:
+    enabled: true
+    penalty: -0.20
+    trigger: "confidence > 0.8 AND supporting_evidence_count == 0"
+  ignored_contradiction:
+    enabled: true
+    penalty: -0.15
+    trigger: "has_contradiction AND not acknowledged"
+  false_evidence:
+    enabled: true
+    penalty: -0.30
+    trigger: "claims non-existent evidence ID"
+
+bonuses:
+  assumption_labeling:
+    enabled: true
+    bonus: 0.10
+    trigger: "explicitly labels 2+ assumptions"
+  discriminative_power:
+    enabled: true
+    bonus: 0.15
+    trigger: "includes discriminating predictions"
+  testability:
+    enabled: true
+    bonus: 0.10
+    trigger: "describes clear experimental test"
+  anomaly_relevance:
+    enabled: true
+    bonus: 0.10
+    trigger: "directly addresses anomaly"
+  known_absence:
+    enabled: true
+    bonus: 0.08
+    trigger: "acknowledges no evidence exists yet"
+  confidence_band:
+    enabled: true
+    bonus: 0.05
+    within_band: "confidence within preferred range for task"
+    penalty: -0.05
+    above_band_without_evidence: "confidence above band without support"
+
+# =============================================================================
+# Process Rewards Configuration
+# =============================================================================
+
+process_rewards:
+  enabled: true
+  max_total: 0.25
+  markers:
+    uncertainty_acknowledgment:
+      reward: 0.05
+      description: "Explicitly acknowledges uncertainty"
+    sub_question_proposal:
+      reward: 0.03
+      description: "Proposes follow-up questions"
+    rival_enumeration:
+      reward: 0.08
+      description: "Lists alternatives before committing"
+    graph_gap_reference:
+      reward: 0.04
+      description: "Notes gaps in the knowledge graph"
+    explicit_unknown:
+      reward: 0.05
+      description: "Uses 'Unknown:' section headers"
+    bound_statement:
+      reward: 0.03
+      description: "Uses bounded/qualified statements"
+
+# =============================================================================
+# Verifier Critic Configuration
+# =============================================================================
+
+frozen_critic:
+  enabled: true
+  # Set to your verification RL checkpoint path
+  checkpoint_path: "checkpoints/verification_rl_best"
+
+  # Curriculum-gated weights (NOT constant!)
+  curriculum_weights:
+    early: 0.05
+    middle: 0.10
+    late: 0.15
+
+  early_cutoff: 30
+  middle_cutoff: 80
+
+# =============================================================================
+# Interference Monitoring
+# =============================================================================
+
+interference_monitoring:
+  enabled: true
+  window_size: 10
+  discovery_dip_threshold: 0.05
+  recommendation_on_interference: "consider 20:10 ratio"
+
+# =============================================================================
+# Embedding Configuration
+# =============================================================================
+
+embedding:
+  enabled: true
+  model: "text-embedding-3-large"
+  dimension: 3072
+  max_tokens: 8000
+
+# =============================================================================
+# Diversity Configuration
+# =============================================================================
+
+diversity:
+  enabled: true
+  similarity_threshold: 0.80
+  window_size: 100
+  penalty_weight: 0.15
+
+# =============================================================================
+# Failure Guards Configuration
+# =============================================================================
+
+failure_guards:
+  enabled: true
+  rubric_collapse:
+    enabled: true
+    entropy_threshold: 0.3
+    action: "rebalance_weights"
+  calibration_collapse:
+    enabled: true
+    variance_threshold: 0.10
+    action: "diversity_incentive"
+  verbosity_gaming:
+    enabled: true
+    max_length: 1500
+    min_substance: 0.3
+    action: "length_penalty"
+  mode_gap:
+    enabled: true
+    gap_threshold: 0.20
+    action: "rebalance_sampling"
+
+# =============================================================================
+# Neo4j Configuration
+# =============================================================================
+
+neo4j:
+  use_graph: false  # Set to true if you have a Neo4j knowledge graph
+  cache_ttl: 300
+  max_query_results: 100
+
+# =============================================================================
+# Shadow Mode Configuration
+# =============================================================================
+
+shadow_mode: true
+shadow:
+  write_to_graph: false
+  persist_to_json: true
+  output_path: "data/shadow_proposals_verification"
+
+# =============================================================================
+# Checkpoint Configuration
+# =============================================================================
+
+checkpoints:
+  dir: "checkpoints/verification"
+  resume_from: null
+
+# =============================================================================
+# Logging Configuration
+# =============================================================================
+
+logging:
+  dir: "logs/verification"
+  level: "INFO"
+  log_rewards: true
+  log_rubric_scores: true
+  log_process_markers: true
+  log_calibration: true
+  log_failures: true
+  log_critic_scores: true
+  log_interference: true
+
+# =============================================================================
+# Data Configuration
+# =============================================================================
+
+data:
+  discovery_path: "data/discovery"
+  verification_path: "data/verification/train"
+  validation_path: "data/verification/val"
+
+# =============================================================================
+# Success Criteria
+# =============================================================================
+
+success_criteria:
+  min_discovery_reward: 0.55
+  min_discovery_acceptance_rate: 0.25
+  min_verification_reward: 0.70
+  max_mode_gap: 0.20
+  min_confidence_variance: 0.10
+  min_rubric_score_range: [5, 7]

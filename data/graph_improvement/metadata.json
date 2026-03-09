@@ -1,0 +1,31 @@
+{
+  "extraction_timestamp": "2025-12-18T19:53:44.414273",
+  "tasks": [
+    "propose_edge",
+    "add_node",
+    "update_node",
+    "deprecate_node",
+    "split_node",
+    "merge_nodes",
+    "retype_node"
+  ],
+  "limits": {
+    "propose_edge": 3000,
+    "add_node": 1500,
+    "update_node": 1000,
+    "deprecate_node": 300,
+    "split_node": 170,
+    "merge_nodes": 170,
+    "retype_node": 160
+  },
+  "counts": {
+    "propose_edge": 3000,
+    "add_node": 1428,
+    "update_node": 610,
+    "deprecate_node": 227,
+    "split_node": 170,
+    "merge_nodes": 166,
+    "retype_node": 61
+  },
+  "total_samples": 5662
+}
